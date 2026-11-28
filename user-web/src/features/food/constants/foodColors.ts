@@ -4,7 +4,7 @@
  */
 
 export const foodLight = {
-  background: "#FFF9F5",
+  background: "#FFFFFF",
   surface: "#FFFFFF",
   cardMuted: "#FFF0E5",
   subtleBg: "#F7F3EE",

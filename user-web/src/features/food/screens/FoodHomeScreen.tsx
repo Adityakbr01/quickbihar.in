@@ -91,10 +91,7 @@ export default function FoodHomeScreen() {
 
       <div className="w-full overflow-hidden">
         <div
-          className={cn(
-            "w-full",
-            isWide && "mx-auto px-6",
-          )}
+          className={cn("w-full", isWide && "mx-auto px-6")}
           style={isWide ? { maxWidth: DESKTOP.maxWidth } : undefined}
         >
           <FoodMobileHeader />
@@ -133,15 +130,19 @@ export default function FoodHomeScreen() {
                       key={cat._id}
                       type="button"
                       onClick={() => {
-                        Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+                        Haptics.impactAsync(
+                          Haptics.ImpactFeedbackStyle.Light,
+                        ).catch(() => {});
                         setSelectedCategory(selected ? "" : cat.title);
                       }}
                       className="flex w-[74px] shrink-0 cursor-pointer flex-col items-center gap-1.5"
                     >
                       <div
-                        className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border-2"
+                        className="flex h-18 w-18 items-center justify-center rounded-full"
                         style={{
-                          borderColor: selected ? colors.primary : colors.border,
+                          borderColor: selected
+                            ? colors.primary
+                            : colors.border,
                           backgroundColor: colors.cardMuted,
                         }}
                       >
@@ -156,12 +157,6 @@ export default function FoodHomeScreen() {
                           <UtensilsCrossed size={22} color={colors.orange} />
                         )}
                       </div>
-                      <span
-                        className="line-clamp-1 text-center text-[11px] font-semibold"
-                        style={{ color: selected ? colors.primary : colors.ink }}
-                      >
-                        {cat.title}
-                      </span>
                     </button>
                   );
                 })}
@@ -258,7 +253,9 @@ export default function FoodHomeScreen() {
                       >
                         <Search
                           size={16}
-                          color={searchQuery ? colors.primary : colors.mutedText}
+                          color={
+                            searchQuery ? colors.primary : colors.mutedText
+                          }
                         />
                       </span>
                     }
@@ -302,7 +299,9 @@ export default function FoodHomeScreen() {
                         onClick={() => setDietaryType(f.id)}
                         className="shrink-0 cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors"
                         style={{
-                          backgroundColor: active ? activeColor : colors.background,
+                          backgroundColor: active
+                            ? activeColor
+                            : colors.background,
                           borderColor: active ? activeColor : colors.border,
                           color: active ? "#FFFFFF" : colors.ink,
                         }}
@@ -323,7 +322,9 @@ export default function FoodHomeScreen() {
                         onClick={() => setSortBy(opt.id)}
                         className="cursor-pointer rounded-full border px-3 py-1.5 text-xs font-semibold"
                         style={{
-                          backgroundColor: active ? colors.orangeTint : "transparent",
+                          backgroundColor: active
+                            ? colors.orangeTint
+                            : "transparent",
                           borderColor: active ? colors.orange : colors.border,
                           color: active ? colors.orange : colors.mutedText,
                         }}
@@ -363,13 +364,20 @@ export default function FoodHomeScreen() {
                   borderColor: colors.border,
                 }}
               >
-                <UtensilsCrossed size={30} color={colors.orange} className="mb-3" />
+                <UtensilsCrossed
+                  size={30}
+                  color={colors.orange}
+                  className="mb-3"
+                />
                 <p className="text-sm font-bold" style={{ color: colors.ink }}>
                   {hasFiltersActive
                     ? "No matching food items found"
                     : "No food items published yet"}
                 </p>
-                <p className="mt-1 max-w-sm text-xs" style={{ color: colors.mutedText }}>
+                <p
+                  className="mt-1 max-w-sm text-xs"
+                  style={{ color: colors.mutedText }}
+                >
                   {hasFiltersActive
                     ? "Try clearing your search or dietary filters."
                     : "Dishes added by food sellers will appear here automatically."}
