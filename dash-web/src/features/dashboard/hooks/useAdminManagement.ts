@@ -2,10 +2,10 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "@/lib/toast";
 import { adminManagementApi, AdminListParams } from "../api/adminManagement.api";
 
-export const useAdminDashboard = () =>
+export const useAdminDashboard = (vertical?: string) =>
   useQuery({
-    queryKey: ["admin-dashboard"],
-    queryFn: adminManagementApi.getDashboard,
+    queryKey: ["admin-dashboard", vertical || "ALL"],
+    queryFn: () => adminManagementApi.getDashboard(vertical),
   });
 
 export const useManagementCatalog = (options?: { enabled?: boolean }) =>
@@ -23,7 +23,7 @@ export const useAppConfig = (options?: { enabled?: boolean }) =>
   });
 
 export const useManagedPeople = (
-  params: { role?: string; status?: string; search?: string },
+  params: { role?: string; status?: string; search?: string; vertical?: string },
   options?: { enabled?: boolean },
 ) =>
   useQuery({

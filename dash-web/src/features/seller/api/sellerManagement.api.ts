@@ -188,7 +188,7 @@ export interface SellerProduct {
   images?: Array<{ url: string; fileId: string }>;
   variants: ProductVariantPayload[];
   totalStock?: number;
-  vertical?: "CLOTHING" | "JEWELERY";
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
   jeweleryDetails?: {
     metalType?: string;
     purity?: string;
@@ -264,7 +264,7 @@ export interface SellerProductPayload {
   isGstApplicable?: boolean;
   gstPercentage?: number;
   variants: ProductVariantPayload[];
-  vertical?: "CLOTHING" | "JEWELERY";
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
   jeweleryDetails?: {
     metalType?: string;
     purity?: string;

@@ -24,6 +24,8 @@ import { cn } from "@/lib/utils";
 import type { Mall } from "../../api/adminManagement.api";
 import { useUpdateMall } from "../../hooks/useAdminManagement";
 import { useAdminBanners, useAdminCategories } from "../../hooks/useCatalogManagement";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { useAdminVerticalStore } from "../../store/verticalStore";
 import { BannerManagementPanel } from "../banners/BannerManagementPanel";
 import { CategoryManagementPanel } from "../categories/CategoryManagementPanel";
 import { EmptyState, LoadingState, StatusBadge } from "../shared/TableHelpers";
@@ -63,13 +65,15 @@ export function AppHomeManagementPanel({
 }) {
   const [searchParams, setSearchParams] = useSearchParams();
   const activeTab = resolveShowcaseTab(searchParams.get("tab"));
+  const { vertical } = useAdminVerticalStore();
 
-  const bannersQuery = useAdminBanners();
+  const bannersQuery = useAdminBanners({ vertical });
   const categoriesQuery = useAdminCategories({
     page: 1,
     limit: 100,
     sortBy: "homePosition",
     sortOrder: "asc",
+    vertical,
   });
 
   const banners = useMemo(
@@ -122,9 +126,12 @@ export function AppHomeManagementPanel({
         <CardHeader className="gap-2 border-b border-border pb-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <CardTitle className="flex items-center gap-2 text-lg text-foreground">
+              <CardTitle className="flex flex-wrap items-center gap-2 text-lg text-foreground">
                 <LayoutGrid className="h-5 w-5 text-primary" />
                 App Home &amp; Display Hub
+                <Badge variant="outline" className="border-primary/30 bg-primary/10 text-xs text-primary">
+                  Catalog: {verticalLabel(vertical)}
+                </Badge>
               </CardTitle>
               <p className="mt-1 text-sm text-muted-foreground">
                 Manage Banners, Home Categories, and Top 10 Malls from one place without switching sections.

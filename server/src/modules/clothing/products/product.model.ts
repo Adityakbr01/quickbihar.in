@@ -81,7 +81,7 @@ const productSchema = new Schema(
 
         vertical: {
             type: String,
-            enum: ["CLOTHING", "JEWELERY"],
+            enum: ["CLOTHING", "JEWELERY", "FOOD"],
             default: "CLOTHING",
             index: true,
         },

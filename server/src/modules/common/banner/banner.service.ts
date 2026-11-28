@@ -9,6 +9,7 @@ import { ApiError } from "@/utils/ApiError";
 import * as BannerDAO from "./banner.dao";
 import { createBannerSchema, updateBannerSchema, type CreateBannerBody, type UpdateBannerBody } from "./banner.validation";
 import { ZodError } from "zod";
+import { buildScopedVerticalCondition } from "@/utils/verticalFilter";
 
 /**
  * Convert a Zod validation failure into a 400 `ApiError` while letting every other
@@ -51,9 +52,10 @@ export async function getPublicBanners(filters: any = {}) {
 }
 
 /** Admin listing; expired banners are deactivated first so the list reflects reality. */
-export async function getAllBanners() {
+export async function getAllBanners(query: any = {}) {
     await BannerDAO.deactivateExpired();
-    return await BannerDAO.findAllBanners();
+    const filter = buildScopedVerticalCondition(query.vertical) || {};
+    return await BannerDAO.findAllBanners(filter);
 }
 
 /** Fetch a banner or fail with 404. */

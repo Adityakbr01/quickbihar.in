@@ -1,5 +1,6 @@
 import React, { useState, FormEvent } from "react";
 import { Plus, Edit, Trash2, Save, Loader2 } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useConfirm } from "@/components/ui/confirm-dialog";
 import { Card, CardContent } from "@/components/ui/card";
@@ -25,7 +26,10 @@ import {
   CouponDiscountType,
   CouponPayload,
   QueryParams,
+  ScopedVertical,
 } from "../../api/catalogManagement.api";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { useAdminVerticalStore } from "../../store/verticalStore";
 import {
   useAdminCoupons,
   useCreateCoupon,
@@ -51,6 +55,7 @@ import {
 
 export function CouponManagementPanel() {
   const confirm = useConfirm();
+  const { vertical } = useAdminVerticalStore();
   const [params, setParams] = useState<QueryParams>({
     page: 1,
     limit: 10,
@@ -59,7 +64,7 @@ export function CouponManagementPanel() {
   });
   const [creating, setCreating] = useState(false);
   const [editing, setEditing] = useState<AdminCoupon | null>(null);
-  const couponsQuery = useAdminCoupons(params);
+  const couponsQuery = useAdminCoupons({ ...params, vertical });
   const createCoupon = useCreateCoupon();
   const updateCoupon = useUpdateCoupon();
   const deleteCoupon = useDeleteCoupon();
@@ -124,6 +129,7 @@ export function CouponManagementPanel() {
               <TableHeader>
                 <TableRow className="border-border hover:bg-transparent">
                   <TableHead className="px-4 text-muted-foreground">Code</TableHead>
+                  <TableHead className="text-muted-foreground">Catalog</TableHead>
                   <TableHead className="text-muted-foreground">Discount</TableHead>
                   <TableHead className="text-muted-foreground">Usage</TableHead>
                   <TableHead className="text-muted-foreground">Dates</TableHead>
@@ -146,6 +152,11 @@ export function CouponManagementPanel() {
                       <div className="text-xs text-muted-foreground">
                         {coupon.description}
                       </div>
+                    </TableCell>
+                    <TableCell>
+                      <Badge variant="outline" className="border-border text-xs text-muted-foreground">
+                        {verticalLabel(coupon.vertical || "GLOBAL")}
+                      </Badge>
                     </TableCell>
                     <TableCell className="text-muted-foreground">
                       {coupon.discountType === "PERCENTAGE"
@@ -322,8 +333,12 @@ function CouponForm({
   onCancel: () => void;
   isPending: boolean;
 }) {
+  const { vertical: activeVertical } = useAdminVerticalStore();
   const [code, setCode] = useState(coupon?.code || "");
   const [description, setDescription] = useState(coupon?.description || "");
+  const [vertical, setVertical] = useState<ScopedVertical>(
+    coupon?.vertical || (activeVertical === "ALL" ? "GLOBAL" : activeVertical),
+  );
   const [discountType, setDiscountType] = useState<CouponDiscountType>(
     coupon?.discountType || "PERCENTAGE",
   );
@@ -366,6 +381,7 @@ function CouponForm({
       usageLimitPerUser: numericOrUndefined(usageLimitPerUser),
       startDate: startDate || undefined,
       endDate,
+      vertical,
       isActive,
     });
   };
@@ -437,6 +453,17 @@ function CouponForm({
           onCheckedChange={setIsActive}
         />
       </div>
+      <select
+        value={vertical}
+        onChange={(event) => setVertical(event.target.value as ScopedVertical)}
+        className={selectClass}
+        aria-label="Coupon vertical"
+      >
+        <option value="GLOBAL">Global (All Verticals)</option>
+        <option value="CLOTHING">Clothing</option>
+        <option value="JEWELERY">Jewelry</option>
+        <option value="FOOD">Food</option>
+      </select>
       <DatePicker
         value={startDate}
         onChange={setStartDate}

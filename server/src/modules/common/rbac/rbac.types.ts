@@ -40,6 +40,7 @@ export enum ModuleEnum {
 export enum DomainEnum {
   CLOTHING = "CLOTHING",
   JEWELERY = "JEWELERY",
+  FOOD = "FOOD",
   GLOBAL = "GLOBAL",
 }
 
@@ -72,6 +73,7 @@ export const ModuleDescriptions: Record<ModuleEnum, string> = {
 export const DomainDescriptions: Record<DomainEnum, string> = {
   [DomainEnum.CLOTHING]: "Apparel and lifestyle domain",
   [DomainEnum.JEWELERY]: "Jewelry and luxury domain",
+  [DomainEnum.FOOD]: "Food, beverages, and dining domain",
   [DomainEnum.GLOBAL]: "Universal access across all business domains",
 };
 

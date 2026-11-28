@@ -7,6 +7,7 @@
 
 import * as SizeChartDAO from "./sizeChart.dao";
 import type { CreateSizeChartBody } from "./sizeChart.validation";
+import { buildScopedVerticalCondition } from "@/utils/verticalFilter";
 
 /* ── Exported service functions ── */
 
@@ -21,13 +22,21 @@ export async function createChart(data: CreateSizeChartBody) {
  * Fetch all active and approved size charts with optional category or query filter.
  */
 export async function getAllCharts(query: any = {}) {
+    const andConditions: any[] = [
+        { $or: [{ approvalStatus: "APPROVED" }, { approvalStatus: { $exists: false } }] },
+    ];
     const filter: any = {
         isActive: true,
-        $or: [{ approvalStatus: "APPROVED" }, { approvalStatus: { $exists: false } }],
+        $and: andConditions,
     };
 
     if (query.category) {
         filter.category = { $regex: new RegExp(`^${query.category.trim()}$`, "i") };
+    }
+
+    const verticalCond = buildScopedVerticalCondition(query.vertical);
+    if (verticalCond) {
+        andConditions.push(verticalCond);
     }
 
     return await SizeChartDAO.findAll(filter);

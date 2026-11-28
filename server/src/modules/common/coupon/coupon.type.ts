@@ -23,6 +23,7 @@ export interface ICoupon {
     usedCount: number;
     usageLimitPerUser: number;
     scope?: "GLOBAL" | "SELLER";
+    vertical?: "CLOTHING" | "JEWELERY" | "FOOD" | "GLOBAL";
     sellerId?: string;
     storeId?: string;
     approvalStatus?: "DRAFT" | "PENDING_REVIEW" | "APPROVED" | "REJECTED";

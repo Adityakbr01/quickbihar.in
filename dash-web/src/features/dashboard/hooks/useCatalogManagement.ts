@@ -171,10 +171,10 @@ export const useDeleteCategory = () => {
   });
 };
 
-export const useAdminSizeCharts = () =>
+export const useAdminSizeCharts = (params?: { vertical?: string }) =>
   useQuery({
-    queryKey: ["admin-size-charts"],
-    queryFn: catalogManagementApi.getSizeCharts,
+    queryKey: ["admin-size-charts", params],
+    queryFn: () => catalogManagementApi.getSizeCharts(params),
   });
 
 export const useCreateAdminSizeChart = () => {
@@ -213,10 +213,10 @@ export const useDeleteAdminSizeChart = () => {
   });
 };
 
-export const useAdminBanners = () =>
+export const useAdminBanners = (params?: { vertical?: string }) =>
   useQuery({
-    queryKey: ["admin-banners"],
-    queryFn: catalogManagementApi.getAdminBanners,
+    queryKey: ["admin-banners", params],
+    queryFn: () => catalogManagementApi.getAdminBanners(params),
   });
 
 export const useCreateAdminBanner = () => {
@@ -237,15 +237,17 @@ export const useUpdateAdminBanner = () => {
     mutationFn: catalogManagementApi.updateAdminBanner,
     onMutate: async ({ id, payload }) => {
       await queryClient.cancelQueries({ queryKey: ["admin-banners"] });
-      const previous = queryClient.getQueryData<AdminBanner[]>(["admin-banners"]);
-      queryClient.setQueryData<AdminBanner[]>(["admin-banners"], (old) =>
+      const previous = queryClient.getQueriesData<AdminBanner[]>({ queryKey: ["admin-banners"] });
+      queryClient.setQueriesData<AdminBanner[]>({ queryKey: ["admin-banners"] }, (old) =>
         old?.map((b) => (b._id === id ? { ...b, ...payload } : b))
       );
       return { previous };
     },
     onError: (error: Error, _variables, context) => {
       if (context?.previous) {
-        queryClient.setQueryData(["admin-banners"], context.previous);
+        context.previous.forEach(([key, data]) => {
+          queryClient.setQueryData(key, data);
+        });
       }
       toast.error(error.message || "Failed to update banner");
     },

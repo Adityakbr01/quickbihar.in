@@ -1,6 +1,6 @@
 import { Suspense, lazy, useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate, Link } from "react-router-dom";
-import { ChevronRight, LogOut, Menu, RefreshCcw } from "lucide-react";
+import { ChevronRight, Layers, LogOut, Menu, RefreshCcw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useConfirm } from "@/components/ui/confirm-dialog";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -9,6 +9,11 @@ import { useAuthStore } from "@/features/auth/store/authStore";
 import { useAuthHydrated } from "@/features/auth/hooks/useAuthHydrated";
 import { logoutRequest } from "@/features/auth/api/auth.api";
 import { isAdmin } from "@/lib/rbac";
+import {
+  ADMIN_VERTICAL_OPTIONS,
+  type AdminVerticalFilter,
+} from "@/features/catalog/lib/catalogVerticals";
+import { useAdminVerticalStore } from "@/features/dashboard/store/verticalStore";
 // Heavy section panels load on demand (one chunk per section) so the
 // initial dashboard bundle stays small and first paint is fast. Each panel
 // mounts only when its section opens (see the render switch below).
@@ -152,6 +157,7 @@ export default function AdminDashboardPage() {
   const isAdminUser = isAdmin(user);
   const activeSection = adminSectionFromPathname(pathname);
   const [navOpen, setNavOpen] = useState(false);
+  const { vertical, setVertical } = useAdminVerticalStore();
 
   // persist hydration is tracked via useAuthHydrated() above.
 
@@ -167,7 +173,7 @@ export default function AdminDashboardPage() {
     }),
     [role, search, status],
   );
-  const allPeopleParams = useMemo(() => ({}), []);
+  const allPeopleParams = useMemo(() => ({ vertical }), [vertical]);
 
   // Lazy section data: only the overview/counts queries run on entry.
   // Each section's queries fire the first time its section opens (and stay
@@ -180,7 +186,7 @@ export default function AdminDashboardPage() {
     activeSection === "seller-mall" ||
     activeSection === "app-home";
 
-  const dashboardQuery = useAdminDashboard();
+  const dashboardQuery = useAdminDashboard(vertical);
   const catalogQuery = useManagementCatalog({ enabled: needsStoreConfig });
   const appConfigQuery = useAppConfig({ enabled: needsStoreConfig });
   const peopleQuery = useManagedPeople(peopleParams, { enabled: needsPeopleDirectory });
@@ -310,6 +316,22 @@ export default function AdminDashboardPage() {
               >
                 <Menu className="h-4 w-4" />
               </Button>
+              <label className="flex h-9 items-center gap-2 rounded-lg border border-border bg-muted px-2.5 text-xs font-medium text-muted-foreground">
+                <Layers className="h-3.5 w-3.5 text-primary shrink-0" />
+                <span className="hidden sm:inline">Catalog:</span>
+                <select
+                  aria-label="Active catalog vertical"
+                  value={vertical}
+                  onChange={(e) => setVertical(e.target.value as AdminVerticalFilter)}
+                  className="bg-transparent text-sm font-semibold text-foreground outline-none cursor-pointer"
+                >
+                  {ADMIN_VERTICAL_OPTIONS.map((option) => (
+                    <option key={option.value} value={option.value} className="bg-card text-foreground">
+                      {option.label}
+                    </option>
+                  ))}
+                </select>
+              </label>
               <ThemeToggle />
               <Button
                 variant="outline"
@@ -335,7 +357,7 @@ export default function AdminDashboardPage() {
           </header>
 
           <ScrollArea className="min-h-0 flex-1 bg-background">
-            <div className="mx-auto w-full max-w-7xl px-4 py-5 lg:px-6">
+            <div key={vertical} className="mx-auto w-full max-w-7xl px-4 py-5 lg:px-6">
               <Suspense fallback={<SectionLoading />}>
               {activeSection === "overview" && (
                 <div className="animate-in-fade-slide">

@@ -8,6 +8,7 @@ export const createSizeChartSchema = z.object({
     fields: z.array(z.string().min(1)).min(1, "At least one field is required"),
     data: z.array(z.record(z.string(), z.union([z.string(), z.number()]))).min(1, "Chart data is required"),
     howToMeasure: z.array(z.string()).optional(),
+    vertical: z.enum(["CLOTHING", "JEWELERY", "FOOD"]).optional().default("CLOTHING"),
 });
 
 export const updateSizeChartSchema = createSizeChartSchema.partial();

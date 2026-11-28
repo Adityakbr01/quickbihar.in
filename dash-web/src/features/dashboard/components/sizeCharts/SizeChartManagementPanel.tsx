@@ -28,14 +28,20 @@ import {
   EmptyState,
 } from "../shared/TableHelpers";
 import { selectClass, inputClass, formatDate } from "../../utils";
+import type { ProductVertical } from "../../api/catalogManagement.api";
+import {
+  defaultCatalogVertical,
+  useAdminVerticalStore,
+} from "../../store/verticalStore";
 
 export function SizeChartManagementPanel() {
   const confirm = useConfirm();
+  const { vertical } = useAdminVerticalStore();
   const [search, setSearch] = useState("");
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<any | null>(null);
 
-  const chartsQuery = useAdminSizeCharts();
+  const chartsQuery = useAdminSizeCharts({ vertical });
   const createChart = useCreateAdminSizeChart();
   const updateChart = useUpdateAdminSizeChart();
   const deleteChart = useDeleteAdminSizeChart();
@@ -179,9 +185,13 @@ function SizeChartForm({
   onCancel: () => void;
   onSubmit: (payload: any) => void;
 }) {
+  const { vertical: activeVertical } = useAdminVerticalStore();
   const [name, setName] = useState(chart?.name || "");
   const [category, setCategory] = useState(chart?.category || "Shirts");
   const [unit, setUnit] = useState(chart?.unit || "inches");
+  const [vertical, setVertical] = useState<ProductVertical>(
+    chart?.vertical || defaultCatalogVertical(activeVertical),
+  );
   const [fields, setFields] = useState(chart?.fields?.join(", ") || "size, chest, length, shoulder");
   const [howToMeasure, setHowToMeasure] = useState(chart?.howToMeasure?.join(", ") || "");
   const [data, setData] = useState(
@@ -211,6 +221,7 @@ function SizeChartForm({
       fields: fields.split(",").map((f: string) => f.trim()).filter(Boolean),
       howToMeasure: howToMeasure ? howToMeasure.split(",").map((m: string) => m.trim()).filter(Boolean) : [],
       data: parsedData,
+      vertical,
       scope: "GLOBAL",
     });
   };
@@ -222,9 +233,9 @@ function SizeChartForm({
         <Input required value={name} onChange={(e) => setName(e.target.value)} className={inputClass} placeholder="Men's Tops Chart" />
       </div>
 
-      <div className="grid gap-3 md:grid-cols-2">
+      <div className="grid gap-3 md:grid-cols-3">
         <div className="grid gap-1">
-          <span className="text-xs font-medium uppercase text-muted-foreground">Clothing Category</span>
+          <span className="text-xs font-medium uppercase text-muted-foreground">Category</span>
           <Input required value={category} onChange={(e) => setCategory(e.target.value)} className={inputClass} placeholder="Shirts" />
         </div>
 
@@ -233,6 +244,19 @@ function SizeChartForm({
           <select value={unit} onChange={(e) => setUnit(e.target.value)} className={selectClass}>
             <option value="inches">Inches (in)</option>
             <option value="cm">Centimeters (cm)</option>
+          </select>
+        </div>
+
+        <div className="grid gap-1">
+          <span className="text-xs font-medium uppercase text-muted-foreground">Catalog Vertical</span>
+          <select
+            value={vertical}
+            onChange={(e) => setVertical(e.target.value as ProductVertical)}
+            className={selectClass}
+          >
+            <option value="CLOTHING">Clothing</option>
+            <option value="JEWELERY">Jewelry</option>
+            <option value="FOOD">Food</option>
           </select>
         </div>
       </div>

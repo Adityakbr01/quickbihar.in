@@ -540,6 +540,7 @@ export interface AdminListParams {
   sortOrder?: "asc" | "desc";
   dateFrom?: string;
   dateTo?: string;
+  vertical?: string;
 }
 
 export interface PaginatedAdminResult<T> {
@@ -900,8 +901,10 @@ export const adminManagementApi = {
     return response.data.data;
   },
 
-  getDashboard: async (): Promise<DashboardResponse> => {
-    const response = await axiosInstance.get("/admin/dashboard");
+  getDashboard: async (vertical?: string): Promise<DashboardResponse> => {
+    const response = await axiosInstance.get("/admin/dashboard", {
+      params: vertical ? { vertical } : undefined,
+    });
     return response.data.data;
   },
 
@@ -915,7 +918,7 @@ export const adminManagementApi = {
     return response.data.data;
   },
 
-  getPeople: async (params: { role?: string; status?: string; search?: string }): Promise<ManagedPerson[]> => {
+  getPeople: async (params: { role?: string; status?: string; search?: string; vertical?: string }): Promise<ManagedPerson[]> => {
     const response = await axiosInstance.get("/admin/people", { params });
     return response.data.data;
   },

@@ -1,16 +1,43 @@
 /**
- * Central catalog-vertical config shared by the admin + seller product forms.
- * One tab per vertical keeps each form tailored instead of one giant
- * conditional form. Server enum: CLOTHING | JEWELERY (+ GLOBAL for
- * categories). Backend spelling is JEWELERY (not JEWELLERY) — keep in sync.
+ * Central catalog-vertical config shared by the admin + seller product forms
+ * and the global admin vertical switcher.
+ * Server enum: CLOTHING | JEWELERY | FOOD (+ GLOBAL for shared categories/banners/coupons).
+ * Backend spelling is JEWELERY (not JEWELLERY) — keep in sync.
  */
 
-export type CatalogVertical = "CLOTHING" | "JEWELERY";
+export type CatalogVertical = "CLOTHING" | "JEWELERY" | "FOOD";
+export type AdminVerticalFilter = CatalogVertical | "ALL";
+export type CatalogScopeVertical = CatalogVertical | "GLOBAL";
 
 export const CATALOG_VERTICALS: Array<{ value: CatalogVertical; label: string; hint: string }> = [
   { value: "CLOTHING", label: "Clothing", hint: "Apparel, footwear, fashion" },
   { value: "JEWELERY", label: "Jewelry", hint: "Gold, diamond, BIS hallmarked" },
+  { value: "FOOD", label: "Food", hint: "Meals, snacks, beverages, grocery" },
 ];
+
+export const ADMIN_VERTICAL_OPTIONS: Array<{ value: AdminVerticalFilter; label: string }> = [
+  { value: "CLOTHING", label: "Clothing" },
+  { value: "JEWELERY", label: "Jewelry" },
+  { value: "FOOD", label: "Food" },
+  { value: "ALL", label: "All Verticals" },
+];
+
+export function verticalLabel(value?: string): string {
+  switch (value) {
+    case "CLOTHING":
+      return "Clothing";
+    case "JEWELERY":
+      return "Jewelry";
+    case "FOOD":
+      return "Food";
+    case "GLOBAL":
+      return "Global";
+    case "ALL":
+      return "All Verticals";
+    default:
+      return "Clothing";
+  }
+}
 
 export const JEWELERY_PURITIES = [
   "24K",
@@ -37,7 +64,7 @@ export interface JeweleryDetailsForm {
 }
 
 export function isCatalogVertical(value: unknown): value is CatalogVertical {
-  return value === "CLOTHING" || value === "JEWELERY";
+  return value === "CLOTHING" || value === "JEWELERY" || value === "FOOD";
 }
 
 export function toCatalogVertical(value: unknown, fallback: CatalogVertical = "CLOTHING"): CatalogVertical {

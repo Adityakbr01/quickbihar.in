@@ -83,6 +83,12 @@ import {
   listSort,
   serializeSellerStore,
 } from "./admin.utils";
+import {
+  buildOrderVerticalCondition,
+  buildProductVerticalCondition,
+  buildScopedVerticalCondition,
+  buildSellerVerticalCondition,
+} from "@/utils/verticalFilter";
 
 /* ── Internal helpers (was private static) ── */
 
@@ -1465,7 +1471,7 @@ export async function restoreBackup(adminId: string, backupId: string) {
   return { backup: job, restoreResult };
 }
 
-export async function getDashboard() {
+export async function getDashboard(vertical?: string) {
   const revenueStatuses = [
     "PAID",
     "CONFIRMED",
@@ -1475,6 +1481,11 @@ export async function getDashboard() {
   ];
   const recentFrom = new Date();
   recentFrom.setDate(recentFrom.getDate() - 29);
+
+  const productVerticalFilter = buildProductVerticalCondition(vertical) || {};
+  const orderVerticalFilter = buildOrderVerticalCondition(vertical) || {};
+  const sellerVerticalFilter = buildSellerVerticalCondition(vertical) || {};
+  const scopedVerticalFilter = buildScopedVerticalCondition(vertical) || {};
 
   const [
     totalUsers,
@@ -1512,9 +1523,9 @@ export async function getDashboard() {
     User.countDocuments(),
     User.countDocuments({ isBlocked: true }),
     User.countDocuments({ isVerified: true }),
-    Seller.countDocuments(),
+    Seller.countDocuments(sellerVerticalFilter),
     DeliveryBoy.countDocuments(),
-    Seller.countDocuments({ status: "PENDING" }),
+    Seller.countDocuments({ ...sellerVerticalFilter, status: "PENDING" }),
     DeliveryBoy.countDocuments({ status: "PENDING" }),
     AdminPayout.countDocuments({
       status: { $in: ["PENDING", "PROCESSING"] },
@@ -1525,17 +1536,18 @@ export async function getDashboard() {
     ]),
     Mall.countDocuments(),
     Mall.countDocuments({ isActive: true }),
-    Seller.countDocuments({ mallId: { $exists: true, $ne: null } }),
-    Seller.countDocuments({ "mallRequest.status": "PENDING" }),
+    Seller.countDocuments({ ...sellerVerticalFilter, mallId: { $exists: true, $ne: null } }),
+    Seller.countDocuments({ ...sellerVerticalFilter, "mallRequest.status": "PENDING" }),
     Mall.countDocuments({ status: "PENDING" }),
-    Seller.countDocuments({ "payoutMethods.status": "PENDING_VERIFICATION" }),
-    Order.countDocuments(),
+    Seller.countDocuments({ ...sellerVerticalFilter, "payoutMethods.status": "PENDING_VERIFICATION" }),
+    Order.countDocuments(orderVerticalFilter),
     Order.countDocuments({
+      ...orderVerticalFilter,
       status: { $in: ["PENDING_PAYMENT", "PAID", "CONFIRMED", "PROCESSING"] },
     }),
-    Order.countDocuments({ status: "DELIVERED" }),
+    Order.countDocuments({ ...orderVerticalFilter, status: "DELIVERED" }),
     Order.aggregate([
-      { $match: { status: { $in: revenueStatuses } } },
+      { $match: { ...orderVerticalFilter, status: { $in: revenueStatuses } } },
       {
         $group: {
           _id: null,
@@ -1545,7 +1557,7 @@ export async function getDashboard() {
       },
     ]),
     Order.aggregate([
-      { $match: { status: { $in: revenueStatuses } } },
+      { $match: { ...orderVerticalFilter, status: { $in: revenueStatuses } } },
       {
         $group: {
           _id: null,
@@ -1567,6 +1579,7 @@ export async function getDashboard() {
     Order.aggregate([
       {
         $match: {
+          ...orderVerticalFilter,
           status: { $in: revenueStatuses },
           createdAt: { $gte: recentFrom },
         },
@@ -1583,6 +1596,7 @@ export async function getDashboard() {
       { $sort: { _id: 1 } },
     ]),
     Order.aggregate([
+      { $match: orderVerticalFilter },
       {
         $group: {
           _id: "$status",
@@ -1593,24 +1607,29 @@ export async function getDashboard() {
       },
       { $sort: { count: -1 } },
     ]),
-    Product.countDocuments({ isDeleted: { $ne: true } }),
+    Product.countDocuments({ ...productVerticalFilter, isDeleted: { $ne: true } }),
     Product.countDocuments({
+      ...productVerticalFilter,
       totalStock: { $lte: 10 },
       isDeleted: { $ne: true },
     }),
     Product.countDocuments({
+      ...productVerticalFilter,
       scope: "SELLER",
       approvalStatus: "PENDING_REVIEW",
     }),
     Coupon.countDocuments({
+      ...scopedVerticalFilter,
       scope: "SELLER",
       approvalStatus: "PENDING_REVIEW",
     }),
     Banner.countDocuments({
+      ...scopedVerticalFilter,
       scope: "SELLER",
       approvalStatus: "PENDING_REVIEW",
     }),
     SizeChart.countDocuments({
+      ...scopedVerticalFilter,
       scope: "SELLER",
       approvalStatus: "PENDING_REVIEW",
     }),
@@ -1713,6 +1732,21 @@ export async function listPeople(query: any) {
     filter._id = {
       $in: profiles.map((profile: any) => profile.userId).filter(Boolean),
     };
+  }
+
+  const sellerVerticalFilter =
+    !query.role || query.role === RoleEnum.SELLER
+      ? buildSellerVerticalCondition(query.vertical)
+      : null;
+  if (sellerVerticalFilter) {
+    const matchingSellers = await Seller.find(sellerVerticalFilter).select("userId").lean();
+    const verticalIds = matchingSellers.map((s: any) => s.userId).filter(Boolean);
+    if (filter._id?.$in) {
+      const allowed = new Set(verticalIds.map((id: any) => id.toString()));
+      filter._id = { $in: filter._id.$in.filter((id: any) => allowed.has(id.toString())) };
+    } else {
+      filter._id = { $in: verticalIds };
+    }
   }
 
   if (query.role) {
@@ -2083,7 +2117,7 @@ export async function createSeller(adminId: string, data: any) {
   if (data.store?.name) {
     const mergedStore = mergeStoreForSetup(null, {
       ...data.store,
-      type: "CLOTHING",
+      type: data.store.type || sellerPayload.sellerType || "CLOTHING",
       sellerId: user._id,
       isActive: data.store.isActive ?? true,
       isVerified: data.store.isVerified ?? true,

@@ -25,7 +25,7 @@ const orderItemSchema = new Schema(
         longitude: { type: Number },
         vertical: {
             type: String,
-            enum: ["CLOTHING", "JEWELERY"],
+            enum: ["CLOTHING", "JEWELERY", "FOOD"],
             default: "CLOTHING",
             index: true,
         },
@@ -170,7 +170,7 @@ const orderSchema = new Schema<IOrder>(
         ],
         vertical: {
             type: String,
-            enum: ["CLOTHING", "JEWELERY"],
+            enum: ["CLOTHING", "JEWELERY", "FOOD"],
             default: "CLOTHING",
             index: true,
         },

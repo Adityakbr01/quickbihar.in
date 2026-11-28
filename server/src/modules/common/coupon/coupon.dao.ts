@@ -38,13 +38,37 @@ export async function findAll(query: any = {}) {
     const limit = Math.min(Math.max(Number(query.limit) || 20, 1), 100);
     const skip = (page - 1) * limit;
     const filter: any = {};
+    const andConditions: any[] = [];
 
     if (query.search) {
         const searchRegex = new RegExp(String(query.search).trim(), "i");
-        filter.$or = [
-            { code: searchRegex },
-            { description: searchRegex },
-        ];
+        andConditions.push({
+            $or: [
+                { code: searchRegex },
+                { description: searchRegex },
+            ],
+        });
+    }
+
+    if (query.vertical && query.vertical !== "ALL") {
+        if (query.vertical === "CLOTHING") {
+            andConditions.push({
+                $or: [
+                    { vertical: "CLOTHING" },
+                    { vertical: "GLOBAL" },
+                    { vertical: { $exists: false } },
+                    { vertical: null },
+                ],
+            });
+        } else {
+            andConditions.push({
+                $or: [{ vertical: query.vertical }, { vertical: "GLOBAL" }],
+            });
+        }
+    }
+
+    if (andConditions.length) {
+        filter.$and = andConditions;
     }
 
     if (query.discountType && query.discountType !== "ALL") {

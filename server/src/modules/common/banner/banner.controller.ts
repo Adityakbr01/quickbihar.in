@@ -42,8 +42,8 @@ export const getPublicBanners = asyncHandler(async (req: Request, res: Response)
 });
 
 /** GET /all — full banner list for the admin panel. */
-export const getAllBanners = asyncHandler(async (_req: Request, res: Response) => {
-    const banners = await BannerService.getAllBanners();
+export const getAllBanners = asyncHandler(async (req: Request, res: Response) => {
+    const banners = await BannerService.getAllBanners(req.query);
     return res
         .status(200)
         .json(new ApiResponse(200, banners, "All banners fetched successfully"));

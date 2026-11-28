@@ -15,6 +15,7 @@ export interface ISizeChart {
     data: ISizeChartRow[];
 
     howToMeasure?: string[];
+    vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
 
     createdAt: Date;
     updatedAt: Date;

@@ -32,6 +32,12 @@ const sizeChartSchema = new Schema(
             default: "GLOBAL",
             index: true,
         },
+        vertical: {
+            type: String,
+            enum: ["CLOTHING", "JEWELERY", "FOOD"],
+            default: "CLOTHING",
+            index: true,
+        },
         sellerId: {
             type: Schema.Types.ObjectId,
             ref: "User",

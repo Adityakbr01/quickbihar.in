@@ -32,9 +32,15 @@ import {
 } from "../../api/catalogManagement.api";
 import { CatalogVerticalTabs } from "@/features/catalog/components/CatalogVerticalTabs";
 import {
+  ADMIN_VERTICAL_OPTIONS,
   toCatalogVertical,
+  type AdminVerticalFilter,
   type CatalogVertical,
 } from "@/features/catalog/lib/catalogVerticals";
+import {
+  defaultCatalogVertical,
+  useAdminVerticalStore,
+} from "../../store/verticalStore";
 import {
   useAdminProducts,
   useAdminCategories,
@@ -70,6 +76,8 @@ export function ProductManagementPanel({
   sellers: ManagedPerson[];
 }) {
   const confirm = useConfirm();
+  const { vertical: activeVertical, setVertical: setActiveVertical } =
+    useAdminVerticalStore();
   const [params, setParams] = useState<QueryParams>({
     page: 1,
     limit: 10,
@@ -78,12 +86,16 @@ export function ProductManagementPanel({
   });
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<AdminProduct | null>(null);
-  const productsQuery = useAdminProducts(params);
+  const productsQuery = useAdminProducts({
+    ...params,
+    vertical: activeVertical,
+  });
   const categoriesQuery = useAdminCategories({
     page: 1,
     limit: 100,
     sortBy: "title",
     sortOrder: "asc",
+    vertical: activeVertical,
   });
   const createProduct = useCreateCatalogProduct();
   const updateProduct = useUpdateCatalogProduct();
@@ -131,16 +143,19 @@ export function ProductManagementPanel({
         extraAction={
           <div className="flex items-center gap-2">
             <select
-              value={params.vertical || ""}
-              onChange={(event) =>
-                setParam("vertical", event.target.value || undefined)
-              }
+              value={activeVertical}
+              onChange={(event) => {
+                setActiveVertical(event.target.value as AdminVerticalFilter);
+                setParam("page", 1);
+              }}
               className="h-9 rounded-md border border-border bg-card px-2 text-sm text-foreground"
               title="Filter by vertical"
             >
-              <option value="">All verticals</option>
-              <option value="CLOTHING">Clothing</option>
-              <option value="JEWELERY">Jewelry</option>
+              {ADMIN_VERTICAL_OPTIONS.map((opt) => (
+                <option key={opt.value} value={opt.value}>
+                  {opt.label}
+                </option>
+              ))}
             </select>
             <Button
               onClick={() => {
@@ -451,8 +466,9 @@ function ProductForm({
   const [category, setCategory] = useState(product?.category || "");
   const [subCategory, setSubCategory] = useState(product?.subCategory || "");
   const [gender, setGender] = useState(product?.gender || "");
+  const { vertical: globalVertical } = useAdminVerticalStore();
   const [vertical, setVertical] = useState<CatalogVertical>(
-    toCatalogVertical(product?.vertical),
+    toCatalogVertical(product?.vertical, defaultCatalogVertical(globalVertical)),
   );
   const [metalType, setMetalType] = useState(product?.jeweleryDetails?.metalType || "");
   const [purity, setPurity] = useState(product?.jeweleryDetails?.purity || "");
@@ -883,7 +899,7 @@ function ProductForm({
           <ProductField
             label="Catalog"
             required
-            helper="Clothing or Jewelry — each shows its own tailored section below."
+            helper="Clothing, Jewelry, or Food — each shows its own tailored section below."
           >
             <CatalogVerticalTabs value={vertical} onChange={setVertical} />
           </ProductField>

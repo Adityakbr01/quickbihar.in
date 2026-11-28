@@ -24,6 +24,12 @@ import {
   useAdminCategories,
   useAdminProducts,
 } from "../../hooks/useCatalogManagement";
+import type { ScopedVertical } from "../../api/catalogManagement.api";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import {
+  defaultCatalogVertical,
+  useAdminVerticalStore,
+} from "../../store/verticalStore";
 import {
   ManagementToolbar,
   LoadingState,
@@ -41,16 +47,17 @@ let redirectLabels: Record<string, Record<string, string>> = {};
 
 export function BannerManagementPanel() {
   const confirm = useConfirm();
+  const { vertical } = useAdminVerticalStore();
   const [search, setSearch] = useState("");
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<any | null>(null);
 
-  const bannersQuery = useAdminBanners();
+  const bannersQuery = useAdminBanners({ vertical });
   const createBanner = useCreateAdminBanner();
   const updateBanner = useUpdateAdminBanner();
   const deleteBanner = useDeleteAdminBanner();
-  const categoriesQuery = useAdminCategories({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc" });
-  const productsQuery = useAdminProducts({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc" });
+  const categoriesQuery = useAdminCategories({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc", vertical });
+  const productsQuery = useAdminProducts({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc", vertical });
 
   redirectLabels = {
     category: Object.fromEntries((categoriesQuery.data?.data ?? []).map((c: any) => [c._id, c.title])),
@@ -143,9 +150,14 @@ export function BannerManagementPanel() {
                         </div>
                       </TableCell>
                       <TableCell>
-                        <Badge variant="outline" className="border-cyan-400/30 text-cyan-700 dark:text-cyan-300">
-                          {banner.placement}
-                        </Badge>
+                        <div className="flex flex-wrap gap-1">
+                          <Badge variant="outline" className="border-cyan-400/30 text-cyan-700 dark:text-cyan-300">
+                            {banner.placement}
+                          </Badge>
+                          <Badge variant="outline" className="border-border text-muted-foreground">
+                            {verticalLabel(banner.vertical)}
+                          </Badge>
+                        </div>
                       </TableCell>
                       <TableCell className="text-sm text-muted-foreground">{banner.priority ?? 0}</TableCell>
                       <TableCell className="text-sm text-muted-foreground">
@@ -251,12 +263,16 @@ function BannerForm({
   onCancel: () => void;
   onSubmit: (payload: any, image?: File) => void;
 }) {
+  const { vertical: activeVertical } = useAdminVerticalStore();
   const [title, setTitle] = useState(banner?.title || "");
   const [subtitle, setSubtitle] = useState(banner?.subtitle || "");
   const [redirectType, setRedirectType] = useState(banner?.redirectType || "external");
   const [redirectId, setRedirectId] = useState(banner?.redirectId || "");
   const [externalUrl, setExternalUrl] = useState(banner?.externalUrl || "");
   const [placement, setPlacement] = useState(banner?.placement || "home_top");
+  const [vertical, setVertical] = useState<ScopedVertical>(
+    banner?.vertical || defaultCatalogVertical(activeVertical),
+  );
   const [priority, setPriority] = useState(String(banner?.priority ?? 0));
   const [startDate, setStartDate] = useState(banner?.startDate ? String(banner.startDate).slice(0, 10) : "");
   const [endDate, setEndDate] = useState(banner?.endDate ? String(banner.endDate).slice(0, 10) : "");
@@ -264,8 +280,8 @@ function BannerForm({
   const [image, setImage] = useState<File | undefined>();
   const [searchEntity, setSearchEntity] = useState("");
 
-  const categoriesQuery = useAdminCategories({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc" });
-  const productsQuery = useAdminProducts({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc" });
+  const categoriesQuery = useAdminCategories({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc", vertical: activeVertical });
+  const productsQuery = useAdminProducts({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc", vertical: activeVertical });
 
   const categories = categoriesQuery.data?.data ?? [];
   const products = productsQuery.data?.data ?? [];
@@ -284,6 +300,7 @@ function BannerForm({
       subtitle: subtitle || undefined,
       redirectType,
       placement,
+      vertical,
       priority: Number(priority || 0),
       isActive,
       startDate: startDate || undefined,
@@ -310,7 +327,7 @@ function BannerForm({
         </div>
       </div>
 
-      <div className="grid gap-3 md:grid-cols-2">
+      <div className="grid gap-3 md:grid-cols-3">
         <div className="grid gap-1">
           <span className="text-xs font-medium uppercase text-muted-foreground">Redirect Type</span>
           <select
@@ -334,6 +351,19 @@ function BannerForm({
             <option value="home_top">Home Top Banner</option>
             <option value="home_middle">Home Middle Banner</option>
             <option value="category">Category Banner</option>
+          </select>
+        </div>
+        <div className="grid gap-1">
+          <span className="text-xs font-medium uppercase text-muted-foreground">Catalog Vertical</span>
+          <select
+            value={vertical}
+            onChange={(e) => setVertical(e.target.value as ScopedVertical)}
+            className={selectClass}
+          >
+            <option value="CLOTHING">Clothing</option>
+            <option value="JEWELERY">Jewelry</option>
+            <option value="FOOD">Food</option>
+            <option value="GLOBAL">Global (All)</option>
           </select>
         </div>
       </div>

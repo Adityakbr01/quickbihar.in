@@ -6,6 +6,7 @@
  */
 
 import { Product } from "./product.model";
+import { buildProductVerticalCondition } from "@/utils/verticalFilter";
 
 /* ── Internal helpers ── */
 
@@ -47,10 +48,9 @@ export async function findAll(query: any = {}, options: { skip?: number; limit?:
     }
 
     // 2. Handle Filters
-    if (query.vertical) {
-        finalQuery.vertical = query.vertical;
-    } else {
-        finalQuery.vertical = "CLOTHING";
+    const verticalCond = buildProductVerticalCondition(query.vertical);
+    if (verticalCond) {
+        finalQuery.$and = [...(finalQuery.$and || []), verticalCond];
     }
 
     if (query.isActive !== undefined) {
@@ -133,8 +133,6 @@ export async function findAll(query: any = {}, options: { skip?: number; limit?:
             } else {
                 finalQuery.$or = [...(finalQuery.$or || []), ...categoryOr];
             }
-        } else if (finalQuery.vertical === "CLOTHING") {
-            finalQuery.category = { $not: /jewel|necklace|ring|earring|pendant|bangle|food|grocery|beverage|snack/i };
         }
     }
 
@@ -296,7 +294,7 @@ export async function findSimilar(
     limit = 10
 ) {
     const safeLimit = Math.min(50, Math.max(1, Number(limit) || 10));
-    const safeVertical = vertical && ["CLOTHING", "JEWELERY"].includes(vertical) ? vertical : "CLOTHING";
+    const safeVertical = vertical && ["CLOTHING", "JEWELERY", "FOOD"].includes(vertical) ? vertical : "CLOTHING";
     const orConditions: any[] = [];
 
     if (category) {

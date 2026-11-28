@@ -1340,6 +1340,14 @@ export class SubOrderService {
         if (query.riderId) {
             filter["delivery.riderId"] = new Types.ObjectId(query.riderId);
         }
+        if (query.vertical && query.vertical !== "ALL") {
+            const storeFilter =
+                query.vertical === "CLOTHING"
+                    ? { $or: [{ type: "CLOTHING" }, { type: { $exists: false } }, { type: null }] }
+                    : { type: query.vertical };
+            const storeIds = await Store.find(storeFilter).distinct("_id");
+            filter.storeId = { $in: storeIds };
+        }
         if (query.search) {
             filter.$or = [
                 { subOrderId: { $regex: query.search, $options: "i" } },

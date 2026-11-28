@@ -109,7 +109,7 @@ export interface IOrderItem {
     longitude?: number;
     taxAmount?: number;
     basePrice?: number;
-    vertical?: "CLOTHING" | "JEWELERY";
+    vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
 }
 
 export interface IShippingAddress {
@@ -156,7 +156,7 @@ export interface IOrder extends Document {
     couponCode?: string;
     couponCodes?: string[];
     couponDiscounts?: Array<{ code: string; sellerId?: any; discountAmount: number }>;
-    vertical?: "CLOTHING" | "JEWELERY";
+    vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
     createdAt: Date;
     updatedAt: Date;
 }

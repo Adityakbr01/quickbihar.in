@@ -46,6 +46,12 @@ const bannerSchema = new Schema<IBanner>(
             enum: ["home_top", "home_middle", "category"],
             default: "home_top",
         },
+        vertical: {
+            type: String,
+            enum: ["CLOTHING", "JEWELERY", "FOOD", "GLOBAL"],
+            default: "CLOTHING",
+            index: true,
+        },
 
         // 🔥 Priority (for ordering)
         priority: {

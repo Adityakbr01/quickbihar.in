@@ -57,6 +57,12 @@ const couponSchema = new Schema<ICoupon>(
             default: "GLOBAL",
             index: true,
         },
+        vertical: {
+            type: String,
+            enum: ["CLOTHING", "JEWELERY", "FOOD", "GLOBAL"],
+            default: "GLOBAL",
+            index: true,
+        },
         sellerId: {
             type: Schema.Types.ObjectId,
             ref: "User",

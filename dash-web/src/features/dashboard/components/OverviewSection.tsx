@@ -32,7 +32,10 @@ import {
   YAxis,
 } from "recharts";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import { formatAmount } from "@/features/dashboard/utils";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { useAdminVerticalStore } from "../store/verticalStore";
 import { Metric, NetworkTile } from "./cards";
 import { StatusBadge } from "./badges";
 import type { AdminSection } from "./types";
@@ -116,9 +119,15 @@ export function OverviewSection({
   const emptyFill = isDark ? "#374151" : "#d8c8ab";
 
   const go = (section: AdminSection) => (onNavigate ? () => onNavigate(section) : undefined);
+  const { vertical } = useAdminVerticalStore();
 
   return (
     <div className="grid gap-4">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <Badge variant="outline" className="border-primary/30 bg-primary/10 text-xs font-medium text-primary">
+          Showing Catalog: {verticalLabel(vertical)}
+        </Badge>
+      </div>
       {onNavigate && <QuickActions onNavigate={onNavigate} />}
       <MetricGroup title="Needs attention" hint="Waiting for an action">
         <Metric

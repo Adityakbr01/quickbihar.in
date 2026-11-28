@@ -66,7 +66,7 @@ const categorySchema = new Schema<ICategory>(
         },
         vertical: {
             type: String,
-            enum: ["CLOTHING", "JEWELERY", "GLOBAL"],
+            enum: ["CLOTHING", "JEWELERY", "FOOD", "GLOBAL"],
             default: "CLOTHING",
             index: true,
         },

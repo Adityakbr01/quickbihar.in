@@ -1,5 +1,6 @@
 import React, { useState, useMemo, FormEvent } from "react";
 import { Plus, Edit, Trash2, Save, Loader2 } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useConfirm } from "@/components/ui/confirm-dialog";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -23,7 +24,13 @@ import {
   AdminCategory,
   CategoryPayload,
   QueryParams,
+  ScopedVertical,
 } from "../../api/catalogManagement.api";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import {
+  defaultCatalogVertical,
+  useAdminVerticalStore,
+} from "../../store/verticalStore";
 import {
   useAdminCategories,
   useCreateCategory,
@@ -50,6 +57,7 @@ import {
 
 export function CategoryManagementPanel() {
   const confirm = useConfirm();
+  const { vertical } = useAdminVerticalStore();
   const [params, setParams] = useState<QueryParams>({
     page: 1,
     limit: 10,
@@ -58,12 +66,13 @@ export function CategoryManagementPanel() {
   });
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<AdminCategory | null>(null);
-  const categoriesQuery = useAdminCategories(params);
+  const categoriesQuery = useAdminCategories({ ...params, vertical });
   const allCategoriesQuery = useAdminCategories({
     page: 1,
     limit: 100,
     sortBy: "title",
     sortOrder: "asc",
+    vertical,
   });
   const createCategory = useCreateCategory();
   const updateCategory = useUpdateCategory();
@@ -182,6 +191,7 @@ export function CategoryManagementPanel() {
               <TableHeader>
                 <TableRow className="border-border hover:bg-transparent">
                   <TableHead className="px-4 text-muted-foreground">Category</TableHead>
+                  <TableHead className="text-muted-foreground">Catalog</TableHead>
                   <TableHead className="text-muted-foreground">Parent</TableHead>
                   <TableHead className="text-muted-foreground">Sort</TableHead>
                   <TableHead className="text-muted-foreground">Home</TableHead>
@@ -205,6 +215,11 @@ export function CategoryManagementPanel() {
                       <div className="text-xs text-muted-foreground">
                         {category.slug}
                       </div>
+                    </TableCell>
+                    <TableCell>
+                      <Badge variant="outline" className="border-border text-xs text-muted-foreground">
+                        {verticalLabel(category.vertical)}
+                      </Badge>
                     </TableCell>
                     <TableCell className="text-muted-foreground">
                       {parentTitle(category.parentId) ? (
@@ -320,7 +335,11 @@ function CategoryForm({
   onCancel: () => void;
   isPending: boolean;
 }) {
+  const { vertical: activeVertical } = useAdminVerticalStore();
   const [title, setTitle] = useState(category?.title || "");
+  const [vertical, setVertical] = useState<ScopedVertical>(
+    category?.vertical || defaultCatalogVertical(activeVertical),
+  );
   const [description, setDescription] = useState(category?.description || "");
   const [parentId, setParentId] = useState(parentIdValue(category?.parentId));
   const [priority, setPriority] = useState(String(category?.priority ?? ""));
@@ -355,6 +374,7 @@ function CategoryForm({
         isFeatured,
         isVisibleOnHome,
         homePosition: numericOrUndefined(homePosition),
+        vertical,
         seo: {
           metaTitle: optionalValue(seoTitle),
           metaDescription: optionalValue(seoDescription),
@@ -387,6 +407,17 @@ function CategoryForm({
               {item.title}
             </option>
           ))}
+      </select>
+      <select
+        value={vertical}
+        onChange={(event) => setVertical(event.target.value as ScopedVertical)}
+        className={selectClass}
+        aria-label="Category vertical"
+      >
+        <option value="CLOTHING">Clothing</option>
+        <option value="JEWELERY">Jewelry</option>
+        <option value="FOOD">Food</option>
+        <option value="GLOBAL">Global (All)</option>
       </select>
       <Input
         value={priority}

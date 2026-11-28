@@ -10,6 +10,7 @@ export interface IBanner extends Document {
     redirectId?: mongoose.Types.ObjectId;
     externalUrl?: string;
     placement: "home_top" | "home_middle" | "category";
+    vertical?: "CLOTHING" | "JEWELERY" | "FOOD" | "GLOBAL";
     priority: number;
     startDate?: Date;
     endDate?: Date;

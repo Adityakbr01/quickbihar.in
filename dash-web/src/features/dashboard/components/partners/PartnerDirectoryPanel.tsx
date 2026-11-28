@@ -67,6 +67,7 @@ import {
 import { inputClass, selectClass, textareaClass } from "../types";
 import { EmptyState, LoadingState, PaginationFooter } from "../shared/TableHelpers";
 import { PayoutPartnerBadge, StatusBadge } from "../badges";
+import { useAdminVerticalStore } from "../../store/verticalStore";
 
 type PartnerKind = "seller" | "rider";
 
@@ -82,11 +83,12 @@ const detailTabs = ["Overview", "Orders", "Transactions", "Reports"] as const;
 type DetailTab = (typeof detailTabs)[number];
 
 export function SellerDirectoryPanel() {
+  const { vertical } = useAdminVerticalStore();
   const [params, setParams] = useState<AdminListParams>({
     search: "",
     status: "ALL",
   });
-  const sellersQuery = useAdminSellers(cleanListParams(params));
+  const sellersQuery = useAdminSellers(cleanListParams({ ...params, vertical }));
   return (
     <PartnerDirectoryContent
       kind="seller"

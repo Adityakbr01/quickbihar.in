@@ -287,10 +287,12 @@ export class OrderService {
             });
 
         // Determine primary order vertical from items
-        const isJeweleryOrder = (quote.processedItems || []).some(
-            (item: any) => item.vertical === "JEWELERY"
-        );
-        const orderVertical = isJeweleryOrder ? "JEWELERY" : "CLOTHING";
+        const itemVerticals = (quote.processedItems || []).map((item: any) => item.vertical);
+        const orderVertical = itemVerticals.includes("JEWELERY")
+            ? "JEWELERY"
+            : itemVerticals.includes("FOOD")
+                ? "FOOD"
+                : "CLOTHING";
 
         const order = await orderDAO.create({
             userId: new Types.ObjectId(userId) as any,

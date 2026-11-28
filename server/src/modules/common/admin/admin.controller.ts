@@ -55,8 +55,9 @@ export const managementCatalog = asyncHandler(async (_req, res) => {
         return res.status(200).json(new ApiResponse(200, catalog, "Admin management catalog fetched successfully"));
     });
 
-export const dashboard = asyncHandler(async (_req, res) => {
-        const data = await AdminService.getDashboard();
+export const dashboard = asyncHandler(async (req, res) => {
+        const vertical = typeof req.query.vertical === "string" ? req.query.vertical : undefined;
+        const data = await AdminService.getDashboard(vertical);
         return res.status(200).json(new ApiResponse(200, data, "Admin dashboard fetched successfully"));
     });
 

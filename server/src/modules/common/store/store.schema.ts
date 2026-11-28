@@ -4,6 +4,7 @@ import { z } from "zod";
 export enum StoreType {
     CLOTHING = "CLOTHING",
     JEWELERY = "JEWELERY",
+    FOOD = "FOOD",
 }
 
 const optionalText = z.string().trim().optional();

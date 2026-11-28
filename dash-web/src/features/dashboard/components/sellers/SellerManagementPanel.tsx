@@ -30,9 +30,11 @@ import {
 } from "../shared/TableHelpers";
 import { selectClass, inputClass, formatDate } from "../../utils";
 import type { AdminListParams, ManagedPerson } from "../../api/adminManagement.api";
+import { useAdminVerticalStore } from "../../store/verticalStore";
 
 export function SellerManagementPanel() {
   const confirm = useConfirm();
+  const { vertical } = useAdminVerticalStore();
   const [params, setParams] = useState<AdminListParams>({
     page: 1,
     limit: 10,
@@ -42,7 +44,7 @@ export function SellerManagementPanel() {
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<any | null>(null);
 
-  const sellersQuery = useAdminSellers(params);
+  const sellersQuery = useAdminSellers({ ...params, vertical });
   const createSeller = useCreateSeller();
   const updateSeller = useUpdateSeller();
   const deleteSeller = useDeleteSeller();

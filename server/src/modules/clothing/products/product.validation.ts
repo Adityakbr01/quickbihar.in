@@ -17,7 +17,7 @@ export const createProductObjectSchema = z.object({
      isGstApplicable: z.preprocess((val) => val === "true" || val === true, z.boolean()).default(false),
      gstPercentage: z.coerce.number().default(0),
      
-     vertical: z.enum(["CLOTHING", "JEWELERY"]).optional().default("CLOTHING"),
+     vertical: z.enum(["CLOTHING", "JEWELERY", "FOOD"]).optional().default("CLOTHING"),
      
      // Support for both JSON string (multipart) and object
     variants: z.preprocess(

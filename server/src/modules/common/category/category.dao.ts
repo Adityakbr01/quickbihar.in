@@ -7,6 +7,7 @@
  */
 import { Category } from "./category.model";
 import type { CreateCategoryBody, UpdateCategoryBody } from "./category.validation";
+import { buildCategoryVerticalCondition } from "@/utils/verticalFilter";
 
 /** Persist a new category (title already slugified by the service). */
 export async function create(data: CreateCategoryBody & { slug: string }) {
@@ -23,14 +24,26 @@ export async function findAll(query: any = {}) {
     const limit = Math.min(Math.max(Number(query.limit) || 20, 1), 100);
     const skip = (page - 1) * limit;
     const filter: any = {};
+    const andConditions: any[] = [];
 
     if (query.search) {
         const searchRegex = new RegExp(String(query.search).trim(), "i");
-        filter.$or = [
-            { title: searchRegex },
-            { slug: searchRegex },
-            { description: searchRegex },
-        ];
+        andConditions.push({
+            $or: [
+                { title: searchRegex },
+                { slug: searchRegex },
+                { description: searchRegex },
+            ],
+        });
+    }
+
+    const verticalCond = buildCategoryVerticalCondition(query.vertical);
+    if (verticalCond) {
+        andConditions.push(verticalCond);
+    }
+
+    if (andConditions.length) {
+        filter.$and = andConditions;
     }
 
     if (query.status === "active") filter.isActive = true;

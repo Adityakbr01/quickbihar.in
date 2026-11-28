@@ -5,6 +5,7 @@ export const listPeopleSchema = z.object({
     role: z.nativeEnum(RoleEnum).optional(),
     search: z.string().trim().optional(),
     status: z.enum(["active", "blocked", "verified", "unverified", "deleted", "PENDING", "APPROVED", "REJECTED"]).optional(),
+    vertical: z.enum(["CLOTHING", "JEWELERY", "FOOD", "ALL"]).optional(),
 });
 
 export const blockUserSchema = z.object({

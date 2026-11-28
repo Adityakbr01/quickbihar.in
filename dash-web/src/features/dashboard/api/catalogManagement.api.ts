@@ -125,6 +125,7 @@ export interface AdminCoupon {
   usageLimit: number;
   usedCount: number;
   usageLimitPerUser: number;
+  vertical?: ScopedVertical;
   isActive: boolean;
   createdAt?: string;
 }
@@ -140,6 +141,7 @@ export interface CouponPayload {
   usageLimitPerUser?: number;
   startDate?: string;
   endDate: string;
+  vertical?: ScopedVertical;
   isActive?: boolean;
 }
 
@@ -151,7 +153,8 @@ export interface ProductVariantPayload {
   sku?: string;
 }
 
-export type ProductVertical = "CLOTHING" | "JEWELERY";
+export type ProductVertical = "CLOTHING" | "JEWELERY" | "FOOD";
+export type ScopedVertical = ProductVertical | "GLOBAL";
 
 export interface JeweleryDetailsPayload {
   metalType?: string;
@@ -318,6 +321,7 @@ export interface AdminBanner {
   redirectId?: string;
   externalUrl?: string;
   placement: "home_top" | "home_middle" | "category";
+  vertical?: ScopedVertical;
   priority: number;
   startDate?: string;
   endDate?: string;
@@ -340,6 +344,7 @@ export interface BannerPayload {
   redirectId?: string;
   externalUrl?: string;
   placement?: "home_top" | "home_middle" | "category";
+  vertical?: ScopedVertical;
   priority?: number;
   startDate?: string;
   endDate?: string;
@@ -356,6 +361,7 @@ export interface AdminSizeChart {
   fields: string[];
   data: Array<Record<string, string | number>>;
   howToMeasure?: string[];
+  vertical?: ProductVertical;
 }
 
 export interface AdminRefundPolicy {
@@ -409,6 +415,7 @@ export interface AdminCategory {
   isFeatured?: boolean;
   isVisibleOnHome?: boolean;
   homePosition?: number;
+  vertical?: ScopedVertical;
   seo?: {
     metaTitle?: string;
     metaDescription?: string;
@@ -427,6 +434,7 @@ export interface CategoryPayload {
   isFeatured?: boolean;
   isVisibleOnHome?: boolean;
   homePosition?: number;
+  vertical?: ScopedVertical;
   image?: string;
   banner?: string;
   seo?: {
@@ -503,6 +511,7 @@ const categoryFormData = (payload: CategoryPayload, image?: File) => {
   appendOptional(formData, "isFeatured", payload.isFeatured);
   appendOptional(formData, "isVisibleOnHome", payload.isVisibleOnHome);
   appendOptional(formData, "homePosition", payload.homePosition);
+  appendOptional(formData, "vertical", payload.vertical);
   appendOptional(formData, "image", payload.image);
   appendOptional(formData, "banner", payload.banner);
   appendOptional(formData, "seo", payload.seo);
@@ -518,6 +527,7 @@ const bannerFormData = (payload: BannerPayload, image?: File) => {
   appendOptional(formData, "redirectId", payload.redirectId);
   appendOptional(formData, "externalUrl", payload.externalUrl);
   appendOptional(formData, "placement", payload.placement);
+  appendOptional(formData, "vertical", payload.vertical);
   appendOptional(formData, "priority", payload.priority);
   appendOptional(formData, "startDate", payload.startDate);
   appendOptional(formData, "endDate", payload.endDate);
@@ -627,8 +637,8 @@ export const catalogManagementApi = {
     return response.data.data;
   },
 
-  getSizeCharts: async (): Promise<AdminSizeChart[]> => {
-    const response = await axiosInstance.get("/size-charts/my");
+  getSizeCharts: async (params?: { vertical?: string }): Promise<AdminSizeChart[]> => {
+    const response = await axiosInstance.get("/size-charts/my", { params });
     return response.data.data;
   },
 
@@ -647,8 +657,8 @@ export const catalogManagementApi = {
     return response.data.data;
   },
 
-  getAdminBanners: async (): Promise<AdminBanner[]> => {
-    const response = await axiosInstance.get("/banners/all");
+  getAdminBanners: async (params?: { vertical?: string }): Promise<AdminBanner[]> => {
+    const response = await axiosInstance.get("/banners/all", { params });
     return response.data.data;
   },
 

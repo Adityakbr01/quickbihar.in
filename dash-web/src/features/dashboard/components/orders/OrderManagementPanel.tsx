@@ -38,6 +38,7 @@ import {
   useAdminSettleCod,
   useManagedPeople,
 } from "../../hooks/useAdminManagement";
+import { useAdminVerticalStore } from "../../store/verticalStore";
 import {
   inputClass,
   selectClass,
@@ -74,6 +75,7 @@ const subOrderStatuses = [
 export function OrderManagementPanel() {
   const confirm = useConfirm();
   useFulfillmentRealtime();
+  const { vertical } = useAdminVerticalStore();
   const [params, setParams] = useState({
     page: 1,
     limit: 10,
@@ -86,7 +88,7 @@ export function OrderManagementPanel() {
   const [timelineSubOrder, setTimelineSubOrder] = useState<any | null>(null);
 
   // Fetch admin sub-orders
-  const subOrdersQuery = useAdminSubOrders(params);
+  const subOrdersQuery = useAdminSubOrders({ ...params, vertical });
   const subOrders = subOrdersQuery.data?.data || [];
 
   // Fetch online delivery riders for assignment lookup
