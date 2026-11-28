@@ -17,6 +17,11 @@ const ContentManagementPanel = lazy(() =>
     default: m.ContentManagementPanel,
   })),
 );
+const AppHomeManagementPanel = lazy(() =>
+  import("@/features/dashboard/components/storefront/AppHomeManagementPanel").then((m) => ({
+    default: m.AppHomeManagementPanel,
+  })),
+);
 const InventoryLogisticsPanel = lazy(() =>
   import("@/features/dashboard/components/inventory/InventoryLogisticsPanel").then((m) => ({
     default: m.InventoryLogisticsPanel,
@@ -170,7 +175,10 @@ export default function AdminDashboardPage() {
   const needsPeopleDirectory = activeSection === "people";
   const needsPeopleLists = ["people", "products", "seller-mall", "payouts"].includes(activeSection);
   const needsStoreConfig = activeSection === "store-configuration";
-  const needsMalls = activeSection === "overview" || activeSection === "seller-mall";
+  const needsMalls =
+    activeSection === "overview" ||
+    activeSection === "seller-mall" ||
+    activeSection === "app-home";
 
   const dashboardQuery = useAdminDashboard();
   const catalogQuery = useManagementCatalog({ enabled: needsStoreConfig });
@@ -338,6 +346,16 @@ export default function AdminDashboardPage() {
                     payouts={dashboardQuery.data?.recentPayouts || []}
                     malls={malls}
                     topMalls={dashboardQuery.data?.topMalls || []}
+                    onNavigate={changeSection}
+                  />
+                </div>
+              )}
+
+              {activeSection === "app-home" && (
+                <div className="animate-in-fade-slide">
+                  <AppHomeManagementPanel
+                    malls={malls}
+                    mallsLoading={mallsQuery.isLoading}
                     onNavigate={changeSection}
                   />
                 </div>

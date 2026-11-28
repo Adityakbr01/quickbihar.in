@@ -4,6 +4,7 @@ import {
   CircleDollarSign,
   ClipboardList,
   Image as ImageIcon,
+  LayoutGrid,
   Package,
   ShieldCheck,
   Store,
@@ -423,6 +424,7 @@ export function OverviewSection({
  */
 function QuickActions({ onNavigate }: { onNavigate: (section: AdminSection) => void }) {
   const actions: Array<{ label: string; icon: ReactNode; section: AdminSection }> = [
+    { label: "App Home Hub", icon: <LayoutGrid className="h-3.5 w-3.5" />, section: "app-home" },
     { label: "Add Product", icon: <Package className="h-3.5 w-3.5" />, section: "products" },
     { label: "Create Coupon", icon: <TicketPercent className="h-3.5 w-3.5" />, section: "coupons" },
     { label: "New Banner", icon: <ImageIcon className="h-3.5 w-3.5" />, section: "banners" },

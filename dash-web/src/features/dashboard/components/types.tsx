@@ -8,6 +8,7 @@ import {
   FileText,
   Image as ImageIcon,
   LayoutDashboard,
+  LayoutGrid,
   MailPlus,
   Bell,
   Megaphone,
@@ -24,6 +25,7 @@ import {
 
 export type AdminSection =
   | "overview"
+  | "app-home"
   | "orders"
   | "products"
   | "categories"
@@ -76,6 +78,7 @@ export const textareaClass =
 
 export const sectionLabels: Record<AdminSection, string> = {
   overview: "Overview",
+  "app-home": "App Home & Display",
   orders: "Order Management",
   products: "Product Management",
   categories: "Category Management",
@@ -101,6 +104,7 @@ export const sectionLabels: Record<AdminSection, string> = {
 
 export const adminSectionPathSegments: Record<AdminSection, string> = {
   overview: "",
+  "app-home": "App-Home",
   orders: "Orders",
   products: "Products",
   categories: "Categories",
@@ -127,6 +131,11 @@ export const adminSectionPathSegments: Record<AdminSection, string> = {
 const adminSectionAliases: Record<string, AdminSection> = {
   dashboard: "overview",
   overview: "overview",
+  "app-home": "app-home",
+  "home-display": "app-home",
+  storefront: "app-home",
+  showcase: "app-home",
+  "top-malls": "app-home",
   orders: "orders",
   order: "orders",
   products: "products",
@@ -219,6 +228,16 @@ export const navigationGroups: Array<{
         id: "reports-analytics",
         label: "Reports & Insights",
         icon: <BarChart3 className="h-4 w-4" />,
+      },
+    ],
+  },
+  {
+    title: "App Storefront",
+    items: [
+      {
+        id: "app-home",
+        label: "App Home & Display",
+        icon: <LayoutGrid className="h-4 w-4" />,
       },
     ],
   },
