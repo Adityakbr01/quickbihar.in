@@ -170,6 +170,18 @@ export interface JeweleryDetailsPayload {
   certUrl?: string;
 }
 
+export interface FoodDetailsPayload {
+  dietaryType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
+  spiceLevel?: "NONE" | "MILD" | "MEDIUM" | "SPICY";
+  prepTimeMinutes?: number;
+  servingSize?: string;
+  calories?: number;
+  allergens?: string[];
+  isPerishable?: boolean;
+  shelfLifeHours?: number;
+  fssaiLicenseNo?: string;
+}
+
 export const JEWELERY_PURITIES = [
   "24K",
   "22K",
@@ -200,6 +212,7 @@ export interface AdminProduct {
   totalStock?: number;
   vertical?: ProductVertical;
   jeweleryDetails?: JeweleryDetailsPayload;
+  foodDetails?: FoodDetailsPayload;
   sizeChartId?: string | AdminSizeChart;
   isGstApplicable?: boolean;
   gstPercentage?: number;
@@ -267,6 +280,7 @@ export interface ProductPayload {
   variants: ProductVariantPayload[];
   vertical?: ProductVertical;
   jeweleryDetails?: JeweleryDetailsPayload;
+  foodDetails?: FoodDetailsPayload;
   details?: {
     sku?: string;
     fit?: string;
@@ -484,6 +498,7 @@ const productFormData = (payload: ProductPayload, images?: File[]) => {
   appendOptional(formData, "variants", payload.variants);
   appendOptional(formData, "vertical", payload.vertical);
   appendOptional(formData, "jeweleryDetails", payload.jeweleryDetails);
+  appendOptional(formData, "foodDetails", payload.foodDetails);
   appendOptional(formData, "details", payload.details);
   appendOptional(formData, "tags", payload.tags);
   appendOptional(formData, "seo", payload.seo);

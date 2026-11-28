@@ -32,16 +32,35 @@ export async function findAllBanners(query: any = {}) {
  */
 export async function findActiveBanners(filters: any = {}) {
     const now = new Date();
-    const baseQuery: any = {
-        isActive: true,
-        $and: [
-            { $or: [{ approvalStatus: "APPROVED" }, { approvalStatus: { $exists: false } }] },
-            { $or: [{ startDate: { $lte: now } }, { startDate: { $exists: false } }, { startDate: null }] },
-            { $or: [{ endDate: { $gte: now } }, { endDate: { $exists: false } }, { endDate: null }] }
-        ]
-    };
+    const { vertical, ...restFilters } = filters || {};
+    const andConditions: any[] = [
+        { $or: [{ approvalStatus: "APPROVED" }, { approvalStatus: { $exists: false } }] },
+        { $or: [{ startDate: { $lte: now } }, { startDate: { $exists: false } }, { startDate: null }] },
+        { $or: [{ endDate: { $gte: now } }, { endDate: { $exists: false } }, { endDate: null }] },
+    ];
 
-    const query = { ...baseQuery, ...filters };
+    if (vertical && vertical !== "ALL") {
+        if (vertical === "CLOTHING") {
+            andConditions.push({
+                $or: [
+                    { vertical: "CLOTHING" },
+                    { vertical: "GLOBAL" },
+                    { vertical: { $exists: false } },
+                    { vertical: null },
+                ],
+            });
+        } else {
+            andConditions.push({
+                $or: [{ vertical }, { vertical: "GLOBAL" }],
+            });
+        }
+    }
+
+    const query: any = {
+        isActive: true,
+        ...restFilters,
+        $and: andConditions,
+    };
 
     return await Banner.find(query).sort({ priority: -1, createdAt: -1 });
 }

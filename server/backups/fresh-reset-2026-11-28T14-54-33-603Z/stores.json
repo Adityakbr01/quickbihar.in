@@ -1,0 +1,118 @@
+[
+ {
+  "_id": "6a9c30b4443d4e1d0c9729fb",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "name": "Aditya Fashion Mall",
+  "storeImages": [
+   "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+   "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_atrium_1789053609997_2bSYT2LUY.jpg",
+   "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_showroom_1789053611671_IXmliXooe.jpg"
+  ],
+  "type": "CLOTHING",
+  "address": {
+   "line1": "एनएच-84Bhojpur Kadim",
+   "city": "Dumraon",
+   "state": "Buxar",
+   "pincode": "802133",
+   "country": "India",
+   "postalCode": "802133"
+  },
+  "contact": {
+   "email": "aditykbr01@gmail.com",
+   "phone": "09304922632"
+  },
+  "categoryConfig": {
+   "subcategories": [],
+   "assignedByAdmin": false
+  },
+  "deliveryConfig": {
+   "deliveryAreas": [
+    "Dumraon"
+   ],
+   "shippingFee": 0,
+   "freeShippingThreshold": 0
+  },
+  "seo": {
+   "storeTitle": "Aditya Fashion Mall",
+   "metaTitle": "Aditya Fashion Mall",
+   "metaDescription": "Welcome to Aditya Fashion Mall"
+  },
+  "currentLocation": {
+   "type": "Point",
+   "coordinates": [
+    84.151218,
+    25.584013
+   ]
+  },
+  "isOpen": true,
+  "isActive": true,
+  "isVerified": true,
+  "isSetupComplete": true,
+  "setupCompletedAt": "2026-09-19T07:09:04.035Z",
+  "setupMissingFields": [],
+  "timings": [],
+  "createdAt": "2026-09-05T15:09:40.378Z",
+  "updatedAt": "2026-09-19T07:09:04.037Z",
+  "bannerUrl": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+  "logoUrl": "https://ik.imagekit.io/k2n57ywshu/malls/logos/aditya_fashion_mall_logo_1789051559435_GZSbjLXlr.jpg",
+  "description": "",
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "deliveryRadiusKm": 20
+ },
+ {
+  "_id": "6a9c318e443d4e1d0c972a10",
+  "sellerId": "6a9c3102443d4e1d0c9729fc",
+  "name": "Nandani Fashion Hub (Dumaron)",
+  "storeImages": [],
+  "type": "CLOTHING",
+  "address": {
+   "line1": "Naya bhojpur ambedkar nagar",
+   "city": "Dumaron",
+   "state": "Bihar",
+   "pincode": "802133",
+   "country": "India",
+   "postalCode": "802133"
+  },
+  "contact": {
+   "email": "guest689254@gmail.com",
+   "phone": "9507712255"
+  },
+  "categoryConfig": {
+   "subcategories": [],
+   "assignedByAdmin": false
+  },
+  "deliveryConfig": {
+   "deliveryAreas": [
+    "Dumaron"
+   ],
+   "shippingFee": 0,
+   "freeShippingThreshold": 0
+  },
+  "seo": {
+   "storeTitle": "Nandani Fashion Hub (Dumaron)",
+   "metaTitle": "Nandani Fashion Hub (Dumaron)",
+   "metaDescription": "Welcome to Nandani Fashion Hub (Dumaron)"
+  },
+  "currentLocation": {
+   "type": "Point",
+   "coordinates": [
+    85.1376,
+    25.5941
+   ]
+  },
+  "isOpen": true,
+  "isActive": true,
+  "isVerified": true,
+  "isSetupComplete": true,
+  "setupCompletedAt": "2026-09-05T15:13:18.616Z",
+  "setupMissingFields": [],
+  "timings": [],
+  "createdAt": "2026-09-05T15:13:18.630Z",
+  "updatedAt": "2026-09-05T15:13:18.630Z"
+ }
+]

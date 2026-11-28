@@ -23,6 +23,7 @@ import { ENV } from "@/config/env.config";
 import { sellerSettlementService } from "@/modules/common/seller/sellerSettlement.service";
 import { razorpay } from "@/utils/razorpay.util";
 import * as ProductDAO from "@/modules/clothing/products/product.dao";
+import { buildSubOrderVerticalCondition } from "@/utils/verticalFilter";
 
 // GPS distance calculation utility
 const finiteLocation = (location?: any) => {
@@ -1340,13 +1341,9 @@ export class SubOrderService {
         if (query.riderId) {
             filter["delivery.riderId"] = new Types.ObjectId(query.riderId);
         }
-        if (query.vertical && query.vertical !== "ALL") {
-            const storeFilter =
-                query.vertical === "CLOTHING"
-                    ? { $or: [{ type: "CLOTHING" }, { type: { $exists: false } }, { type: null }] }
-                    : { type: query.vertical };
-            const storeIds = await Store.find(storeFilter).distinct("_id");
-            filter.storeId = { $in: storeIds };
+        const subVerticalCond = await buildSubOrderVerticalCondition(query.vertical);
+        if (subVerticalCond) {
+            filter.$and = [...(filter.$and || []), subVerticalCond];
         }
         if (query.search) {
             filter.$or = [
@@ -1652,6 +1649,13 @@ export class SubOrderService {
 
         if (![SubOrderStatus.PICKED_UP, SubOrderStatus.IN_TRANSIT, SubOrderStatus.NEAR_CUSTOMER, SubOrderStatus.DELIVERED, SubOrderStatus.COMPLETED].includes(subOrder.status)) {
             throw new ApiError(400, "Return can only be initiated after pickup or delivery");
+        }
+
+        if (subOrder.vertical === "FOOD" || subOrder.packageDetails?.isPerishable) {
+            throw new ApiError(
+                400,
+                "Fresh food orders are perishable and cannot be returned. Please contact support for quality or missing-item issues.",
+            );
         }
 
         // Once delivered, returns are only allowed inside the configured return window.

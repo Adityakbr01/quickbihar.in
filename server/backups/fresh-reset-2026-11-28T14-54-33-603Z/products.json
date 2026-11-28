@@ -1,0 +1,4511 @@
+[
+ {
+  "_id": "6aa2c2b12d4e39dc14563db2",
+  "slug": "royal-oxford-pure-cotton-slim-fit-casual-shirt",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "Aditya Classics",
+  "category": "Shirts & T-Shirts",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:08.370Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Crafted from 100% long-staple combed cotton, this Oxford button-down shirt offers unmatched breathability and a sharp silhouette. Perfect for formal meetings and casual evenings.",
+  "details": {
+   "fit": "Slim Fit",
+   "pattern": "Solid",
+   "material": "100% Cotton",
+   "collar": "Button-Down",
+   "sleeve": "Full Sleeve",
+   "sku": "ADI-SHI-KFXU1"
+  },
+  "discountPercentage": 44,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Men",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "fileId": "6aa2c2b1ead997d09a592231",
+    "_id": "6aa2c2b0fbb5b8c19b3aaa80"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 1599,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 899,
+  "ratings": {
+   "average": 5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Royal Oxford Pure Cotton Slim Fit Casual Shirt | Aditya Fashion Mall",
+   "metaDescription": "100% Pure Oxford Cotton Slim Fit Shirt",
+   "keywords": [
+    "shirt",
+    "cotton",
+    "formal",
+    "casual",
+    "menswear"
+   ]
+  },
+  "shortDescription": "100% Pure Oxford Cotton Slim Fit Shirt",
+  "sizeChartId": "6a955e4648bd7c3cfd5c40a4",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Men's Shirts",
+  "tags": [
+   "shirt",
+   "cotton",
+   "formal",
+   "casual",
+   "menswear"
+  ],
+  "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+  "totalStock": 62,
+  "updatedAt": "2026-10-18T05:06:40.165Z",
+  "variants": [
+   {
+    "size": "38 (S)",
+    "color": "Navy Blue",
+    "price": 899,
+    "stock": 13,
+    "sku": "SHIRT-NVY-S"
+   },
+   {
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "price": 899,
+    "stock": 22,
+    "sku": "SHIRT-NVY-M"
+   },
+   {
+    "size": "42 (L)",
+    "color": "Navy Blue",
+    "price": 899,
+    "stock": 19,
+    "sku": "SHIRT-NVY-L"
+   },
+   {
+    "size": "44 (XL)",
+    "color": "Navy Blue",
+    "price": 899,
+    "stock": 8,
+    "sku": "SHIRT-NVY-XL"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aa2c2b32d4e39dc14563db3",
+  "slug": "supima-cotton-heavyweight-crew-neck-tshirt",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "Aditya Urban",
+  "category": "Shirts & T-Shirts",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:09.948Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "240 GSM pre-shrunk heavyweight Supima cotton tee with double-needle ribbed collar and dropped shoulders. Modern streetwear aesthetic built for all-day comfort.",
+  "details": {
+   "fit": "Oversized Fit",
+   "pattern": "Solid",
+   "material": "100% Supima Cotton",
+   "collar": "Crew Neck",
+   "sleeve": "Half Sleeve",
+   "sku": "ADI-SHI-NG62N"
+  },
+  "discountPercentage": 50,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Men",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_supima_tshirt_1789051568455_AwtHn0FoN.jpg",
+    "fileId": "6aa2c2b2ead997d09a592d43",
+    "_id": "6aa2c2b1fbb5b8c19b3aaa82"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 1199,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 599,
+  "ratings": {
+   "average": 4.5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Supima Cotton Heavyweight Crew Neck Oversized T-Shirt | Aditya Fashion Mall",
+   "metaDescription": "240 GSM Heavyweight Oversized Crew Tee",
+   "keywords": [
+    "tshirt",
+    "oversized",
+    "streetwear",
+    "supima",
+    "cotton"
+   ]
+  },
+  "shortDescription": "240 GSM Heavyweight Oversized Crew Tee",
+  "sizeChartId": "6a955e4648bd7c3cfd5c40a3",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Men's T-Shirts",
+  "tags": [
+   "tshirt",
+   "oversized",
+   "streetwear",
+   "supima",
+   "cotton"
+  ],
+  "title": "Supima Cotton Heavyweight Crew Neck Oversized T-Shirt",
+  "totalStock": 70,
+  "updatedAt": "2026-09-19T08:43:40.468Z",
+  "variants": [
+   {
+    "size": "S",
+    "color": "Olive Green",
+    "price": 599,
+    "stock": 15,
+    "sku": "TSHIRT-OLV-S"
+   },
+   {
+    "size": "M",
+    "color": "Olive Green",
+    "price": 599,
+    "stock": 25,
+    "sku": "TSHIRT-OLV-M"
+   },
+   {
+    "size": "L",
+    "color": "Olive Green",
+    "price": 599,
+    "stock": 20,
+    "sku": "TSHIRT-OLV-L"
+   },
+   {
+    "size": "XL",
+    "color": "Olive Green",
+    "price": 599,
+    "stock": 10,
+    "sku": "TSHIRT-OLV-XL"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aa2c2b52d4e39dc14563db4",
+  "slug": "heritage-banarasi-katan-silk-wedding-saree-pure-zari",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "Aditya Handlooms",
+  "category": "Sarees",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:12.139Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Traditional hand-woven pure Katan Silk saree from the master weavers of Varanasi. Adorned with floral jaal motifs and an opulent golden zari border and pallu. Includes matching unstitched blouse piece.",
+  "details": {
+   "fit": "Regular",
+   "pattern": "Woven Zari Work",
+   "material": "Pure Katan Silk",
+   "washCare": "Dry Clean Only",
+   "sku": "ADI-SAR-JYM2V"
+  },
+  "discountPercentage": 50,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_banarasi_silk_saree_1789051570252_5wxqs2Hf8.jpg",
+    "fileId": "6aa2c2b4ead997d09a593d58",
+    "_id": "6aa2c2b4fbb5b8c19b3aaa84"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 5999,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 2999,
+  "ratings": {
+   "average": 5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Heritage Banarasi Katan Silk Wedding Saree with Pure Zari Border | Aditya Fashion Mall",
+   "metaDescription": "Authentic Handloom Katan Silk Wedding Saree with Zari",
+   "keywords": [
+    "saree",
+    "silk",
+    "banarasi",
+    "wedding",
+    "festive",
+    "traditional"
+   ]
+  },
+  "shortDescription": "Authentic Handloom Katan Silk Wedding Saree with Zari",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Banarasi Silk Sarees",
+  "tags": [
+   "saree",
+   "silk",
+   "banarasi",
+   "wedding",
+   "festive",
+   "traditional"
+  ],
+  "title": "Heritage Banarasi Katan Silk Wedding Saree with Pure Zari Border",
+  "totalStock": 30,
+  "updatedAt": "2026-09-19T08:43:41.299Z",
+  "variants": [
+   {
+    "size": "Free Size",
+    "color": "Crimson Red & Gold",
+    "price": 2999,
+    "stock": 20,
+    "sku": "SAREE-BAN-RED"
+   },
+   {
+    "size": "Free Size",
+    "color": "Royal Emerald & Gold",
+    "price": 2999,
+    "stock": 10,
+    "sku": "SAREE-BAN-GRN"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aa2c2b72d4e39dc14563db5",
+  "slug": "chanderi-floral-anarkali-kurti-palazzo-organza-dupatta",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "Aditya Ethnic",
+  "category": "Kurtis & Suits",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:14.187Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Step into effortless grace with this 3-piece festive ethnic set. Features delicate gotta patti hand embroidery on the yoke, flared Anarkali silhouette, matching palazzo, and a gossamer organza dupatta.",
+  "details": {
+   "fit": "Flared Anarkali",
+   "pattern": "Floral Embroidery",
+   "material": "Chanderi Silk Blend",
+   "sleeve": "3/4th Sleeve",
+   "sku": "ADI-KUR-FFPHU"
+  },
+  "discountPercentage": 48,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_anarkali_kurti_set_1789051572472_rgkbiqmjn.jpg",
+    "fileId": "6aa2c2b6ead997d09a5953c9",
+    "_id": "6aa2c2b6fbb5b8c19b3aaa86"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 2899,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 1499,
+  "ratings": {
+   "average": 5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Chanderi Floral Anarkali Kurti with Flared Palazzo & Organza Dupatta | Aditya Fashion Mall",
+   "metaDescription": "3-Piece Embroidered Chanderi Kurti & Palazzo Set",
+   "keywords": [
+    "kurti",
+    "anarkali",
+    "suit-set",
+    "ethnic",
+    "chanderi"
+   ]
+  },
+  "shortDescription": "3-Piece Embroidered Chanderi Kurti & Palazzo Set",
+  "sizeChartId": "6a955e4648bd7c3cfd5c40a6",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Kurtis & Kurta Sets",
+  "tags": [
+   "kurti",
+   "anarkali",
+   "suit-set",
+   "ethnic",
+   "chanderi"
+  ],
+  "title": "Chanderi Floral Anarkali Kurti with Flared Palazzo & Organza Dupatta",
+  "totalStock": 55,
+  "updatedAt": "2026-09-19T08:43:42.111Z",
+  "variants": [
+   {
+    "size": "S",
+    "color": "Blush Peach",
+    "price": 1499,
+    "stock": 10,
+    "sku": "KURTI-PCH-S"
+   },
+   {
+    "size": "M",
+    "color": "Blush Peach",
+    "price": 1499,
+    "stock": 18,
+    "sku": "KURTI-PCH-M"
+   },
+   {
+    "size": "L",
+    "color": "Blush Peach",
+    "price": 1499,
+    "stock": 15,
+    "sku": "KURTI-PCH-L"
+   },
+   {
+    "size": "XL",
+    "color": "Blush Peach",
+    "price": 1499,
+    "stock": 12,
+    "sku": "KURTI-PCH-XL"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aa2c2b92d4e39dc14563db6",
+  "slug": "indigo-dark-washed-stretchable-slim-fit-denim-jeans",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "Aditya Denim",
+  "category": "Jeans",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:15.868Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Engineered with 98% cotton and 2% elastane for optimum 4-way stretch and retention. Features subtle whiskers, mid-rise contour waistband, and antique brass hardware.",
+  "details": {
+   "fit": "Slim Fit",
+   "pattern": "Clean Whisker Wash",
+   "material": "98% Cotton 2% Elastane",
+   "washCare": "Machine Wash Cold",
+   "sku": "ADI-JEA-1D109"
+  },
+  "discountPercentage": 50,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Men",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_indigo_jeans_1789051574271_Hj_9r3sMG.jpg",
+    "fileId": "6aa2c2b8ead997d09a596463",
+    "_id": "6aa2c2b7fbb5b8c19b3aaa88"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 2199,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 1099,
+  "ratings": {
+   "average": 4.5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Indigo Dark Washed Stretchable Slim Fit Denim Jeans | Aditya Fashion Mall",
+   "metaDescription": "Premium 4-Way Stretch Indigo Slim Jeans",
+   "keywords": [
+    "jeans",
+    "denim",
+    "stretchable",
+    "slim-fit",
+    "indigo"
+   ]
+  },
+  "shortDescription": "Premium 4-Way Stretch Indigo Slim Jeans",
+  "sizeChartId": "6a955e4648bd7c3cfd5c40a5",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Men's Slim Fit Jeans",
+  "tags": [
+   "jeans",
+   "denim",
+   "stretchable",
+   "slim-fit",
+   "indigo"
+  ],
+  "title": "Indigo Dark Washed Stretchable Slim Fit Denim Jeans",
+  "totalStock": 68,
+  "updatedAt": "2026-09-19T08:43:42.995Z",
+  "variants": [
+   {
+    "size": "30",
+    "color": "Dark Indigo",
+    "price": 1099,
+    "stock": 12,
+    "sku": "JEANS-IND-30"
+   },
+   {
+    "size": "32",
+    "color": "Dark Indigo",
+    "price": 1099,
+    "stock": 20,
+    "sku": "JEANS-IND-32"
+   },
+   {
+    "size": "34",
+    "color": "Dark Indigo",
+    "price": 1099,
+    "stock": 18,
+    "sku": "JEANS-IND-34"
+   },
+   {
+    "size": "36",
+    "color": "Dark Indigo",
+    "price": 1099,
+    "stock": 10,
+    "sku": "JEANS-IND-36"
+   },
+   {
+    "size": "38",
+    "color": "Dark Indigo",
+    "price": 1099,
+    "stock": 8,
+    "sku": "JEANS-IND-38"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aa2c2bb2d4e39dc14563db9",
+  "slug": "royal-handcrafted-raw-silk-kurta-embroidered-nehru-jacket",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "Aditya Heritage",
+  "category": "Ethnic Wear",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:17.580Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Regal festive ensemble featuring a pure raw silk full-sleeve kurta paired with an intricately thread-embroidered Mandarin collar Nehru jacket and churidar pajama.",
+  "details": {
+   "fit": "Tailored Fit",
+   "pattern": "Thread Embroidery",
+   "material": "Raw Silk Blend",
+   "collar": "Mandarin Collar",
+   "sku": "ADI-ETH-WP3BX"
+  },
+  "discountPercentage": 49,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Men",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_silk_kurta_1789051575955_jSoUrFA9A.jpg",
+    "fileId": "6aa2c2baead997d09a597325",
+    "_id": "6aa2c2b9fbb5b8c19b3aaa8a"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 4299,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 2199,
+  "ratings": {
+   "average": 5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket | Aditya Fashion Mall",
+   "metaDescription": "Festive Raw Silk Kurta Set with Embroidered Nehru Jacket",
+   "keywords": [
+    "kurta",
+    "ethnic",
+    "nehru-jacket",
+    "wedding",
+    "festive"
+   ]
+  },
+  "shortDescription": "Festive Raw Silk Kurta Set with Embroidered Nehru Jacket",
+  "sizeChartId": "6a955e4648bd7c3cfd5c40a4",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Men's Kurtas & Ethnic",
+  "tags": [
+   "kurta",
+   "ethnic",
+   "nehru-jacket",
+   "wedding",
+   "festive"
+  ],
+  "title": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket",
+  "totalStock": 39,
+  "updatedAt": "2026-10-18T05:06:40.184Z",
+  "variants": [
+   {
+    "size": "38 (S)",
+    "color": "Ivory & Maroon",
+    "price": 2199,
+    "stock": 8,
+    "sku": "KURTA-IVR-38"
+   },
+   {
+    "size": "40 (M)",
+    "color": "Ivory & Maroon",
+    "price": 2199,
+    "stock": 14,
+    "sku": "KURTA-IVR-40"
+   },
+   {
+    "size": "42 (L)",
+    "color": "Ivory & Maroon",
+    "price": 2199,
+    "stock": 12,
+    "sku": "KURTA-IVR-42"
+   },
+   {
+    "size": "44 (XL)",
+    "color": "Ivory & Maroon",
+    "price": 2199,
+    "stock": 5,
+    "sku": "KURTA-IVR-44"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aa2c2bd2d4e39dc14563dbc",
+  "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+  "__v": 0,
+  "approvalStatus": "PENDING_REVIEW",
+  "brand": "Aditya Juniors",
+  "category": "Kids Wear",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+   "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-10T14:46:20.059Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+  "details": {
+   "fit": "Comfort Fit",
+   "pattern": "Jacquard Weave",
+   "material": "Silk Blend with Cotton Lining",
+   "sku": "ADI-KID-DEH20"
+  },
+  "discountPercentage": 47,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Kids",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+    "fileId": "6aa2c2bcead997d09a598863",
+    "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": false,
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "originalPrice": 1499,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 799,
+  "ratings": {
+   "average": 5,
+   "count": 2
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+   "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "keywords": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ]
+  },
+  "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Boys Clothing",
+  "tags": [
+   "kids",
+   "boys",
+   "kurta",
+   "festive",
+   "ethnic"
+  ],
+  "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+  "totalStock": 46,
+  "updatedAt": "2026-09-19T08:43:44.749Z",
+  "variants": [
+   {
+    "size": "2-3Y",
+    "color": "Marigold Yellow",
+    "price": 799,
+    "stock": 9,
+    "sku": "KID-YEL-23"
+   },
+   {
+    "size": "4-5Y",
+    "color": "Marigold Yellow",
+    "price": 799,
+    "stock": 15,
+    "sku": "KID-YEL-45"
+   },
+   {
+    "size": "6-7Y",
+    "color": "Marigold Yellow",
+    "price": 799,
+    "stock": 12,
+    "sku": "KID-YEL-67"
+   },
+   {
+    "size": "8-9Y",
+    "color": "Marigold Yellow",
+    "price": 799,
+    "stock": 10,
+    "sku": "KID-YEL-89"
+   }
+  ],
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aae364ce420ec4277923ff6",
+  "title": "Mira 22K Yellow Gold Pear Ruby & Diamond Pendant Necklace",
+  "slug": "mira-22k-gold-pear-ruby-diamond-pendant-necklace",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "subCategory": "Necklace",
+  "gender": "Women",
+  "price": 34500,
+  "originalPrice": 39900,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_pear_ruby_pendant_1789811050387_6l5vvgrn4r.jpg",
+    "fileId": "6aae596cead997d09a8342aa",
+    "_id": "6aae597e9c50de6d191d1117"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "GLOBAL",
+  "variants": [
+   {
+    "size": "18 Inch",
+    "color": "22K Yellow Gold",
+    "price": 34500,
+    "stock": 12,
+    "sku": "QBJ-NK-RUBY-01"
+   }
+  ],
+  "totalStock": 12,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-JEW-0BRUL"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold",
+   "purity": "22K",
+   "hallmark": true,
+   "bisMark": "HUID-QB84920",
+   "gemstone": "Natural Burmese Ruby & Diamond",
+   "stoneWeightCt": 1.85,
+   "weightGrams": 5.4,
+   "makingCharge": 3200,
+   "wastagePct": 6,
+   "certNo": "BIS-QB-2026-0911"
+  },
+  "tags": [
+   "gold",
+   "necklace",
+   "ruby",
+   "diamond",
+   "pendant",
+   "hallmarked",
+   "luxury"
+  ],
+  "seo": {
+   "metaTitle": "Mira 22K Gold Pear Ruby & Diamond Pendant Necklace | QuickBihar Jewels",
+   "metaDescription": "Buy hallmarked 22K yellow gold pear ruby pendant necklace online on QuickBihar.",
+   "keywords": [
+    "gold necklace",
+    "ruby pendant",
+    "22k gold",
+    "quickbihar jewellery"
+   ]
+  },
+  "isFeatured": true,
+  "isTrending": true,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 14,
+  "createdAt": "2026-09-19T07:14:20.606Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0,
+  "description": "An exquisite hallmarked 22K yellow gold pendant necklace featuring a certified natural pear-shaped crimson ruby enveloped in a halo of sparkling micro-pave diamonds. Suspended from an elegant twisted curb chain. Perfect for celebratory occasions, weddings, and formal evenings.",
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "shortDescription": "Certified 22K Gold Pendant with Natural Ruby & Micro Diamonds"
+ },
+ {
+  "_id": "6aae3d6ae863ea797c62271c",
+  "title": "Kalyani 22K Royal Gold Handcrafted Filigree Bangles (Pair)",
+  "slug": "kalyani-22k-royal-gold-handcrafted-filigree-bangles-pair",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "subCategory": "Bangle",
+  "gender": "Women",
+  "price": 168000,
+  "originalPrice": 185000,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_royal_gold_bangles_1789811053311_o1ORm92lY.jpg",
+    "fileId": "6aae596fead997d09a834bc3",
+    "_id": "6aae597e9c50de6d191d1119"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "GLOBAL",
+  "variants": [
+   {
+    "size": "2.4",
+    "color": "22K Yellow Gold",
+    "price": 168000,
+    "stock": 2,
+    "sku": "QBJ-BG-LOTUS-24"
+   },
+   {
+    "size": "2.6",
+    "color": "22K Yellow Gold",
+    "price": 168000,
+    "stock": 3,
+    "sku": "QBJ-BG-LOTUS-26"
+   },
+   {
+    "size": "2.8",
+    "color": "22K Yellow Gold",
+    "price": 168000,
+    "stock": 1,
+    "sku": "QBJ-BG-LOTUS-28"
+   }
+  ],
+  "totalStock": 6,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QBJ-JEW-HIRJB"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold",
+   "purity": "22K",
+   "hallmark": true,
+   "bisMark": "HUID-KL99210",
+   "gemstone": "None",
+   "weightGrams": 24.6,
+   "makingCharge": 12500,
+   "wastagePct": 8,
+   "certNo": "BIS-KL-2026-8841"
+  },
+  "tags": [
+   "bangle",
+   "kangan",
+   "gold bangles",
+   "bridal",
+   "22k gold",
+   "filigree"
+  ],
+  "seo": {
+   "metaTitle": "Kalyani 22K Royal Gold Filigree Bangles (Pair) | QuickBihar Jewels",
+   "metaDescription": "Buy handcrafted 22K gold filigree bridal bangles online on QuickBihar.",
+   "keywords": [
+    "gold bangles",
+    "bridal kangan",
+    "22k gold",
+    "quickbihar jewellery"
+   ]
+  },
+  "isFeatured": true,
+  "isTrending": true,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 9,
+  "createdAt": "2026-09-19T07:44:42.332Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0,
+  "description": "Opulent pair of 22K yellow gold bridal kangan bangles, masterfully handcrafted with intricate openwork floral filigree patterns and antique lotus embossing. Equipped with a secure screw-pin lock mechanism. BIS hallmarked with laser HUID.",
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "shortDescription": "Handcrafted 22K Yellow Gold Filigree Bridal Bangles Pair"
+ },
+ {
+  "_id": "6aae597e2d4e39dc145a83b1",
+  "slug": "aura-18k-rose-gold-solitaire-diamond-engagement-ring",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:44:30.537Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Breathtaking 18K rose gold engagement ring featuring a certified 1.00 Carat round brilliant cut solitaire diamond (VVS1 clarity, E color) secured in a classic 6-prong setting, accented by micro-pavé diamonds along the shank. Stamped with 18K / AU750 hallmark.",
+  "discountPercentage": 15,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_solitaire_diamond_ring_1789811055760_0Iahnr6TDz.jpg",
+    "fileId": "6aae5971ead997d09a835490",
+    "_id": "6aae597e9c50de6d191d111b"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "18K Rose Gold",
+   "purity": "18K",
+   "hallmark": true,
+   "bisMark": "HUID-AR55190",
+   "gemstone": "Natural Diamond (VVS1 / E Color)",
+   "stoneWeightCt": 1.25,
+   "weightGrams": 3.8,
+   "makingCharge": 4500,
+   "wastagePct": 5,
+   "certNo": "IGI-D489201"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 99999,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 84999,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Aura 18K Rose Gold Solitaire Diamond Engagement Ring | QuickBihar Jewels",
+   "metaDescription": "1.00 Ct VVS1 Solitaire Diamond Engagement Ring in 18K Rose Gold",
+   "keywords": [
+    "ring",
+    "diamond ring",
+    "engagement ring",
+    "18k rose gold",
+    "solitaire"
+   ]
+  },
+  "shortDescription": "1.00 Ct VVS1 Solitaire Diamond Engagement Ring in 18K Rose Gold",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Ring",
+  "tags": [
+   "ring",
+   "diamond ring",
+   "engagement ring",
+   "18k rose gold",
+   "solitaire"
+  ],
+  "title": "Aura 18K Rose Gold Solitaire Diamond Engagement Ring",
+  "totalStock": 17,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "12 (Indian)",
+    "color": "Rose Gold",
+    "price": 84999,
+    "stock": 5,
+    "sku": "QBJ-RG-DIA-12"
+   },
+   {
+    "size": "14 (Indian)",
+    "color": "Rose Gold",
+    "price": 84999,
+    "stock": 8,
+    "sku": "QBJ-RG-DIA-14"
+   },
+   {
+    "size": "16 (Indian)",
+    "color": "Rose Gold",
+    "price": 84999,
+    "stock": 4,
+    "sku": "QBJ-RG-DIA-16"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae597e2d4e39dc145a83b2",
+  "slug": "swarna-mahal-22k-heritage-gold-peacock-jhumkas-seed-pearls",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:44:30.634Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Grand royal temple jhumka earrings handcrafted in 22K yellow gold with antique matte patina finish. Features embossed twin peacocks and ruby flower studs with multi-tiered cascading natural freshwater seed pearl droplets. BIS 916 hallmarked.",
+  "discountPercentage": 10,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_peacock_temple_jhumkas_1789811057899_dLFgtSO4C.jpg",
+    "fileId": "6aae5973ead997d09a835d30",
+    "_id": "6aae597e9c50de6d191d111d"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": false,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold",
+   "purity": "22K",
+   "hallmark": true,
+   "bisMark": "HUID-SM77231",
+   "gemstone": "Natural Seed Pearls & Synthetic Ruby",
+   "stoneWeightCt": 2.1,
+   "weightGrams": 16.4,
+   "makingCharge": 9500,
+   "wastagePct": 8,
+   "certNo": "BIS-SM-2026-4419"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 125000,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 112500,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Swarna Mahal 22K Heritage Gold Peacock Jhumkas with Seed Pearls | QuickBihar Jewels",
+   "metaDescription": "Authentic 22K Gold Antique Peacock Jhumkas with Seed Pearls",
+   "keywords": [
+    "earrings",
+    "jhumka",
+    "gold earrings",
+    "temple jewellery",
+    "pearls",
+    "bridal"
+   ]
+  },
+  "shortDescription": "Authentic 22K Gold Antique Peacock Jhumkas with Seed Pearls",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Earrings",
+  "tags": [
+   "earrings",
+   "jhumka",
+   "gold earrings",
+   "temple jewellery",
+   "pearls",
+   "bridal"
+  ],
+  "title": "Swarna Mahal 22K Heritage Gold Peacock Jhumkas with Seed Pearls",
+  "totalStock": 6,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "Standard",
+    "color": "Antique 22K Gold",
+    "price": 112500,
+    "stock": 6,
+    "sku": "QBJ-ER-JHM-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae597e2d4e39dc145a83b3",
+  "slug": "padmavati-royal-22k-heritage-kundan-polki-bridal-set",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:44:30.735Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Imperial Indian wedding bridal heirloom set crafted in 22K gold. Includes a multi-layered choker necklace, long raani haar, matching chandelier earrings, and royal maang tikka, studded with uncut syndicate polki stones and rich green Zambian emerald tumble drops. Complete with adjustable golden dori.",
+  "discountPercentage": 8,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_royal_kundan_bridal_set_1789811060450_aFO15AgH_J.jpg",
+    "fileId": "6aae5976ead997d09a83724a",
+    "_id": "6aae597e9c50de6d191d111f"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold",
+   "purity": "22K",
+   "hallmark": true,
+   "bisMark": "HUID-PD10045",
+   "gemstone": "Uncut Polki & Natural Emeralds",
+   "stoneWeightCt": 14.5,
+   "weightGrams": 68.5,
+   "makingCharge": 38000,
+   "wastagePct": 9,
+   "certNo": "BIS-PD-2026-9021"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 530000,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 485000,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Padmavati Royal 22K Heritage Kundan & Polki Bridal Set | QuickBihar Jewels",
+   "metaDescription": "Opulent 22K Gold Handcrafted Kundan Polki Bridal Choker Set",
+   "keywords": [
+    "bridal set",
+    "wedding jewellery",
+    "kundan",
+    "polki",
+    "choker",
+    "necklace set",
+    "emerald"
+   ]
+  },
+  "shortDescription": "Opulent 22K Gold Handcrafted Kundan Polki Bridal Choker Set",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Bridal Set",
+  "tags": [
+   "bridal set",
+   "wedding jewellery",
+   "kundan",
+   "polki",
+   "choker",
+   "necklace set",
+   "emerald"
+  ],
+  "title": "Padmavati Royal 22K Heritage Kundan & Polki Bridal Set",
+  "totalStock": 2,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "Complete Bridal Set",
+    "color": "Gold with Emeralds",
+    "price": 485000,
+    "stock": 2,
+    "sku": "QBJ-BD-PADMA-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae597e2d4e39dc145a83b4",
+  "slug": "devi-laxmi-22k-temple-gold-coin-pendant-floral-filigree",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:44:30.824Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Auspicious 22K yellow gold religious temple pendant featuring Goddess Mahalakshmi seated on a blossoming lotus, flanked by divine elephants. Surrounded by an ornate handcrafted floral filigree circular frame and ruby accents. Represents wealth, prosperity, and divine blessings.",
+  "discountPercentage": 9,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Unisex",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_laxmi_temple_coin_pendant_1789811062952_VSOBuVmmqn.jpg",
+    "fileId": "6aae5978ead997d09a8379c1",
+    "_id": "6aae597e9c50de6d191d1121"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": false,
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold",
+   "purity": "22K",
+   "hallmark": true,
+   "bisMark": "HUID-LX33812",
+   "gemstone": "Natural Ruby Accents",
+   "stoneWeightCt": 0.35,
+   "weightGrams": 6.5,
+   "makingCharge": 3600,
+   "wastagePct": 6,
+   "certNo": "BIS-LX-2026-3021"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 49000,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 44500,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Devi Laxmi 22K Temple Gold Coin Pendant with Floral Filigree | QuickBihar Jewels",
+   "metaDescription": "Auspicious 22K Gold Goddess Lakshmi Lotus Temple Coin Pendant",
+   "keywords": [
+    "pendant",
+    "laxmi pendant",
+    "temple jewellery",
+    "gold coin",
+    "religious",
+    "auspicious"
+   ]
+  },
+  "shortDescription": "Auspicious 22K Gold Goddess Lakshmi Lotus Temple Coin Pendant",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Pendant",
+  "tags": [
+   "pendant",
+   "laxmi pendant",
+   "temple jewellery",
+   "gold coin",
+   "religious",
+   "auspicious"
+  ],
+  "title": "Devi Laxmi 22K Temple Gold Coin Pendant with Floral Filigree",
+  "totalStock": 15,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "Standard (32mm)",
+    "color": "22K Yellow Gold",
+    "price": 44500,
+    "stock": 15,
+    "sku": "QBJ-PD-LXMI-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae597e2d4e39dc145a83b5",
+  "slug": "vajra-22k-solid-yellow-gold-singapore-curb-chain",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Jewels",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Jewels, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:44:30.894Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Heavy-duty 22K yellow gold curb chain with diamond-cut Singapore beveled links that maximize metallic reflection. Fitted with a reinforced lobster clasp for daily and festive wear. Suitable for both men and women.",
+  "discountPercentage": 9,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Unisex",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_solid_gold_curb_chain_1789811065544_yPAVEqRfy.jpg",
+    "fileId": "6aae597bead997d09a838004",
+    "_id": "6aae597e9c50de6d191d1123"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold",
+   "purity": "22K",
+   "hallmark": true,
+   "bisMark": "HUID-VJ99401",
+   "gemstone": "None",
+   "weightGrams": 11.2,
+   "makingCharge": 4800,
+   "wastagePct": 5,
+   "certNo": "BIS-VJ-2026-6671"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 84000,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 76500,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Vajra 22K Solid Yellow Gold Singapore Curb Chain | QuickBihar Jewels",
+   "metaDescription": "22K Solid Gold Diamond-Cut Curb Chain for Men & Women",
+   "keywords": [
+    "chain",
+    "gold chain",
+    "22k gold chain",
+    "curb chain",
+    "mens chain",
+    "daily wear"
+   ]
+  },
+  "shortDescription": "22K Solid Gold Diamond-Cut Curb Chain for Men & Women",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Chain",
+  "tags": [
+   "chain",
+   "gold chain",
+   "22k gold chain",
+   "curb chain",
+   "mens chain",
+   "daily wear"
+  ],
+  "title": "Vajra 22K Solid Yellow Gold Singapore Curb Chain",
+  "totalStock": 14,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "20 Inch",
+    "color": "22K Yellow Gold",
+    "price": 76500,
+    "stock": 6,
+    "sku": "QBJ-CH-CURB-20"
+   },
+   {
+    "size": "22 Inch",
+    "color": "22K Yellow Gold",
+    "price": 83500,
+    "stock": 8,
+    "sku": "QBJ-CH-CURB-22"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae5b922d4e39dc145a8448",
+  "slug": "afsana-925-oxidized-silver-mirror-work-boho-jhumkas",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Gen-Z",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:53:21.699Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": true,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Trendy Gen-Z staple jhumkas crafted in genuine 925 oxidized sterling silver. Detailed with authentic circular mirror inlays, tribal engraving, and delicate acoustic ghungroo bells that jingle softly with movement. Lightweight, hypoallergenic, and ideal for college, kurti styling, and bohemian aesthetic fits.",
+  "discountPercentage": 40,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_oxidized_mirror_jhumkas_1789811593371_mj1vq89PmG.jpg",
+    "fileId": "6aae5b8bead997d09a8ce12c",
+    "_id": "6aae5b918678304f34572d6f"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "925 Sterling Silver",
+   "purity": "925 Silver",
+   "hallmark": true,
+   "bisMark": "925-SILVER-QB",
+   "gemstone": "Natural Glass Mirrors",
+   "weightGrams": 12.8,
+   "makingCharge": 350,
+   "wastagePct": 3,
+   "certNo": "SILVER-925-4421"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 2499,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 1499,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Afsana 925 Oxidized Sterling Silver Mirror-Work Boho Jhumkas | QuickBihar Gen-Z",
+   "metaDescription": "925 Oxidized Silver Tribal Mirror Jhumkas with Ghungroos",
+   "keywords": [
+    "jhumka",
+    "genz",
+    "oxidized",
+    "silver",
+    "boho",
+    "college-wear",
+    "trendy",
+    "mirror-work"
+   ]
+  },
+  "shortDescription": "925 Oxidized Silver Tribal Mirror Jhumkas with Ghungroos",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Earrings",
+  "tags": [
+   "jhumka",
+   "genz",
+   "oxidized",
+   "silver",
+   "boho",
+   "college-wear",
+   "trendy",
+   "mirror-work"
+  ],
+  "title": "Afsana 925 Oxidized Sterling Silver Mirror-Work Boho Jhumkas",
+  "totalStock": 25,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "Medium (4.5cm)",
+    "color": "Oxidized Silver",
+    "price": 1499,
+    "stock": 25,
+    "sku": "GZ-JHM-OXI-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae5b922d4e39dc145a8449",
+  "slug": "y2k-dainty-18k-gold-butterfly-pave-huggie-hoops",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Gen-Z",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:53:22.060Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": true,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Sweet Korean-inspired Y2K butterfly huggie hoop earrings dipped in 18K yellow gold vermeil. Features dazzling pavé-set Austrian cubic zirconia crystals on the butterfly wings that catch light from every angle. Click-latch closure for comfortable all-day everyday wear.",
+  "discountPercentage": 37,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_butterfly_pave_hoops_1789811597176_L4ctSVbX4.jpg",
+    "fileId": "6aae5b8eead997d09a8ceb76",
+    "_id": "6aae5b928678304f34572d71"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "18K Gold Vermeil",
+   "purity": "18K",
+   "hallmark": true,
+   "bisMark": "AU750-GZ-99",
+   "gemstone": "Micro Pavé Zirconia",
+   "weightGrams": 2.6,
+   "makingCharge": 400,
+   "wastagePct": 3,
+   "certNo": "GZ-18K-0922"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 3499,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 2199,
+  "ratings": {
+   "average": 5,
+   "count": 1
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Y2K Dainty 18K Gold Plated Butterfly Pavé Huggie Hoops | QuickBihar Gen-Z",
+   "metaDescription": "Dainty 18K Gold Plated Butterfly Huggie Hoops with Pavé Crystals",
+   "keywords": [
+    "earrings",
+    "butterfly",
+    "huggie",
+    "y2k",
+    "korean",
+    "genz",
+    "aesthetic",
+    "dainty"
+   ]
+  },
+  "shortDescription": "Dainty 18K Gold Plated Butterfly Huggie Hoops with Pavé Crystals",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Earrings",
+  "tags": [
+   "earrings",
+   "butterfly",
+   "huggie",
+   "y2k",
+   "korean",
+   "genz",
+   "aesthetic",
+   "dainty"
+  ],
+  "title": "Y2K Dainty 18K Gold Plated Butterfly Pavé Huggie Hoops",
+  "totalStock": 20,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "12mm Huggie",
+    "color": "18K Yellow Gold",
+    "price": 2199,
+    "stock": 20,
+    "sku": "GZ-ER-BTF-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae5b932d4e39dc145a844a",
+  "slug": "aura-nazar-18k-gold-paperclip-chain-evil-eye-pendant",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Gen-Z",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:53:22.529Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": true,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Viral Pinterest-favorite protection amulet necklace. Features a handcrafted turquoise enamel and iridescent mother-of-pearl evil eye medallion suspended from a contemporary 18K gold paperclip link chain. Designed to ward off negative energy while elevating everyday outfits.",
+  "discountPercentage": 28,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Unisex",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_evileye_paperclip_pendant_1789811595731_qe7yKpFQc.jpg",
+    "fileId": "6aae5b8cead997d09a8ce6c2",
+    "_id": "6aae5b928678304f34572d73"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "18K Yellow Gold",
+   "purity": "18K",
+   "hallmark": true,
+   "bisMark": "HUID-EYE8821",
+   "gemstone": "Natural Mother of Pearl & Turquoise Enamel",
+   "weightGrams": 4.2,
+   "makingCharge": 950,
+   "wastagePct": 4,
+   "certNo": "BIS-GZ-2026-3391"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 8999,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 6499,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Aura Nazar 18K Gold Paperclip Chain & Mother-of-Pearl Evil Eye Pendant | QuickBihar Gen-Z",
+   "metaDescription": "18K Gold Paperclip Chain with Mother-of-Pearl Evil Eye Charm",
+   "keywords": [
+    "evil eye",
+    "pendant",
+    "necklace",
+    "paperclip chain",
+    "nazar",
+    "genz",
+    "protection"
+   ]
+  },
+  "shortDescription": "18K Gold Paperclip Chain with Mother-of-Pearl Evil Eye Charm",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Pendant",
+  "tags": [
+   "evil eye",
+   "pendant",
+   "necklace",
+   "paperclip chain",
+   "nazar",
+   "genz",
+   "protection"
+  ],
+  "title": "Aura Nazar 18K Gold Paperclip Chain & Mother-of-Pearl Evil Eye Pendant",
+  "totalStock": 15,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "16+2 Inch Adjustable",
+    "color": "18K Yellow Gold",
+    "price": 6499,
+    "stock": 15,
+    "sku": "GZ-PD-EYE-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae5b932d4e39dc145a844b",
+  "slug": "croissant-dome-minimalist-chunky-gold-stacking-rings-set",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Gen-Z",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:53:23.133Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": true,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "The ultimate Paris-chic ring stack. A cohesive trio consisting of a ribbed Parisian croissant band, a high-shine chunky dome ring, and a sleek comfort-fit band. Made from heavyweight 18K gold vermeil over 925 sterling silver that won't tarnish or turn green in water.",
+  "discountPercentage": 33,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_chunky_croissant_rings_1789811598700_1HAEEvxgMt.jpg",
+    "fileId": "6aae5b8fead997d09a8cf4e4",
+    "_id": "6aae5b938678304f34572d75"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": false,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "18K Gold over 925 Silver",
+   "purity": "925 Silver",
+   "hallmark": true,
+   "bisMark": "925-VERMEIL-GZ",
+   "gemstone": "None",
+   "weightGrams": 7.5,
+   "makingCharge": 450,
+   "wastagePct": 3,
+   "certNo": "GZ-RNG-SET-331"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 4299,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 2899,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Croissant & Dome Minimalist Chunky Gold Stacking Rings (Set of 3) | QuickBihar Gen-Z",
+   "metaDescription": "Tarnish-Free 18K Gold Chunky Dome & Croissant Ring Stack (3-Piece)",
+   "keywords": [
+    "rings",
+    "stacking rings",
+    "croissant ring",
+    "dome ring",
+    "chunky rings",
+    "genz",
+    "aesthetic"
+   ]
+  },
+  "shortDescription": "Tarnish-Free 18K Gold Chunky Dome & Croissant Ring Stack (3-Piece)",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Ring",
+  "tags": [
+   "rings",
+   "stacking rings",
+   "croissant ring",
+   "dome ring",
+   "chunky rings",
+   "genz",
+   "aesthetic"
+  ],
+  "title": "Croissant & Dome Minimalist Chunky Gold Stacking Rings (Set of 3)",
+  "totalStock": 33,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "Set Size 6 (US)",
+    "color": "18K Gold Vermeil",
+    "price": 2899,
+    "stock": 10,
+    "sku": "GZ-RG-STK-06"
+   },
+   {
+    "size": "Set Size 7 (US)",
+    "color": "18K Gold Vermeil",
+    "price": 2899,
+    "stock": 15,
+    "sku": "GZ-RG-STK-07"
+   },
+   {
+    "size": "Set Size 8 (US)",
+    "color": "18K Gold Vermeil",
+    "price": 2899,
+    "stock": 8,
+    "sku": "GZ-RG-STK-08"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae5b932d4e39dc145a844c",
+  "slug": "stardust-celestial-925-sterling-silver-charm-bracelet",
+  "__v": 0,
+  "approvalStatus": "APPROVED",
+  "brand": "QuickBihar Gen-Z",
+  "category": "Jewellery",
+  "compliance": {
+   "countryOfOrigin": "India",
+   "manufacturerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133",
+   "packerDetail": "QuickBihar Gen-Z Studios, Dumraon, Bihar - 802133"
+  },
+  "createdAt": "2026-09-19T09:53:23.339Z",
+  "currency": "INR",
+  "deliveryInfo": {
+   "isExpressAvailable": true,
+   "isCodAvailable": true,
+   "estimatedDays": 2,
+   "returnPolicy": "7 days easy return"
+  },
+  "description": "Ethereal celestial charm bracelet handcrafted in solid 925 sterling silver with rhodium anti-tarnish plating. Features a diamond-dusted crescent moon, twinkling North star, and faceted crystal dewdrop charms along an adjustable beaded link chain. Stamped with 925 hallmark tag.",
+  "discountPercentage": 35,
+  "foodDetails": {
+   "ingredients": []
+  },
+  "gender": "Women",
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_celestial_star_bracelet_1789811600209_OkjVCVKvr.jpg",
+    "fileId": "6aae5b91ead997d09a8d00eb",
+    "_id": "6aae5b938678304f34572d77"
+   }
+  ],
+  "isActive": true,
+  "isDeleted": false,
+  "isFeatured": true,
+  "isGstApplicable": false,
+  "isNewArrival": true,
+  "isTrending": true,
+  "jeweleryDetails": {
+   "metalType": "925 Sterling Silver",
+   "purity": "925 Silver",
+   "hallmark": true,
+   "bisMark": "925-STARDUST",
+   "gemstone": "Micro Pavé Zirconia & Crystal Drops",
+   "weightGrams": 6.8,
+   "makingCharge": 600,
+   "wastagePct": 4,
+   "certNo": "SILVER-GZ-2026-9011"
+  },
+  "logistics": {
+   "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+   "warehouseName": "Aditya Dumraon Central",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "originalPrice": 4899,
+  "policyRefs": {
+   "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+   "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+   "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+  },
+  "price": 3199,
+  "ratings": {
+   "average": 5,
+   "count": 1
+  },
+  "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+  "scope": "GLOBAL",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "seo": {
+   "metaTitle": "Stardust Celestial 925 Sterling Silver Crescent Moon & Star Charm Bracelet | QuickBihar Gen-Z",
+   "metaDescription": "Solid 925 Sterling Silver Celestial Moon & Star Charm Bracelet",
+   "keywords": [
+    "bracelet",
+    "charm bracelet",
+    "celestial",
+    "moon and stars",
+    "925 silver",
+    "genz",
+    "aesthetic"
+   ]
+  },
+  "shortDescription": "Solid 925 Sterling Silver Celestial Moon & Star Charm Bracelet",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "subCategory": "Bangle",
+  "tags": [
+   "bracelet",
+   "charm bracelet",
+   "celestial",
+   "moon and stars",
+   "925 silver",
+   "genz",
+   "aesthetic"
+  ],
+  "title": "Stardust Celestial 925 Sterling Silver Crescent Moon & Star Charm Bracelet",
+  "totalStock": 18,
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "variants": [
+   {
+    "size": "6.5 + 1.5 Inch Extender",
+    "color": "Rhodium Silver",
+    "price": 3199,
+    "stock": 18,
+    "sku": "GZ-BR-STAR-01"
+   }
+  ],
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6acefb83222f73bdb90d8df5",
+  "title": "Golden Yellow Brocade Festive Kurta Churidar Set for Boys",
+  "slug": "golden-yellow-brocade-festive-kurta-churidar-set-for-boys-ip8qh",
+  "description": "Dress your little one in festive sunshine with this golden-yellow boys kurta churidar set from Aditya Kids. The full-sleeve kurta is woven in a soft brocade fabric with all-over gold floral motifs, a classic mandarin collar and an embroidered placket with wooden buttons. It comes paired with a comfortable white churidar pajama with elasticated ankles that stays put through hours of celebration. Perfect for Diwali, Chhath, weddings and family functions across Bihar. Breathable festive fabric, gentle on kids skin, and delivered to your doorstep in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Festive yellow brocade kurta with white churidar for boys",
+  "brand": "Aditya Kids",
+  "category": "Kids Wear",
+  "subCategory": "Boys Clothing",
+  "gender": "Kids",
+  "price": 999,
+  "originalPrice": 1499,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/kids_festive_kurta_1791949698642_o-_7lK3fG.jpg",
+    "fileId": "6acefb83ead997d09a97ef59",
+    "_id": "6acefb83222f73bdb90d8df6"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "2-3Y",
+    "stock": 10,
+    "sku": "ADI-KID-3E8ED-2-3Y"
+   },
+   {
+    "size": "4-5Y",
+    "stock": 10,
+    "sku": "ADI-KID-3E8ED-4-5Y"
+   },
+   {
+    "size": "6-7Y",
+    "stock": 10,
+    "sku": "ADI-KID-3E8ED-6-7Y"
+   }
+  ],
+  "totalStock": 30,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Brocade blend",
+   "collar": "Mandarin collar",
+   "sleeve": "Full sleeve",
+   "washCare": "Dry clean only",
+   "sku": "ADI-KID-3E8ED"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "kids kurta",
+   "boys ethnic wear",
+   "festive wear",
+   "diwali",
+   "chhath",
+   "kurta churidar"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 33,
+  "createdAt": "2026-10-14T03:48:19.804Z",
+  "updatedAt": "2026-10-14T03:51:00.810Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd31222f73bdb90d8e02",
+  "title": "Royal Plum Banarasi Silk Saree with Gold Zari",
+  "slug": "royal-plum-banarasi-silk-saree-with-gold-zari-d0rda",
+  "description": "Drape royal elegance with this plum Banarasi silk saree woven with a rich gold zari border and pallu. The deep plum body glows against traditional motifs, paired with an unstitched blouse piece. Perfect for weddings, Chhath and festive evenings across Bihar, delivered to your doorstep in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Plum Banarasi silk saree with gold zari border",
+  "brand": "Aditya Handlooms",
+  "category": "Banarasi Silk Sarees",
+  "gender": "Women",
+  "price": 3499,
+  "originalPrice": 6999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/saree_red_1791950128146_C4w-Hxe1y.jpg",
+    "fileId": "6acefd30ead997d09a9cd6f1",
+    "_id": "6acefd31222f73bdb90d8e03"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "color": "Plum & Gold",
+    "stock": 12,
+    "sku": "ADI-BAN-Q9TK7-FREESIZE-PLUM&GOLD"
+   },
+   {
+    "size": "Free Size",
+    "color": "Wine & Gold",
+    "stock": 8,
+    "sku": "ADI-BAN-Q9TK7-FREESIZE-WINE&GOLD"
+   }
+  ],
+  "totalStock": 20,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Pure Silk Blend",
+   "sku": "ADI-BAN-Q9TK7"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "banarasi",
+   "silk saree",
+   "wedding",
+   "zari",
+   "festive"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:29.218Z",
+  "updatedAt": "2026-10-14T03:55:29.218Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd35222f73bdb90d8e06",
+  "title": "Royal Blue Bandhani Crape Silk Saree",
+  "slug": "royal-blue-bandhani-crape-silk-saree-vosss",
+  "description": "A vibrant royal-blue bandhani saree in soft crape silk with traditional tie-dye dots and a woven zari border. Lightweight, easy to drape and made for festive days, office ethnic wear and family functions. Includes an unstitched blouse piece and reaches Buxar doorsteps within 60 to 120 minutes.",
+  "shortDescription": "Blue bandhani tie-dye crape silk saree",
+  "brand": "Aditya Handlooms",
+  "category": "Sarees",
+  "gender": "Women",
+  "price": 2499,
+  "originalPrice": 4999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/saree_bandhani_1791950132408_VkJI_Sx61.jpg",
+    "fileId": "6acefd34ead997d09a9ce333",
+    "_id": "6acefd35222f73bdb90d8e07"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "color": "Royal Blue",
+    "stock": 15,
+    "sku": "ADI-SAR-B0539-FREESIZE-ROYALBLUE"
+   }
+  ],
+  "totalStock": 15,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Crape Silk",
+   "sku": "ADI-SAR-B0539"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "bandhani",
+   "crape silk",
+   "saree",
+   "festive",
+   "tie-dye"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:33.601Z",
+  "updatedAt": "2026-10-14T03:55:33.601Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd38222f73bdb90d8e0a",
+  "title": "Plum Ikat-Print Straight-Cut Cotton Kurti",
+  "slug": "plum-ikat-print-straight-cut-cotton-kurti-lbw9u",
+  "description": "Everyday elegance in this plum straight-cut kurti with a classic ikat-inspired print and a neat mandarin neckline. Cut from breathable cotton for all-day comfort in Bihar weather — pairs with jeans, leggings or palazzos for college, office and casual outings. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Plum ikat straight kurti in soft cotton",
+  "brand": "Aditya Ethnic",
+  "category": "Kurtis & Kurta Sets",
+  "gender": "Women",
+  "price": 899,
+  "originalPrice": 1799,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/kurti_aarong_1791950135558_3NPhXDJ9e.jpg",
+    "fileId": "6acefd38ead997d09a9cf2d0",
+    "_id": "6acefd38222f73bdb90d8e0b"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "S",
+    "stock": 10,
+    "sku": "ADI-KUR-BRF0Z-S"
+   },
+   {
+    "size": "M",
+    "stock": 15,
+    "sku": "ADI-KUR-BRF0Z-M"
+   },
+   {
+    "size": "L",
+    "stock": 12,
+    "sku": "ADI-KUR-BRF0Z-L"
+   },
+   {
+    "size": "XL",
+    "stock": 8,
+    "sku": "ADI-KUR-BRF0Z-XL"
+   }
+  ],
+  "totalStock": 45,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Pure Cotton",
+   "sku": "ADI-KUR-BRF0Z"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "kurti",
+   "ikat",
+   "cotton",
+   "daily wear",
+   "straight cut"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:36.670Z",
+  "updatedAt": "2026-10-14T03:55:36.670Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd3a222f73bdb90d8e0e",
+  "title": "Essential White Pure-Cotton Crew T-Shirt",
+  "slug": "essential-white-pure-cotton-crew-t-shirt-oar8f",
+  "description": "The one tee every wardrobe needs — a clean white crew-neck cut from soft pure cotton with a comfortable regular fit. Wear it solo, layer it under shirts or pair it with denims and ethnic jackets alike. Pre-shrunk fabric keeps its shape wash after wash. Buxar delivery in 60 to 120 minutes.",
+  "shortDescription": "Everyday white cotton crew-neck tee",
+  "brand": "Aditya Urban",
+  "category": "Men's T-Shirts",
+  "gender": "Men",
+  "price": 499,
+  "originalPrice": 999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/tee_white_1791950137887_oxV5i8zvf.jpg",
+    "fileId": "6acefd3aead997d09a9cf8ad",
+    "_id": "6acefd3a222f73bdb90d8e0f"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "S",
+    "stock": 15,
+    "sku": "ADI-MEN-PVBTI-S"
+   },
+   {
+    "size": "M",
+    "stock": 25,
+    "sku": "ADI-MEN-PVBTI-M"
+   },
+   {
+    "size": "L",
+    "stock": 20,
+    "sku": "ADI-MEN-PVBTI-L"
+   },
+   {
+    "size": "XL",
+    "stock": 10,
+    "sku": "ADI-MEN-PVBTI-XL"
+   }
+  ],
+  "totalStock": 70,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Pure Cotton",
+   "sku": "ADI-MEN-PVBTI"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "tshirt",
+   "white tee",
+   "cotton",
+   "basics",
+   "casual"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:38.976Z",
+  "updatedAt": "2026-10-14T03:55:38.976Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd3d222f73bdb90d8e12",
+  "title": "Beige Graphic-Print Streetwear T-Shirt",
+  "slug": "beige-graphic-print-streetwear-t-shirt-p8ins",
+  "description": "Street-ready style in this beige crew-neck tee with a bold chest graphic print. Soft cotton feel with a relaxed drop-shoulder cut that sits perfectly with jeans, cargos and shorts. A go-to for college days and weekend plans in Bihar. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Beige streetwear tee with chest graphic",
+  "brand": "Aditya Urban",
+  "category": "Men's T-Shirts",
+  "gender": "Men",
+  "price": 599,
+  "originalPrice": 1199,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/tee_mustard_1791950140523_CYSJMTR2Q.jpg",
+    "fileId": "6acefd3dead997d09a9cfe96",
+    "_id": "6acefd3d222f73bdb90d8e13"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "S",
+    "stock": 11,
+    "sku": "ADI-MEN-KPSYC-S"
+   },
+   {
+    "size": "M",
+    "stock": 20,
+    "sku": "ADI-MEN-KPSYC-M"
+   },
+   {
+    "size": "L",
+    "stock": 18,
+    "sku": "ADI-MEN-KPSYC-L"
+   },
+   {
+    "size": "XL",
+    "stock": 8,
+    "sku": "ADI-MEN-KPSYC-XL"
+   }
+  ],
+  "totalStock": 57,
+  "ratings": {
+   "average": 5,
+   "count": 1
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Cotton Blend",
+   "sku": "ADI-MEN-KPSYC"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "graphic tee",
+   "streetwear",
+   "beige",
+   "casual",
+   "printed"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:41.703Z",
+  "updatedAt": "2026-10-17T17:17:29.700Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd40222f73bdb90d8e16",
+  "title": "Charcoal Black Slim-Fit Stretch Jeans",
+  "slug": "charcoal-black-slim-fit-stretch-jeans-r8tc4",
+  "description": "Sharp black denim with smart stretch — these slim-fit jeans move with you while holding a clean silhouette through the thigh and calf. A dark charcoal wash that dresses up with shirts and down with tees. Mid-rise waist, classic five-pocket styling. Buxar delivery in 60 to 120 minutes.",
+  "shortDescription": "Black slim-fit stretch denim jeans",
+  "brand": "Aditya Denim",
+  "category": "Men's Slim Fit Jeans",
+  "gender": "Men",
+  "price": 1299,
+  "originalPrice": 2599,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jeans_stack_1791950143196_rm0lbhS6e.jpg",
+    "fileId": "6acefd3fead997d09a9d0489",
+    "_id": "6acefd40222f73bdb90d8e17"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "30",
+    "stock": 10,
+    "sku": "ADI-MEN-SVLXZ-30"
+   },
+   {
+    "size": "32",
+    "stock": 18,
+    "sku": "ADI-MEN-SVLXZ-32"
+   },
+   {
+    "size": "34",
+    "stock": 15,
+    "sku": "ADI-MEN-SVLXZ-34"
+   },
+   {
+    "size": "36",
+    "stock": 8,
+    "sku": "ADI-MEN-SVLXZ-36"
+   }
+  ],
+  "totalStock": 51,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Cotton Denim with Elastane",
+   "sku": "ADI-MEN-SVLXZ"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "jeans",
+   "black denim",
+   "slim fit",
+   "stretch",
+   "menswear"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:44.182Z",
+  "updatedAt": "2026-10-14T03:55:44.182Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd42222f73bdb90d8e1a",
+  "title": "Light-Wash High-Rise Skinny Jeans for Women",
+  "slug": "light-wash-high-rise-skinny-jeans-for-women-wmwjw",
+  "description": "Easy light-wash denim in a flattering high-rise skinny fit that lengthens the leg and sits comfortably at the waist. Soft-stretch fabric for all-day ease — style with kurtis, crop tops or oversized shirts. A daily essential for Bihar wardrobes, delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Light-wash high-rise skinny jeans",
+  "brand": "Aditya Denim",
+  "category": "Women's High Rise Jeans",
+  "gender": "Women",
+  "price": 1199,
+  "originalPrice": 2399,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jeans_hang_1791950145682_kZjgbgiAE.jpg",
+    "fileId": "6acefd42ead997d09a9d0a8f",
+    "_id": "6acefd42222f73bdb90d8e1b"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "28",
+    "stock": 10,
+    "sku": "ADI-WOM-FJ276-28"
+   },
+   {
+    "size": "30",
+    "stock": 15,
+    "sku": "ADI-WOM-FJ276-30"
+   },
+   {
+    "size": "32",
+    "stock": 12,
+    "sku": "ADI-WOM-FJ276-32"
+   },
+   {
+    "size": "34",
+    "stock": 8,
+    "sku": "ADI-WOM-FJ276-34"
+   }
+  ],
+  "totalStock": 45,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Stretch Denim",
+   "sku": "ADI-WOM-FJ276"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "skinny jeans",
+   "high rise",
+   "light wash",
+   "denim",
+   "womenswear"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:46.759Z",
+  "updatedAt": "2026-10-14T03:55:46.759Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd4e222f73bdb90d8e20",
+  "title": "Distressed Ripped Boyfriend Jeans for Women",
+  "slug": "distressed-ripped-boyfriend-jeans-for-women-2mks3",
+  "description": "Cool-girl denim with attitude — a relaxed boyfriend fit, ripped knees and fun embroidered patches. Mid-rise waist with a lived-in wash that pairs with sneakers, boots and chunky sandals. For college corridors and weekend bazaars alike. Buxar delivery in 60 to 120 minutes.",
+  "shortDescription": "Ripped boyfriend-fit jeans with patches",
+  "brand": "Aditya Denim",
+  "category": "Women's Jeans & Bottoms",
+  "gender": "Women",
+  "price": 1299,
+  "originalPrice": 2599,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jeans_fold_1791950157060_NNkRmyVTF.jpg",
+    "fileId": "6acefd4dead997d09a9d2bd9",
+    "_id": "6acefd4e222f73bdb90d8e21"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "28",
+    "stock": 8,
+    "sku": "ADI-WOM-TK5SV-28"
+   },
+   {
+    "size": "30",
+    "stock": 12,
+    "sku": "ADI-WOM-TK5SV-30"
+   },
+   {
+    "size": "32",
+    "stock": 10,
+    "sku": "ADI-WOM-TK5SV-32"
+   }
+  ],
+  "totalStock": 30,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Cotton Denim",
+   "sku": "ADI-WOM-TK5SV"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "boyfriend jeans",
+   "ripped",
+   "distressed",
+   "denim",
+   "streetwear"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:55:58.138Z",
+  "updatedAt": "2026-10-14T03:55:58.138Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd50222f73bdb90d8e24",
+  "title": "Beige Tapered-Fit Jogger Pants for Women",
+  "slug": "beige-tapered-fit-jogger-pants-for-women-2jgzf",
+  "description": "Comfort meets polish in these beige tapered joggers — an elasticated waist, roomy side pockets and neat ankle cuffs. Soft wrinkle-resistant fabric that works for travel, work-from-home days and evening walks. Pairs with tees, kurtis and crop tops. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Beige tapered joggers with pockets",
+  "brand": "Aditya Urban",
+  "category": "Women's Jeans & Bottoms",
+  "gender": "Women",
+  "price": 899,
+  "originalPrice": 1799,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/saree_yellow_1791950159290_zkgeKl7tt.jpg",
+    "fileId": "6acefd4fead997d09a9d31e3",
+    "_id": "6acefd50222f73bdb90d8e25"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "S",
+    "stock": 10,
+    "sku": "ADI-WOM-IDI45-S"
+   },
+   {
+    "size": "M",
+    "stock": 15,
+    "sku": "ADI-WOM-IDI45-M"
+   },
+   {
+    "size": "L",
+    "stock": 12,
+    "sku": "ADI-WOM-IDI45-L"
+   }
+  ],
+  "totalStock": 37,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Poly-Cotton Blend",
+   "sku": "ADI-WOM-IDI45"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "joggers",
+   "beige",
+   "tapered",
+   "comfort wear",
+   "pockets"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:56:00.355Z",
+  "updatedAt": "2026-10-14T03:56:00.355Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd53222f73bdb90d8e28",
+  "title": "Scarlet Floral Belted Summer Dress",
+  "slug": "scarlet-floral-belted-summer-dress-vbiyx",
+  "description": "Turn heads in this scarlet floral midi dress with a flattering waist belt and twirl-ready flared skirt. Sleeveless bodice with a soft sweetheart neckline — made for brunch dates, day weddings and festive evenings. Breathable fabric keeps you cool through Bihar summers. Buxar delivery in 60 to 120 minutes.",
+  "shortDescription": "Red floral midi dress with waist belt",
+  "brand": "Aditya Urban",
+  "category": "Western Dresses & Tops",
+  "gender": "Women",
+  "price": 1299,
+  "originalPrice": 2599,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/dress_floral_1791950162152_zR0y4HndC.jpg",
+    "fileId": "6acefd52ead997d09a9d3840",
+    "_id": "6acefd53222f73bdb90d8e29"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "S",
+    "stock": 8,
+    "sku": "ADI-WES-JLFYB-S"
+   },
+   {
+    "size": "M",
+    "stock": 12,
+    "sku": "ADI-WES-JLFYB-M"
+   },
+   {
+    "size": "L",
+    "stock": 10,
+    "sku": "ADI-WES-JLFYB-L"
+   }
+  ],
+  "totalStock": 30,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Polyester Crepe",
+   "sku": "ADI-WES-JLFYB"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "midi dress",
+   "floral",
+   "summer",
+   "belted",
+   "western"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:56:03.152Z",
+  "updatedAt": "2026-10-14T03:56:03.152Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd56222f73bdb90d8e2c",
+  "title": "Cuddly Bear Hooded Fleece Romper for Babies",
+  "slug": "cuddly-bear-hooded-fleece-romper-for-babies-lxy34",
+  "description": "Snuggle-ready cuteness — a plush bear-hooded romper in ultra-soft fleece that keeps infants warm and cosy. Easy snap buttons for quick changes, gentle on newborn skin, and roomy enough for layering. Perfect for winter mornings and gifting. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Bear-hooded fleece romper for infants",
+  "brand": "Aditya Kids",
+  "category": "Baby & Infant Wear",
+  "gender": "Kids",
+  "price": 599,
+  "originalPrice": 1199,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/baby_clothes_1791950165256_qTrqw95HT.jpg",
+    "fileId": "6acefd55ead997d09a9d3f55",
+    "_id": "6acefd56222f73bdb90d8e2d"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "0-6M",
+    "stock": 10,
+    "sku": "ADI-BAB-Z0VEM-0-6M"
+   },
+   {
+    "size": "6-12M",
+    "stock": 10,
+    "sku": "ADI-BAB-Z0VEM-6-12M"
+   },
+   {
+    "size": "12-18M",
+    "stock": 8,
+    "sku": "ADI-BAB-Z0VEM-12-18M"
+   }
+  ],
+  "totalStock": 28,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Soft Fleece",
+   "sku": "ADI-BAB-Z0VEM"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "baby romper",
+   "hooded",
+   "fleece",
+   "infant",
+   "winter"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:56:06.277Z",
+  "updatedAt": "2026-10-14T03:56:06.277Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd59222f73bdb90d8e30",
+  "title": "Ivory Chikankari Sharara Set for Women",
+  "slug": "ivory-chikankari-sharara-set-for-women-9akm3",
+  "description": "Graceful in ivory — a chikankari-embellished kurta paired with a flowing sharara and a sheer dupatta. Delicate tone-on-tone embroidery, relaxed festive silhouette and breathable fabric for long celebrations. Made for Eid, weddings and sangeet nights across Bihar. Buxar delivery in 60 to 120 minutes.",
+  "shortDescription": "Ivory chikankari kurta-sharara with dupatta",
+  "brand": "Aditya Ethnic",
+  "category": "Ethnic Wear",
+  "gender": "Women",
+  "price": 2999,
+  "originalPrice": 5999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/kurta_men_1791950168156_9LnQK13tZ.jpg",
+    "fileId": "6acefd58ead997d09a9d4dad",
+    "_id": "6acefd59222f73bdb90d8e31"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "S",
+    "stock": 6,
+    "sku": "ADI-ETH-XL1LL-S"
+   },
+   {
+    "size": "M",
+    "stock": 10,
+    "sku": "ADI-ETH-XL1LL-M"
+   },
+   {
+    "size": "L",
+    "stock": 8,
+    "sku": "ADI-ETH-XL1LL-L"
+   }
+  ],
+  "totalStock": 24,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Georgette Blend",
+   "sku": "ADI-ETH-XL1LL"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "sharara",
+   "chikankari",
+   "ivory",
+   "festive",
+   "ethnic set"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:56:09.238Z",
+  "updatedAt": "2026-10-14T03:56:09.238Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd5b222f73bdb90d8e34",
+  "title": "Indigo Dotted Relaxed-Fit Casual Shirt",
+  "slug": "indigo-dotted-relaxed-fit-casual-shirt-et8tf",
+  "description": "A laid-back indigo shirt with an all-over micro-dot print and a relaxed fit that works tucked or open over a tee. Button-down collar, full sleeves with roll-up tabs — office-to-evening versatility in breathable fabric. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Indigo micro-print relaxed casual shirt",
+  "brand": "Aditya Classics",
+  "category": "Men's Shirts",
+  "gender": "Men",
+  "price": 999,
+  "originalPrice": 1999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/shirt_white_1791950170798_q9BkpCBSH.jpg",
+    "fileId": "6acefd5bead997d09a9d54db",
+    "_id": "6acefd5b222f73bdb90d8e35"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "38 (S)",
+    "stock": 10,
+    "sku": "ADI-MEN-U6BAF-38(S)"
+   },
+   {
+    "size": "40 (M)",
+    "stock": 15,
+    "sku": "ADI-MEN-U6BAF-40(M)"
+   },
+   {
+    "size": "42 (L)",
+    "stock": 12,
+    "sku": "ADI-MEN-U6BAF-42(L)"
+   },
+   {
+    "size": "44 (XL)",
+    "stock": 8,
+    "sku": "ADI-MEN-U6BAF-44(XL)"
+   }
+  ],
+  "totalStock": 45,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Pure Cotton",
+   "sku": "ADI-MEN-U6BAF"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "casual shirt",
+   "indigo",
+   "printed",
+   "relaxed fit",
+   "menswear"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:56:11.802Z",
+  "updatedAt": "2026-10-14T03:56:11.802Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefd5e222f73bdb90d8e38",
+  "title": "Sunshine Yellow Hooded Jacket for Kids",
+  "slug": "sunshine-yellow-hooded-jacket-for-kids-87drj",
+  "description": "Bright monsoon-and-winter armour for little explorers — a sunny-yellow hooded jacket in water-resistant fabric with a cosy lining, front zip and side pockets. Light enough for daily school runs, warm enough for chilly Bihar mornings. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Yellow hooded winter jacket for kids",
+  "brand": "Aditya Kids",
+  "category": "Boys Clothing",
+  "gender": "Kids",
+  "price": 899,
+  "originalPrice": 1799,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/kids_fashion_1791950173307_CE4D4veGK.jpg",
+    "fileId": "6acefd5dead997d09a9d5b43",
+    "_id": "6acefd5e222f73bdb90d8e39"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "2-3Y",
+    "stock": 8,
+    "sku": "ADI-BOY-5O8G7-2-3Y"
+   },
+   {
+    "size": "4-5Y",
+    "stock": 10,
+    "sku": "ADI-BOY-5O8G7-4-5Y"
+   },
+   {
+    "size": "6-7Y",
+    "stock": 8,
+    "sku": "ADI-BOY-5O8G7-6-7Y"
+   }
+  ],
+  "totalStock": 26,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "CLOTHING",
+  "details": {
+   "material": "Water-Resistant Polyester",
+   "sku": "ADI-BOY-5O8G7"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "tags": [
+   "kids jacket",
+   "hooded",
+   "yellow",
+   "winter",
+   "monsoon"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:56:14.328Z",
+  "updatedAt": "2026-11-28T13:39:05.094Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe06222f73bdb90d8e3f",
+  "title": "Rose-Gold Crystal Eternity Bangle",
+  "slug": "rose-gold-crystal-eternity-bangle-naz5u",
+  "description": "Endless sparkle in warm rose gold — this eternity bangle is set with a continuous line of shimmering crystals that catch light from every angle. Slim, stackable and made for festive evenings, parties and gifting across Bihar. Secure hinge closure with a hidden clasp. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Rose-gold bangle with all-over crystals",
+  "brand": "QuickBihar Jewels",
+  "category": "Bangle",
+  "gender": "Unisex",
+  "price": 4999,
+  "originalPrice": 8999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/bangle_gold_1791950340856_dRgZnkm9q.jpg",
+    "fileId": "6acefe05ead997d09a9f6fd9",
+    "_id": "6acefe06222f73bdb90d8e40"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "2.4",
+    "stock": 6,
+    "sku": "QUI-BAN-O2NR1-2.4"
+   },
+   {
+    "size": "2.6",
+    "stock": 8,
+    "sku": "QUI-BAN-O2NR1-2.6"
+   },
+   {
+    "size": "2.8",
+    "stock": 6,
+    "sku": "QUI-BAN-O2NR1-2.8"
+   }
+  ],
+  "totalStock": 20,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-BAN-O2NR1"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "Rose Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 12
+  },
+  "tags": [
+   "bangle",
+   "rose gold",
+   "crystal",
+   "eternity",
+   "gifting"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 44,
+  "createdAt": "2026-10-14T03:59:02.476Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe08222f73bdb90d8e43",
+  "title": "Chunky 18K Gold-Link Bracelet",
+  "slug": "chunky-18k-gold-link-bracelet-7pu9u",
+  "description": "Make a statement with this chunky gold-link bracelet — weighty interlocked links with a high-shine polish and a secure lobster clasp. Made for stacking or solo wear, it dresses up both ethnic and western looks. A confident everyday luxury piece, delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Bold gold-link chain bracelet",
+  "brand": "QuickBihar Jewels",
+  "category": "Bangle",
+  "gender": "Unisex",
+  "price": 3999,
+  "originalPrice": 7999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/bangle_set_1791950343870_R6LmTfTVz.jpg",
+    "fileId": "6acefe08ead997d09a9f7d96",
+    "_id": "6acefe08222f73bdb90d8e44"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 10,
+    "sku": "QUI-BAN-H5P2Q-FREESIZE"
+   }
+  ],
+  "totalStock": 10,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-BAN-H5P2Q"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K Yellow Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 18
+  },
+  "tags": [
+   "bracelet",
+   "gold link",
+   "chunky",
+   "statement",
+   "unisex"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:04.911Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe0b222f73bdb90d8e47",
+  "title": "Floral Amethyst-Citrine Pendant in Silver",
+  "slug": "floral-amethyst-citrine-pendant-in-silver-livh9",
+  "description": "A blooming flower pendant set with deep-purple amethyst petals, sunny citrine accents and a sparkling centre stone on polished silver. Suspended from a fine link chain, it sits perfectly at the collarbone. A cheerful festive gift, delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Flower pendant with purple and yellow stones",
+  "brand": "QuickBihar Jewels",
+  "category": "Pendant",
+  "gender": "Unisex",
+  "price": 2999,
+  "originalPrice": 5999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/chain_gold_1791950346195_EEvD57JkD.jpg",
+    "fileId": "6acefe0aead997d09a9f83b5",
+    "_id": "6acefe0b222f73bdb90d8e48"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 10,
+    "sku": "QUI-PEN-XSG77-FREESIZE"
+   }
+  ],
+  "totalStock": 10,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-PEN-XSG77"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "925 Sterling Silver",
+   "purity": "925 Silver",
+   "hallmark": false,
+   "weightGrams": 8
+  },
+  "tags": [
+   "pendant",
+   "floral",
+   "amethyst",
+   "citrine",
+   "silver"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:07.228Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe0d222f73bdb90d8e4b",
+  "title": "Classic 18K Gold Mini Hoop Earrings",
+  "slug": "classic-18k-gold-mini-hoop-earrings-bbl6t",
+  "description": "The everyday essential — classic mini hoops in warm gold with a smooth high-shine finish and secure click closure. Light enough for all-day college and office wear, polished enough for evenings out. Hypoallergenic posts for sensitive ears. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Everyday mini hoops in gold",
+  "brand": "QuickBihar Jewels",
+  "category": "Earrings",
+  "gender": "Unisex",
+  "price": 1999,
+  "originalPrice": 3999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/ear_hoop_1791950348327_4Q09_WK5w.jpg",
+    "fileId": "6acefe0cead997d09a9f88ed",
+    "_id": "6acefe0d222f73bdb90d8e4c"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 15,
+    "sku": "QUI-EAR-YYJNG-FREESIZE"
+   }
+  ],
+  "totalStock": 15,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-EAR-YYJNG"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K Yellow Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 4
+  },
+  "tags": [
+   "hoops",
+   "gold earrings",
+   "daily wear",
+   "mini hoops",
+   "gifting"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:09.317Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe0f222f73bdb90d8e4f",
+  "title": "Silver Zircon Tennis Bracelet",
+  "slug": "silver-zircon-tennis-bracelet-in8xh",
+  "description": "Timeless red-carpet style — a single sparkling line of hand-set zircons on polished silver with a secure box clasp. Sits elegantly alone or stacked with watches and bangles. Perfect for weddings, parties and anniversary gifting. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Classic zircon tennis bracelet in silver",
+  "brand": "QuickBihar Jewels",
+  "category": "Bangle",
+  "gender": "Unisex",
+  "price": 5499,
+  "originalPrice": 9999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/ear_pearl_1791950350783_iwQjdJ1ac.jpg",
+    "fileId": "6acefe0fead997d09a9f8ef7",
+    "_id": "6acefe0f222f73bdb90d8e50"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 8,
+    "sku": "QUI-BAN-5FP6F-FREESIZE"
+   }
+  ],
+  "totalStock": 8,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-BAN-5FP6F"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "925 Sterling Silver",
+   "purity": "925 Silver",
+   "hallmark": false,
+   "weightGrams": 15
+  },
+  "tags": [
+   "tennis bracelet",
+   "zircon",
+   "silver",
+   "wedding",
+   "anniversary"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 45,
+  "createdAt": "2026-10-14T03:59:11.787Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe12222f73bdb90d8e53",
+  "title": "Layered 18K Gold Necklace Set",
+  "slug": "layered-18k-gold-necklace-set-flsj3",
+  "description": "Two looks in one — a delicate double-layer gold necklace set with a dainty pendant drop on the longer strand. Wear both strands together for a styled layered effect or separately for minimal days. A versatile festive essential, delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Double-layer gold necklace set",
+  "brand": "QuickBihar Jewels",
+  "category": "Necklace",
+  "gender": "Unisex",
+  "price": 4499,
+  "originalPrice": 8999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/jset_indian_1791950353076_x-IHiEXX2.jpg",
+    "fileId": "6acefe11ead997d09a9f9478",
+    "_id": "6acefe12222f73bdb90d8e54"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 8,
+    "sku": "QUI-NEC-BM9CF-FREESIZE"
+   }
+  ],
+  "totalStock": 8,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-NEC-BM9CF"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K Yellow Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 22
+  },
+  "tags": [
+   "layered necklace",
+   "gold set",
+   "pendant",
+   "festive",
+   "gifting"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:14.130Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe1a222f73bdb90d8e59",
+  "title": "Crescent Moon Charm Layered Necklace",
+  "slug": "crescent-moon-charm-layered-necklace-cz041",
+  "description": "Celestial charm in gold — a crescent-moon pendant layered with a petite blue-stone drop on fine gold chains of two lengths. A Pinterest-favourite stack that elevates kurtis, dresses and sarees alike. Adjustable length for the perfect drape. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Moon-charm layered pendant necklace",
+  "brand": "QuickBihar Jewels",
+  "category": "Necklace",
+  "gender": "Unisex",
+  "price": 3499,
+  "originalPrice": 6999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/neck_gold_1791950361821_DLOzHpUET.jpg",
+    "fileId": "6acefe1aead997d09a9fb1fc",
+    "_id": "6acefe1a222f73bdb90d8e5a"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 8,
+    "sku": "QUI-NEC-BEV97-FREESIZE"
+   }
+  ],
+  "totalStock": 8,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-NEC-BEV97"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K Yellow Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 16
+  },
+  "tags": [
+   "moon necklace",
+   "layered",
+   "charm",
+   "celestial",
+   "gifting"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:22.876Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe1d222f73bdb90d8e5d",
+  "title": "Ruby Temple Gold Bridal Necklace Set with Jhumkas",
+  "slug": "ruby-temple-gold-bridal-necklace-set-with-jhumkas-b2m9d",
+  "description": "Bridal grandeur in gold — a traditional temple necklace with intricate peacock and floral work, ruby-red stone accents and matching jhumka earrings. Made for weddings, receptions and grand festive occasions across Bihar. Comes in a keepsake gift box. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Temple bridal set with ruby accents and jhumkas",
+  "brand": "QuickBihar Jewels",
+  "category": "Bridal Set",
+  "gender": "Unisex",
+  "price": 14999,
+  "originalPrice": 24999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/neck_pearl_1791950364016_jhbww1UnP.jpg",
+    "fileId": "6acefe1cead997d09a9fb6f0",
+    "_id": "6acefe1d222f73bdb90d8e5e"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 4,
+    "sku": "QUI-BRI-CT339-FREESIZE"
+   }
+  ],
+  "totalStock": 4,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-BRI-CT339"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "22K Yellow Gold Plated",
+   "purity": "22K",
+   "hallmark": false,
+   "weightGrams": 45
+  },
+  "tags": [
+   "bridal set",
+   "temple jewellery",
+   "ruby",
+   "jhumkas",
+   "wedding"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 40,
+  "createdAt": "2026-10-14T03:59:25.076Z",
+  "updatedAt": "2026-10-14T03:59:25.076Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe1f222f73bdb90d8e61",
+  "title": "Emerald-Cut Green Crystal Pendant",
+  "slug": "emerald-cut-green-crystal-pendant-jaxeg",
+  "description": "A striking emerald-cut green crystal suspended from a fine gold chain — a cocktail-style pendant that turns heads at parties and festive nights. Rich bottle-green hue with brilliant faceting and a secure lobster clasp. Statement gifting sorted, delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Bold green crystal pendant on gold chain",
+  "brand": "QuickBihar Jewels",
+  "category": "Pendant",
+  "gender": "Unisex",
+  "price": 2799,
+  "originalPrice": 5499,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/pendant_oval_1791950366334_MwYv_Eaqs.jpg",
+    "fileId": "6acefe1eead997d09a9fbbcd",
+    "_id": "6acefe1f222f73bdb90d8e62"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 10,
+    "sku": "QUI-PEN-WN44U-FREESIZE"
+   }
+  ],
+  "totalStock": 10,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-PEN-WN44U"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K Yellow Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 6
+  },
+  "tags": [
+   "green pendant",
+   "crystal",
+   "statement",
+   "cocktail",
+   "gifting"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 49,
+  "createdAt": "2026-10-14T03:59:27.343Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe21222f73bdb90d8e65",
+  "title": "Classic Round Solitaire Ring",
+  "slug": "classic-round-solitaire-ring-42cv5",
+  "description": "The forever classic — a brilliant round solitaire-style stone on a sleek polished band with pavé shoulders. Made for proposals, anniversaries and milestone gifting, presented in a premium ring box. An heirloom look without the heirloom price. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Timeless round solitaire promise ring",
+  "brand": "QuickBihar Jewels",
+  "category": "Ring",
+  "gender": "Unisex",
+  "price": 5999,
+  "originalPrice": 11999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/ring_box_1791950368699_LghwE7M-a.jpg",
+    "fileId": "6acefe21ead997d09a9fc130",
+    "_id": "6acefe21222f73bdb90d8e66"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "12",
+    "stock": 5,
+    "sku": "QUI-RIN-0HG91-12"
+   },
+   {
+    "size": "14",
+    "stock": 6,
+    "sku": "QUI-RIN-0HG91-14"
+   },
+   {
+    "size": "16",
+    "stock": 5,
+    "sku": "QUI-RIN-0HG91-16"
+   }
+  ],
+  "totalStock": 16,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-RIN-0HG91"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K White Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 5
+  },
+  "tags": [
+   "solitaire",
+   "engagement ring",
+   "promise ring",
+   "anniversary",
+   "gifting"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:29.713Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe24222f73bdb90d8e69",
+  "title": "Freshwater Pearl Bracelet with Crystal Clasp",
+  "slug": "freshwater-pearl-bracelet-with-crystal-clasp-xk1ym",
+  "description": "Soft lustre, timeless charm — a single strand of hand-matched freshwater pearls finished with a crystal-studded clasp, presented in a gift box. Equally at home with sarees and evening dresses. A graceful gift for mothers, bridesmaids and festive occasions. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Pearl strand bracelet, gift-boxed",
+  "brand": "QuickBihar Jewels",
+  "category": "Bangle",
+  "gender": "Unisex",
+  "price": 2499,
+  "originalPrice": 4999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/ring_diamond_1791950371021_PZ7S57b1pR.jpg",
+    "fileId": "6acefe23ead997d09a9fc678",
+    "_id": "6acefe24222f73bdb90d8e6a"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "Free Size",
+    "stock": 10,
+    "sku": "QUI-BAN-FNK6P-FREESIZE"
+   }
+  ],
+  "totalStock": 10,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-BAN-FNK6P"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "Freshwater Pearl",
+   "purity": "Other",
+   "hallmark": false,
+   "weightGrams": 10
+  },
+  "tags": [
+   "pearl bracelet",
+   "freshwater",
+   "gifting",
+   "elegant",
+   "bridesmaid"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:32.011Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ },
+ {
+  "_id": "6acefe26222f73bdb90d8e6d",
+  "title": "Blush Morganite Halo Ring in Rose Gold",
+  "slug": "blush-morganite-halo-ring-in-rose-gold-9zxdz",
+  "description": "Romance in rose gold — a blush-pink oval centre stone ringed by a sparkling halo on a slender rose-gold band. A dreamy pick for engagements, birthdays and self-gifting season. Comfort-fit band for all-day wear. Delivered in Buxar within 60 to 120 minutes.",
+  "shortDescription": "Pink oval halo ring in rose gold",
+  "brand": "QuickBihar Jewels",
+  "category": "Ring",
+  "gender": "Unisex",
+  "price": 4999,
+  "originalPrice": 9999,
+  "currency": "INR",
+  "isGstApplicable": false,
+  "gstPercentage": 0,
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/products/ring_pair_1791950373178_fAwpccPMS.jpg",
+    "fileId": "6acefe25ead997d09a9fcc58",
+    "_id": "6acefe26222f73bdb90d8e6e"
+   }
+  ],
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "scope": "SELLER",
+  "variants": [
+   {
+    "size": "12",
+    "stock": 5,
+    "sku": "QUI-RIN-T3NNN-12"
+   },
+   {
+    "size": "14",
+    "stock": 6,
+    "sku": "QUI-RIN-T3NNN-14"
+   },
+   {
+    "size": "16",
+    "stock": 5,
+    "sku": "QUI-RIN-T3NNN-16"
+   }
+  ],
+  "totalStock": 16,
+  "ratings": {
+   "average": 0,
+   "count": 0
+  },
+  "vertical": "JEWELERY",
+  "details": {
+   "sku": "QUI-RIN-T3NNN"
+  },
+  "foodDetails": {
+   "ingredients": []
+  },
+  "jeweleryDetails": {
+   "metalType": "18K Rose Gold Plated",
+   "purity": "18K",
+   "hallmark": false,
+   "weightGrams": 4
+  },
+  "tags": [
+   "morganite",
+   "halo ring",
+   "rose gold",
+   "engagement",
+   "pink"
+  ],
+  "seo": {
+   "keywords": []
+  },
+  "isFeatured": false,
+  "isTrending": false,
+  "isNewArrival": false,
+  "deliveryInfo": {
+   "isExpressAvailable": false,
+   "isCodAvailable": true,
+   "estimatedDays": 3,
+   "returnPolicy": "7 days easy return"
+  },
+  "compliance": {
+   "countryOfOrigin": "India"
+  },
+  "isActive": true,
+  "isDeleted": false,
+  "approvalStatus": "APPROVED",
+  "discountPercentage": 50,
+  "createdAt": "2026-10-14T03:59:34.223Z",
+  "updatedAt": "2026-11-28T14:54:04.237Z",
+  "__v": 0
+ }
+]

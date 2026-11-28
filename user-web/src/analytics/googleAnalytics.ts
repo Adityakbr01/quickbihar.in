@@ -23,7 +23,7 @@ export const GA_MEASUREMENT_ID_FALLBACK = "G-VXLCL1EE0J";
 export const GA_CURRENCY = "INR";
 
 /** GA catalog values used to distinguish the marketplace verticals. */
-export type GaCatalog = "clothing" | "jewellery";
+export type GaCatalog = "clothing" | "jewellery" | "food";
 
 export interface GaItem {
   item_id: string;
@@ -190,13 +190,14 @@ function normalizeCatalogToken(value: unknown): GaCatalog | null {
   const v = String(value || "").trim().toLowerCase();
   if (!v) return null;
   if (v === "jewelery" || v === "jewellery" || v === "jewelry") return "jewellery";
+  if (v === "food" || v === "dining" || v === "restaurant") return "food";
   if (v === "clothing" || v === "fashion" || v === "apparel") return "clothing";
   return null;
 }
 
 /**
  * Resolve the GA catalog for a server product (IProduct shape). Uses real
- * product data — jeweleryDetails / vertical — never guesses.
+ * product data — jeweleryDetails / foodDetails / vertical — never guesses.
  */
 export function resolveProductCatalog(product: unknown): GaCatalog {
   try {
@@ -218,6 +219,10 @@ export function resolveProductCatalog(product: unknown): GaCatalog {
     ) {
       return "jewellery";
     }
+    const fd = p.foodDetails as Record<string, unknown> | undefined;
+    if (fd && typeof fd === "object" && Boolean(fd.dietaryType || fd.prepTimeMinutes)) {
+      return "food";
+    }
     const fromVertical =
       normalizeCatalogToken(p.vertical) || normalizeCatalogToken(p.module);
     if (fromVertical) return fromVertical;
@@ -227,7 +232,7 @@ export function resolveProductCatalog(product: unknown): GaCatalog {
   }
 }
 
-/** Map a cart line's owning module ("clothing" | "jewelery") to GA catalog. */
+/** Map a cart line's owning module ("clothing" | "jewelery" | "food") to GA catalog. */
 export function resolveCartModuleCatalog(module: unknown): GaCatalog {
   return normalizeCatalogToken(module) || "clothing";
 }
@@ -241,6 +246,7 @@ export function resolveCatalogFromPath(pathname: string): GaCatalog | undefined 
   const p = (pathname || "").toLowerCase();
   if (p === "/" || p === "") return undefined;
   if (p.startsWith("/jewelery") || p.startsWith("/jewelry")) return "jewellery";
+  if (p.startsWith("/food")) return "food";
   return "clothing";
 }
 

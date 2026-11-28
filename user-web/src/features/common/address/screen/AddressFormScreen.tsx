@@ -6,7 +6,7 @@ import { Bookmark, ChevronLeft, MapPin, Navigation, Phone, ShieldCheck, User } f
 import { WhatsappIcon } from "@/src/components/common/BrandIcons";
 import * as Haptics from "@/lib/haptics";
 import * as Location from "@/src/lib/location";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { goBack, useRouteParams } from "@/src/utils/navigation";
 import React, { useEffect, useState } from "react";
 import { useForm, useWatch } from "react-hook-form";
@@ -30,7 +30,9 @@ const AddressFormScreen = () => {
     storeUser?.isPhoneVerified ?? false
   );
   const [otpSheetVisible, setOtpSheetVisible] = useState(false);
-  const { id, data } = useRouteParams<{ id?: string, data?: string }>();
+  const { pathname } = useLocation();
+  const { id, data, returnTo } = useRouteParams<{ id?: string; data?: string; returnTo?: string }>();
+  const defaultAddressesFallback = returnTo || (pathname.startsWith("/food") ? "/food/addresses" : "/account/addresses");
   const isEditing = !!id;
   const [alertConfig, setAlertConfig] = useState<{
     visible: boolean;
@@ -253,7 +255,7 @@ const AddressFormScreen = () => {
         await createAddress.mutateAsync(formData);
       }
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
-      goBack(navigate, "/account/addresses");
+      goBack(navigate, defaultAddressesFallback);
     } catch (error: unknown) {
       const message = error instanceof Error ? error.message : "Failed to save address";
       showAlert("Save Failed", message);
@@ -273,7 +275,7 @@ const AddressFormScreen = () => {
 
   const handleBack = () => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => null);
-    goBack(navigate, "/account/addresses");
+    goBack(navigate, defaultAddressesFallback);
   };
 
   const isSaving = createAddress.isPending || updateAddress.isPending;

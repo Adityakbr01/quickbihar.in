@@ -1,0 +1,961 @@
+[
+ {
+  "_id": "6a955e4648bd7c3cfd5c4017",
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe3",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4021",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff4",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4046",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe0",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4058",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffa",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c405d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4015",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c407e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff5",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4081",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff8",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4033",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4015",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c403f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd7",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4043",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdb",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4049",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff4",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4060",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd7",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4068",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdf",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c407f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff6",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4089",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4000",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4090",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4007",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c401c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c400a",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4029",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fea",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4041",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd9",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4050",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe9",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c405c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4014",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c405f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd6",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4065",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdc",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4071",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe8",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4074",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3feb",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c401b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4008",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4034",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4016",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4040",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd8",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4056",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff6",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c407b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff2",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c407d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff4",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4087",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffe",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4092",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4009",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c401a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4009",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c401d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4007",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4022",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff5",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4028",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe9",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c402d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff9",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c402e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffa",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4079",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff0",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4030",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4012",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4036",
+  "roleId": "6a955e4548bd7c3cfd5c3fd3",
+  "permissionId": "6a955e4548bd7c3cfd5c4006",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4039",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4009",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c404b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fed",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c404d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fef",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4052",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3feb",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c408a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4001",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4091",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4008",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4099",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4010",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c409e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4015",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c409f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4016",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c402b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fec",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4042",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fda",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4044",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdc",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4061",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd8",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c406f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe6",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4093",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c400a",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c409a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4011",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c404a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff5",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4057",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff9",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c405e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4016",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4083",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffa",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4088",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fff",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4098",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c400f",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c401e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe0",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c402f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4011",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4047",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff1",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4066",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdd",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4084",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffb",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4094",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c400b",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c402c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff6",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4038",
+  "roleId": "6a955e4548bd7c3cfd5c3fd3",
+  "permissionId": "6a955e4548bd7c3cfd5c4012",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c403a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4008",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4059",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4011",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4069",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe0",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c406a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe1",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c407c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff3",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4086",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffd",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c408f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4006",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4095",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c400c",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4026",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe7",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c402a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3feb",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4037",
+  "roleId": "6a955e4548bd7c3cfd5c3fd3",
+  "permissionId": "6a955e4548bd7c3cfd5c4011",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c403c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4007",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c406c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe3",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4073",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fea",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c408d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4004",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4097",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c400e",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c401f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff1",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4032",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4014",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4035",
+  "roleId": "6a955e4548bd7c3cfd5c3fd3",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff4",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c404e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe7",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4054",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fde",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4063",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fda",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4064",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdb",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c406e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe5",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c408e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4005",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4031",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c4013",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c403b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c400a",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4045",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdd",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c404c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fee",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4055",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fdf",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4062",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd9",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c407a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff1",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4080",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff7",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4085",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ffc",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c408c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4003",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4025",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fef",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c403d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c400c",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c403e",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fd6",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4048",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe1",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4053",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fec",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4072",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe9",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4075",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fec",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4076",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fed",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4078",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fef",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c409d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4014",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4019",
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "permissionId": "6a955e4548bd7c3cfd5c400f",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4023",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fed",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c404f",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe8",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4051",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c3fea",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4067",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fde",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c406d",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe4",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4077",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fee",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4096",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c400d",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c409b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4012",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4018",
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff3",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4020",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe1",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4024",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fee",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4027",
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe8",
+  "createdAt": "2026-08-31T10:58:14.073Z",
+  "updatedAt": "2026-08-31T10:58:14.073Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c405a",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4012",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c405b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "permissionId": "6a955e4548bd7c3cfd5c4013",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c406b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe2",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4070",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3fe7",
+  "createdAt": "2026-08-31T10:58:14.074Z",
+  "updatedAt": "2026-08-31T10:58:14.074Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c4082",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c3ff9",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c408b",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4002",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c409c",
+  "roleId": "6a955e4548bd7c3cfd5c3fd5",
+  "permissionId": "6a955e4548bd7c3cfd5c4013",
+  "createdAt": "2026-08-31T10:58:14.075Z",
+  "updatedAt": "2026-08-31T10:58:14.075Z"
+ }
+]

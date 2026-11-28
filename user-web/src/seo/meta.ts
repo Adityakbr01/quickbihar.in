@@ -213,6 +213,47 @@ export function jewelerySearchMeta(_hasQueryParams: boolean): PageMeta {
   });
 }
 
+export function foodMeta(): PageMeta {
+  return {
+    title: seoTitle('Order Fresh Food Online in Buxar & Bihar | QuickBihar Food'),
+    description: seoDescription(
+      'Order fresh local thalis, biryani, snacks & pure-veg meals from approved kitchens in Buxar & Bihar with fast doorstep delivery.',
+    ),
+    canonical: getCanonicalUrl('/food'),
+    keywords: 'food delivery Bihar, order food Buxar, online food Dumraon, QuickBihar Food',
+    image: DEFAULT_OG_IMAGE,
+    robots: 'index, follow',
+  };
+}
+
+export function foodKitchensMeta(): PageMeta {
+  return staticMeta({
+    title: 'Local Kitchens & Restaurants in Buxar | QuickBihar Food',
+    description: 'Browse verified local kitchens, pure-veg dhabas & home kitchens near you in Bihar with transparent prep times.',
+    keywords: 'kitchens in Buxar, restaurants Buxar, online tiffin Bihar, QuickBihar Food',
+    path: '/food/kitchens',
+  });
+}
+
+export function foodVegMeta(): PageMeta {
+  return staticMeta({
+    title: 'Pure Veg Food Delivery in Buxar & Bihar | QuickBihar Food',
+    description: 'Explore 100% pure-veg thalis, paneer dishes, sweets & home-style meals from trusted kitchens across Buxar.',
+    keywords: 'pure veg food Buxar, veg thali delivery Bihar, pure veg restaurant Buxar',
+    path: '/food/veg',
+  });
+}
+
+export function foodSearchMeta(_hasQueryParams: boolean): PageMeta {
+  return staticMeta({
+    title: 'Search Dishes & Kitchens | QuickBihar Food',
+    description: 'Search meals, snacks, biryani & kitchens on QuickBihar Food.',
+    keywords: 'search food Bihar, biryani Buxar, thali Dumraon, QuickBihar Food',
+    path: '/food/search',
+    indexable: false,
+  });
+}
+
 interface ProductLike extends IndexableProduct {
   price?: number;
   currency?: string;

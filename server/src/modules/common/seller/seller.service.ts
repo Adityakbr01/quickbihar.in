@@ -663,10 +663,18 @@ export class SellerService {
     }
 
     static async listCategories(userId: string) {
-        await this.getApprovedSeller(userId);
+        const seller = await this.getApprovedSeller(userId);
+        const vertical = seller.sellerType || "CLOTHING";
         const [store, categories, requests] = await Promise.all([
             this.getLatestStore(userId, false),
-            Category.find({ isActive: true }).sort({ sortOrder: 1, title: 1 }).lean(),
+            Category.find({
+                isActive: true,
+                $or: [
+                    { vertical },
+                    { vertical: "GLOBAL" },
+                    ...(vertical === "CLOTHING" ? [{ vertical: { $exists: false } }, { vertical: null }] : []),
+                ],
+            }).sort({ sortOrder: 1, title: 1 }).lean(),
             SellerCategoryRequest.find({ sellerId: userId }).sort({ createdAt: -1 }).limit(20).lean(),
         ]);
 
@@ -908,7 +916,7 @@ export class SellerService {
     }
 
     static async createCoupon(userId: string, data: any) {
-        await this.getApprovedSeller(userId);
+        const seller = await this.getApprovedSeller(userId);
         const store = await this.getLatestStore(userId, false);
         const existing = await Coupon.findOne({ code: data.code.toUpperCase() }).lean();
         if (existing) throw new ApiError(400, "Coupon code already exists");
@@ -937,6 +945,7 @@ export class SellerService {
             usageLimitPerUser: data.usageLimitPerUser || 1,
             isActive: false,
             scope: "SELLER",
+            vertical: store?.type || seller.sellerType || "CLOTHING",
             sellerId: asObjectId(userId),
             storeId: store?._id,
             approvalStatus: "DRAFT",
@@ -1058,7 +1067,7 @@ export class SellerService {
     }
 
     static async createBanner(userId: string, data: any, file?: any) {
-        await this.getApprovedSeller(userId);
+        const seller = await this.getApprovedSeller(userId);
         const store = await this.getLatestStore(userId, false);
         let image = data.image;
         let imagePublicId = data.imagePublicId;
@@ -1077,6 +1086,7 @@ export class SellerService {
             imagePublicId,
             isActive: false,
             scope: "SELLER",
+            vertical: store?.type || seller.sellerType || "CLOTHING",
             sellerId: asObjectId(userId),
             storeId: store?._id,
             approvalStatus: "DRAFT",

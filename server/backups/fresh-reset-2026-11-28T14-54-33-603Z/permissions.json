@@ -1,0 +1,587 @@
+[
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd8",
+  "code": "DELETE_CATEGORY",
+  "module": "CATEGORY",
+  "domain": "GLOBAL",
+  "description": "Allows deleting product categories",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff3",
+  "code": "CREATE_ORDER",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows creating new orders",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4010",
+  "code": "DELETE_REVIEW",
+  "module": "REVIEW",
+  "domain": "GLOBAL",
+  "description": "Allows deleting product reviews",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff9",
+  "code": "RETURN_APPROVE",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows approving return requests",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4002",
+  "code": "REJECT_DELIVERY",
+  "module": "DELIVERY",
+  "domain": "GLOBAL",
+  "description": "Allows rejecting delivery applications",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c400e",
+  "code": "BLOCK_USER",
+  "module": "USER",
+  "domain": "GLOBAL",
+  "description": "Allows blocking user accounts",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fef",
+  "code": "DELETE_BANNER",
+  "module": "BANNER",
+  "domain": "GLOBAL",
+  "description": "Allows deleting promotional banners",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff0",
+  "code": "VIEW_BANNER",
+  "module": "BANNER",
+  "domain": "GLOBAL",
+  "description": "Allows viewing promotional banners",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff2",
+  "code": "UPDATE_CLOTHING_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "CLOTHING",
+  "description": "Allows updating clothing products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ffb",
+  "code": "CREATE_SELLER",
+  "module": "SELLER",
+  "domain": "GLOBAL",
+  "description": "Allows creating seller accounts",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd6",
+  "code": "CREATE_CATEGORY",
+  "module": "CATEGORY",
+  "domain": "GLOBAL",
+  "description": "Allows creating new product categories",
+  "createdAt": "2026-08-31T10:58:13.815Z",
+  "updatedAt": "2026-08-31T10:58:13.815Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fee",
+  "code": "UPDATE_BANNER",
+  "module": "BANNER",
+  "domain": "GLOBAL",
+  "description": "Allows updating promotional banners",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fff",
+  "code": "BLOCK_SELLER",
+  "module": "SELLER",
+  "domain": "GLOBAL",
+  "description": "Allows blocking seller accounts",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4011",
+  "code": "HANDLE_PAYMENT",
+  "module": "PAYMENT",
+  "domain": "GLOBAL",
+  "description": "Allows handling payment transactions",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fdf",
+  "code": "MANAGE_PERMISSION",
+  "module": "USER",
+  "domain": "GLOBAL",
+  "description": "Allows managing role permissions",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe6",
+  "code": "FEATURE_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows marking products as featured",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4005",
+  "code": "ASSIGN_DELIVERY",
+  "module": "DELIVERY",
+  "domain": "GLOBAL",
+  "description": "Allows assigning delivery tasks",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4009",
+  "code": "CREATE_STORE",
+  "module": "STORE",
+  "domain": "GLOBAL",
+  "description": "Allows creating new stores",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd9",
+  "code": "VIEW_CATEGORY",
+  "module": "CATEGORY",
+  "domain": "GLOBAL",
+  "description": "Allows viewing product categories",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fde",
+  "code": "ASSIGN_ROLE",
+  "module": "USER",
+  "domain": "GLOBAL",
+  "description": "Allows assigning roles to users",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe9",
+  "code": "DELETE_COUPON",
+  "module": "COUPON",
+  "domain": "GLOBAL",
+  "description": "Allows deleting discount coupons",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4012",
+  "code": "VIEW_PAYOUT",
+  "module": "PAYMENT",
+  "domain": "GLOBAL",
+  "description": "Allows viewing payout history",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4014",
+  "code": "VIEW_TRANSACTIONS",
+  "module": "PAYMENT",
+  "domain": "GLOBAL",
+  "description": "Allows viewing all transactions",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fea",
+  "code": "VIEW_COUPON",
+  "module": "COUPON",
+  "domain": "GLOBAL",
+  "description": "Allows viewing discount coupons",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fec",
+  "code": "VERIFY_COUPON",
+  "module": "COUPON",
+  "domain": "GLOBAL",
+  "description": "Allows verifying coupon validity",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fed",
+  "code": "CREATE_BANNER",
+  "module": "BANNER",
+  "domain": "GLOBAL",
+  "description": "Allows creating promotional banners",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff4",
+  "code": "VIEW_ORDER",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows viewing orders",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ffa",
+  "code": "RETURN_REJECT",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows rejecting return requests",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4000",
+  "code": "VIEW_SELLER_DETAILS",
+  "module": "SELLER",
+  "domain": "GLOBAL",
+  "description": "Allows viewing detailed seller information",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4006",
+  "code": "UPDATE_DELIVERY_STATUS",
+  "module": "DELIVERY",
+  "domain": "GLOBAL",
+  "description": "Allows updating delivery progress",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4007",
+  "code": "UPDATE_STORE_STATUS",
+  "module": "STORE",
+  "domain": "GLOBAL",
+  "description": "Allows updating store operational status",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c400a",
+  "code": "UPDATE_STORE",
+  "module": "STORE",
+  "domain": "GLOBAL",
+  "description": "Allows updating store info",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c400b",
+  "code": "DELETE_STORE",
+  "module": "STORE",
+  "domain": "GLOBAL",
+  "description": "Allows deleting stores",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c400f",
+  "code": "CREATE_REVIEW",
+  "module": "REVIEW",
+  "domain": "GLOBAL",
+  "description": "Allows submitting product reviews",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe0",
+  "code": "CREATE_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows creating new products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe1",
+  "code": "UPDATE_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows updating existing products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fdc",
+  "code": "DELETE_ATTRIBUTE",
+  "module": "ATTRIBUTE",
+  "domain": "GLOBAL",
+  "description": "Allows deleting product attributes",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe3",
+  "code": "VIEW_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows viewing products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff1",
+  "code": "CREATE_CLOTHING_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "CLOTHING",
+  "description": "Allows creating clothing products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ffd",
+  "code": "VIEW_SELLER",
+  "module": "SELLER",
+  "domain": "GLOBAL",
+  "description": "Allows viewing seller list",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4008",
+  "code": "VIEW_STORE",
+  "module": "STORE",
+  "domain": "GLOBAL",
+  "description": "Allows viewing store details",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4016",
+  "code": "VIEW_PLATFORM_ANALYTICS",
+  "module": "ANALYTICS",
+  "domain": "GLOBAL",
+  "description": "Allows viewing platform-wide analytics",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fda",
+  "code": "CREATE_ATTRIBUTE",
+  "module": "ATTRIBUTE",
+  "domain": "GLOBAL",
+  "description": "Allows creating new product attributes",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fdd",
+  "code": "VIEW_ATTRIBUTE",
+  "module": "ATTRIBUTE",
+  "domain": "GLOBAL",
+  "description": "Allows viewing product attributes",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe7",
+  "code": "CREATE_COUPON",
+  "module": "COUPON",
+  "domain": "GLOBAL",
+  "description": "Allows creating discount coupons",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff5",
+  "code": "UPDATE_ORDER",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows updating order status",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff7",
+  "code": "ASSIGN_ORDER",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows assigning orders to delivery personnel",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4001",
+  "code": "VERIFY_DELIVERY",
+  "module": "DELIVERY",
+  "domain": "GLOBAL",
+  "description": "Allows verifying delivery personnel",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4013",
+  "code": "PROCESS_PAYOUT",
+  "module": "PAYMENT",
+  "domain": "GLOBAL",
+  "description": "Allows processing seller payouts",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4015",
+  "code": "VIEW_SELLER_ANALYTICS",
+  "module": "ANALYTICS",
+  "domain": "GLOBAL",
+  "description": "Allows viewing seller-specific analytics",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe4",
+  "code": "APPROVE_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows approving pending products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3feb",
+  "code": "APPLY_COUPON",
+  "module": "COUPON",
+  "domain": "GLOBAL",
+  "description": "Allows applying coupons to orders",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4003",
+  "code": "VIEW_DELIVERY",
+  "module": "DELIVERY",
+  "domain": "GLOBAL",
+  "description": "Allows viewing delivery personnel list",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c4004",
+  "code": "BLOCK_DELIVERY",
+  "module": "DELIVERY",
+  "domain": "GLOBAL",
+  "description": "Allows blocking delivery accounts",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c400c",
+  "code": "VERIFY_STORE",
+  "module": "STORE",
+  "domain": "GLOBAL",
+  "description": "Allows verifying store profiles",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fdb",
+  "code": "UPDATE_ATTRIBUTE",
+  "module": "ATTRIBUTE",
+  "domain": "GLOBAL",
+  "description": "Allows updating existing product attributes",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe8",
+  "code": "UPDATE_COUPON",
+  "module": "COUPON",
+  "domain": "GLOBAL",
+  "description": "Allows updating discount coupons",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd7",
+  "code": "UPDATE_CATEGORY",
+  "module": "CATEGORY",
+  "domain": "GLOBAL",
+  "description": "Allows updating existing product categories",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe2",
+  "code": "DELETE_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows deleting products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fe5",
+  "code": "REJECT_PRODUCT",
+  "module": "PRODUCT",
+  "domain": "GLOBAL",
+  "description": "Allows rejecting products",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff6",
+  "code": "CANCEL_ORDER",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows cancelling orders",
+  "createdAt": "2026-08-31T10:58:13.816Z",
+  "updatedAt": "2026-08-31T10:58:13.816Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ff8",
+  "code": "REFUND_ORDER",
+  "module": "ORDER",
+  "domain": "GLOBAL",
+  "description": "Allows processing order refunds",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ffc",
+  "code": "VERIFY_SELLER",
+  "module": "SELLER",
+  "domain": "GLOBAL",
+  "description": "Allows verifying seller profiles",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c400d",
+  "code": "VIEW_USER",
+  "module": "USER",
+  "domain": "GLOBAL",
+  "description": "Allows viewing user profiles",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3ffe",
+  "code": "REJECT_SELLER",
+  "module": "SELLER",
+  "domain": "GLOBAL",
+  "description": "Allows rejecting seller applications",
+  "createdAt": "2026-08-31T10:58:13.817Z",
+  "updatedAt": "2026-08-31T10:58:13.817Z"
+ }
+]

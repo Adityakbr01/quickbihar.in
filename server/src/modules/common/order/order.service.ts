@@ -200,6 +200,8 @@ export class OrderService {
             productDiscount: quote.productDiscount,
             discountAmount: quote.discountAmount,
             shippingFee: quote.shippingFee,
+            packagingFee: quote.packagingFee,
+            estimatedPrepMinutes: quote.estimatedPrepMinutes,
             dynamicDeliverySurcharge: quote.dynamicDeliverySurcharge,
             payableAmount: quote.payableAmount,
             platformCommissionTotal: quote.platformCommissionTotal,
@@ -303,6 +305,8 @@ export class OrderService {
             productDiscount: quote.productDiscount,
             discountAmount: quote.discountAmount,
             shippingFee: quote.shippingFee,
+            packagingFee: quote.packagingFee,
+            estimatedPrepMinutes: quote.estimatedPrepMinutes,
             dynamicDeliverySurcharge: quote.dynamicDeliverySurcharge,
             platformCommissionTotal: quote.platformCommissionTotal,
             riderPayoutEstimateTotal: quote.riderPayoutEstimateTotal,
@@ -547,6 +551,8 @@ export class OrderService {
                 ?? splitAmount(order.shippingFee || 0, uniqueSellerIds.length, idx)
             );
             const dynamicDeliverySurcharge = Number(pricingBreakdown?.customerDynamicSurchargeShare || 0);
+            const packagingFee = Number(pricingBreakdown?.packagingFee || 0);
+            const estimatedPrepMinutes = Number(pricingBreakdown?.estimatedPrepMinutes || 0) || undefined;
             const platformCommission = Number(pricingBreakdown?.platformCommission || 0);
             const sellerNetFromSnapshot = pricingBreakdown?.sellerNet;
             const riderPayoutEstimate = Number(pricingBreakdown?.riderPayoutEstimate || 0);
@@ -555,11 +561,16 @@ export class OrderService {
 
             const sellerCoupon = order.couponDiscounts?.find((cd: any) => idString(cd.sellerId) === sellerId);
             const sellerCouponDiscount = sellerCoupon ? sellerCoupon.discountAmount : 0;
-            const sellerNet = Number(sellerNetFromSnapshot ?? Math.max(0, subtotal - sellerCouponDiscount - platformCommission));
-            const payableAmount = Math.max(0, subtotal + shippingFeePerSeller + dynamicDeliverySurcharge - sellerCouponDiscount);
+            const sellerNet = Number(sellerNetFromSnapshot ?? Math.max(0, subtotal + packagingFee - sellerCouponDiscount - platformCommission));
+            const payableAmount = Math.max(0, subtotal + packagingFee + shippingFeePerSeller + dynamicDeliverySurcharge - sellerCouponDiscount);
 
             const storeId = idString(sellerItems[0]?.storeId);
             const subOrderId = `${order.orderId}-S${idx + 1}`;
+            const subVertical = sellerItems.some((item: any) => item.vertical === "JEWELERY")
+                ? "JEWELERY"
+                : sellerItems.some((item: any) => item.vertical === "FOOD")
+                    ? "FOOD"
+                    : orderVertical || "CLOTHING";
 
             // Prevent duplicate sub-orders (idempotency check)
             const existingSub = await SubOrder.findOne({ subOrderId });
@@ -575,6 +586,7 @@ export class OrderService {
                 parentOrderId: order._id,
                 sellerId: new Types.ObjectId(sellerId),
                 storeId: toObjectId(storeId),
+                vertical: subVertical,
                 items: sellerItems.map((item: any) => ({
                     productId: item.productId,
                     title: item.title,
@@ -589,6 +601,8 @@ export class OrderService {
                 subtotal,
                 tax,
                 shippingFee: shippingFeePerSeller,
+                packagingFee,
+                estimatedPrepMinutes,
                 dynamicDeliverySurcharge,
                 platformCommission,
                 sellerNet,
@@ -600,7 +614,9 @@ export class OrderService {
                 packageDetails: {
                     weight: 0,
                     packageCount: 1,
-                    isFragile: false,
+                    isFragile: subVertical === "JEWELERY",
+                    isPerishable: subVertical === "FOOD",
+                    isHighValue: subVertical === "JEWELERY",
                     isCod: isCod && payableAmount > 0,
                     otpRequired: true,
                 },

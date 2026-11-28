@@ -10,12 +10,18 @@ import { useTheme } from "@/src/theme/Provider/ThemeProvider";
 
 const MAX_WIDTH = 800;
 
-const TopHomeCarousel = ({ placement = "home_top" }: { placement?: string } = {}) => {
+const TopHomeCarousel = ({
+  placement = "home_top",
+  vertical = "CLOTHING",
+}: {
+  placement?: string;
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
+} = {}) => {
   const windowWidth = useWindowWidth();
   const theme = useTheme() as any;
   const [progress, setProgress] = useState(0);
 
-  const { data: banners, isLoading } = useBanners(placement);
+  const { data: banners, isLoading } = useBanners(placement, vertical);
 
   const isDesktop = windowWidth >= BREAKPOINTS.desktopMin;
   const isTablet = windowWidth >= BREAKPOINTS.tabletMin;

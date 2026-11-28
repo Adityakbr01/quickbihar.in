@@ -10,7 +10,9 @@ import { type CartModule } from "./cart.model";
  * legacy products without a vertical) lives in the clothing cart.
  */
 export function moduleFromVertical(vertical?: string): CartModule {
-    return vertical === "JEWELERY" ? "jewelery" : "clothing";
+    if (vertical === "JEWELERY") return "jewelery";
+    if (vertical === "FOOD") return "food";
+    return "clothing";
 }
 
 /**
@@ -19,7 +21,7 @@ export function moduleFromVertical(vertical?: string): CartModule {
  * lines classify correctly without a data migration.
  */
 function resolveItemModule(item: any): CartModule {
-    if (item?.module === "jewelery" || item?.module === "clothing") return item.module;
+    if (item?.module === "jewelery" || item?.module === "food" || item?.module === "clothing") return item.module;
     const product = item?.productId;
     const vertical = product && typeof product === "object" ? (product as any).vertical : undefined;
     return moduleFromVertical(vertical);
@@ -79,6 +81,8 @@ export async function getCart(userId: string) {
             ...item.toObject(),
             productId: typeof product._id === 'object' ? product._id.toString() : (product._id || product.id || String(item.productId)),
             module: resolveItemModule(item),
+            vertical: product.vertical,
+            foodDetails: product.foodDetails,
             productTitle: product.title,
             price: itemPrice,
             image: product.images?.[0]?.url || (typeof product.image === 'string' ? product.image : ""),

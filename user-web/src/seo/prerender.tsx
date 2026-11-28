@@ -25,7 +25,14 @@ import categoriesCatalog from '../data/categories-static.json';
 import { SITE_LANGUAGE, SITE_NAME, getCanonicalUrl } from './site';
 import {
   categoryMeta,
+  foodKitchensMeta,
+  foodMeta,
+  foodSearchMeta,
+  foodVegMeta,
   homeMeta,
+  isIndexableCategory,
+  isIndexableMall,
+  isIndexableProduct,
   jeweleryCollectionsMeta,
   jeweleryMeta,
   jewelerySearchMeta,
@@ -43,6 +50,7 @@ import {
   collectionSchema,
   createCompositeGraph,
   faqPageSchema,
+  foodEstablishmentSchema,
   jewelryStoreSchema,
   mallSchema,
   organizationSchema,
@@ -246,6 +254,7 @@ function Shell({
           <a href="/top-selling" style={{ color: "#4f46e5" }}>Top Selling</a>
           <a href="/malls" style={{ color: "#4f46e5" }}>Shopping Malls</a>
           <a href="/jewelery" style={{ color: "#4f46e5" }}>Jewellery</a>
+          <a href="/food" style={{ color: "#D82C3C", fontWeight: 600 }}>Food &amp; Kitchens</a>
         </nav>
       </header>
 
@@ -313,6 +322,7 @@ export async function prerender(data: { url: string }) {
   const mallMatch = cleanPath.match(/^\/mall\/([^/]+)$/);
   const categoryMatch = cleanPath.match(/^\/category\/([^/]+)$/);
   const jewelProductMatch = cleanPath.match(/^\/jewelery\/product\/([^/]+)$/);
+  const foodDishMatch = cleanPath.match(/^\/food\/dish\/([^/]+)$/);
   const locationHubMatch = cleanPath.match(/^\/locations\/bihar\/buxar\/?$/);
   const locationMatch = cleanPath.match(/^\/locations\/bihar\/buxar\/([^/]+)$/);
 
@@ -375,6 +385,41 @@ export async function prerender(data: { url: string }) {
         }));
     } else {
       meta = { ...homeMeta('/'), robots: 'noindex, nofollow' };
+    }
+  } else if (foodDishMatch) {
+    const id = decodeURIComponent(foodDishMatch[1]).trim();
+    const product =
+      products.find((p) => p.slug === id) ||
+      products.find((p) => p._id === id);
+    const isFood = String(product?.vertical || '').toUpperCase() === 'FOOD';
+    if (product && isFood && Number(product.price) > 0) {
+      const slug = String(product.slug || id);
+      const canonicalPath = `/food/dish/${slug}`;
+      meta = staticMeta({
+        title: `${String(product.title)} | QuickBihar Food`,
+        description:
+          String(product.shortDescription || product.description || '').slice(0, 150) ||
+          `Order ${String(product.title)} fresh on QuickBihar Food.`,
+        keywords: [String(product.title), String(product.category || ''), 'order food Bihar', 'QuickBihar Food']
+          .filter(Boolean)
+          .join(', '),
+        path: canonicalPath,
+        image: product.images?.[0]?.url,
+      });
+      heading = String(product.title);
+      intro = String(product.shortDescription || product.description || meta.description);
+      schemas.push(
+        webPageSchema(canonicalPath, meta.title, meta.description),
+        breadcrumbSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Food', path: '/food' },
+          { name: String(product.title) },
+        ]),
+      );
+      const node = productSchema(product, meta.canonical);
+      if (node) schemas.push(node);
+    } else {
+      meta = { ...foodMeta(), robots: 'noindex, nofollow' };
     }
   } else if (locationHubMatch || locationMatch) {
     const slug = locationHubMatch ? 'buxar' : decodeURIComponent(locationMatch![1]).trim();
@@ -661,6 +706,57 @@ export async function prerender(data: { url: string }) {
         schemas.push(webPageSchema('/jewelery/search', meta.title, meta.description));
         break;
       }
+      case '/food': {
+        const food = foodMeta();
+        meta = food;
+        heading = 'Order Fresh Food Online in Buxar & Bihar';
+        schemas.push(
+          foodEstablishmentSchema(meta.canonical),
+          webPageSchema('/food', meta.title, meta.description),
+          breadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Food', path: '/food' },
+          ]),
+        );
+        break;
+      }
+      case '/food/kitchens': {
+        const kMeta = foodKitchensMeta();
+        meta = kMeta;
+        heading = 'Local Kitchens & Restaurants in Buxar';
+        schemas.push(
+          foodEstablishmentSchema(meta.canonical),
+          webPageSchema('/food/kitchens', meta.title, meta.description),
+          breadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Food', path: '/food' },
+            { name: 'Kitchens' },
+          ]),
+        );
+        break;
+      }
+      case '/food/veg': {
+        const vMeta = foodVegMeta();
+        meta = vMeta;
+        heading = 'Pure Veg Food Delivery in Buxar & Bihar';
+        schemas.push(
+          foodEstablishmentSchema(meta.canonical),
+          webPageSchema('/food/veg', meta.title, meta.description),
+          breadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Food', path: '/food' },
+            { name: 'Pure Veg' },
+          ]),
+        );
+        break;
+      }
+      case '/food/search': {
+        const fsMeta = foodSearchMeta(false);
+        meta = fsMeta;
+        heading = 'Search Dishes & Kitchens on QuickBihar Food';
+        schemas.push(webPageSchema('/food/search', meta.title, meta.description));
+        break;
+      }
       default:
         meta = staticMeta({ title: meta.title, description: meta.description, path: cleanPath });
         heading = meta.title;
@@ -714,13 +810,11 @@ export async function prerender(data: { url: string }) {
 
   const links = new Set<string>([
     ...STATIC_ROUTES.map((r) => r.path),
-    // Clothing → /product/:slug ; Jewellery → /jewelery/product/:slug (ONE
-    // canonical each — legacy /jewelery/product/:_id and /product/:slug twins
-    // for jewellery are NOT discovered, so they drop from the index).
     ...products
       .filter(
         (p) =>
           String(p.vertical || '').toUpperCase() !== 'JEWELERY' &&
+          String(p.vertical || '').toUpperCase() !== 'FOOD' &&
           !String(p.category || '').toLowerCase().includes('jewel'),
       )
       .map((p) => `/product/${p.slug}`),
@@ -731,6 +825,9 @@ export async function prerender(data: { url: string }) {
           String(p.category || '').toLowerCase().includes('jewel'),
       )
       .map((p) => `/jewelery/product/${p.slug}`),
+    ...products
+      .filter((p) => String(p.vertical || '').toUpperCase() === 'FOOD')
+      .map((p) => `/food/dish/${p.slug}`),
     ...malls.map((m) => `/mall/${m.slug}`),
     ...categories.map((c) => `/category/${c.slug}`),
     ...ALL_BUXAR_PAGES.map((l) =>

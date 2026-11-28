@@ -19,5 +19,5 @@ export const syncCartSchema = z.object({
 });
 
 export const clearCartQuerySchema = z.object({
-    module: z.enum(["clothing", "jewelery"]).optional(),
+    module: z.enum(["clothing", "jewelery", "food"]).optional(),
 });

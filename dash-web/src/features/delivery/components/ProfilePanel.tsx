@@ -1,10 +1,17 @@
-import { FormEvent } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { UserRound } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { DeliveryDashboardResponse } from "@/features/delivery/api/delivery.api";
+import { Switch } from "@/components/ui/switch";
+import {
+  DeliveryDashboardResponse,
+  RiderVertical,
+} from "@/features/delivery/api/delivery.api";
+import { CATALOG_VERTICALS } from "@/features/catalog/lib/catalogVerticals";
 import { inputClass, textareaClass, optionalText } from "./DeliveryHelpers";
+
+const ALL_VERTICALS: RiderVertical[] = ["CLOTHING", "JEWELERY", "FOOD"];
 
 export function ProfilePanel({
   profile,
@@ -15,6 +22,30 @@ export function ProfilePanel({
   onSubmit: (payload: Record<string, unknown>) => void;
   isPending: boolean;
 }) {
+  const [supportedVerticals, setSupportedVerticals] = useState<RiderVertical[]>(
+    profile?.supportedVerticals?.length ? profile.supportedVerticals : ALL_VERTICALS,
+  );
+  const [hasInsulatedBag, setHasInsulatedBag] = useState<boolean>(
+    Boolean(profile?.equipment?.hasInsulatedBag),
+  );
+
+  useEffect(() => {
+    setSupportedVerticals(
+      profile?.supportedVerticals?.length ? profile.supportedVerticals : ALL_VERTICALS,
+    );
+    setHasInsulatedBag(Boolean(profile?.equipment?.hasInsulatedBag));
+  }, [profile]);
+
+  const toggleVertical = (vertical: RiderVertical, next: boolean) => {
+    setSupportedVerticals((current) => {
+      if (next) {
+        return current.includes(vertical) ? current : [...current, vertical];
+      }
+      if (current.length <= 1) return current;
+      return current.filter((item) => item !== vertical);
+    });
+  };
+
   const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
@@ -23,6 +54,10 @@ export function ProfilePanel({
       vehicleType: optionalText(form, "vehicleType"),
       vehicleNumber: optionalText(form, "vehicleNumber"),
       licenseNumber: optionalText(form, "licenseNumber"),
+      supportedVerticals,
+      equipment: {
+        hasInsulatedBag,
+      },
       address: {
         address: optionalText(form, "address") || "",
         city: optionalText(form, "city") || "",
@@ -68,6 +103,42 @@ export function ProfilePanel({
             <Input name="pan" defaultValue={profile?.bankDetails?.pan || ""} placeholder="PAN" className={inputClass} />
             <Input name="aadhar" defaultValue={profile?.bankDetails?.aadhar || ""} placeholder="Aadhar" className={inputClass} />
           </section>
+          <section className="grid gap-3 rounded-lg border border-border bg-muted p-4">
+            <div>
+              <h3 className="text-sm font-medium text-foreground">Delivery Categories &amp; Equipment</h3>
+              <p className="text-xs text-muted-foreground">
+                Toggle which vertical jobs you want to receive (Clothing, Jewelry, Food) and confirm equipment.
+              </p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {CATALOG_VERTICALS.map((item) => {
+                const checked = supportedVerticals.includes(item.value);
+                return (
+                  <div
+                    key={item.value}
+                    className="flex items-center justify-between rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground"
+                  >
+                    <div>
+                      <div className="font-medium">{item.label}</div>
+                      <div className="text-[11px] text-muted-foreground">{item.hint}</div>
+                    </div>
+                    <Switch
+                      checked={checked}
+                      onCheckedChange={(next) => toggleVertical(item.value, next)}
+                    />
+                  </div>
+                );
+              })}
+              <div className="flex items-center justify-between rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground">
+                <div>
+                  <div className="font-medium">Insulated Bag</div>
+                  <div className="text-[11px] text-muted-foreground">For hot/cold food orders</div>
+                </div>
+                <Switch checked={hasInsulatedBag} onCheckedChange={setHasInsulatedBag} />
+              </div>
+            </div>
+          </section>
+
           <Button type="submit" disabled={isPending} className="w-fit bg-cyan-600 hover:bg-cyan-700">
             <UserRound className="h-4 w-4" />
             Save Profile

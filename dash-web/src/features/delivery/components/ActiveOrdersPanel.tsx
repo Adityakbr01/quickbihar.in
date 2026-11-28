@@ -30,6 +30,8 @@ export function ActiveOrdersPanel({
   onSelect,
   statusFilter,
   onStatusFilterChange,
+  verticalFilter = "ALL",
+  onVerticalFilterChange,
   selectedOrderId,
 }: {
   orders: any[];
@@ -37,6 +39,8 @@ export function ActiveOrdersPanel({
   onSelect: (orderId: string) => void;
   statusFilter: string | "ALL";
   onStatusFilterChange: (status: any | "ALL") => void;
+  verticalFilter?: "ALL" | "CLOTHING" | "JEWELERY" | "FOOD";
+  onVerticalFilterChange?: (vertical: "ALL" | "CLOTHING" | "JEWELERY" | "FOOD") => void;
   selectedOrderId: string | null;
 }) {
   // Filter active rider jobs. Orders expose the canonical `delivery.status`
@@ -58,7 +62,24 @@ export function ActiveOrdersPanel({
               <Truck className="h-5 w-5 text-cyan-400" />
               Active Delivery Jobs
             </CardTitle>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              {onVerticalFilterChange && (
+                <select
+                  value={verticalFilter}
+                  onChange={(event) =>
+                    onVerticalFilterChange(
+                      event.target.value as "ALL" | "CLOTHING" | "JEWELERY" | "FOOD",
+                    )
+                  }
+                  className="bg-muted border border-border rounded-lg px-2.5 py-1 text-xs text-foreground outline-none focus:border-cyan-500"
+                  aria-label="Filter active jobs by vertical"
+                >
+                  <option value="ALL">All Verticals</option>
+                  <option value="CLOTHING">Clothing</option>
+                  <option value="JEWELERY">Jewelry</option>
+                  <option value="FOOD">Food</option>
+                </select>
+              )}
               <span className="text-xs text-muted-foreground">Filter status:</span>
               <select
                 value={statusFilter}
@@ -101,18 +122,39 @@ export function ActiveOrdersPanel({
                       <div className="space-y-1">
                         <div className="flex items-center gap-2">
                           <span className="font-semibold text-foreground">{order.orderId}</span>
+                          {order.vertical && (
+                            <span className="px-1.5 py-0.5 rounded bg-primary/15 text-[10px] font-semibold text-primary border border-primary/25">
+                              {order.vertical === "JEWELERY"
+                                ? "Jewelry"
+                                : order.vertical === "FOOD"
+                                  ? "Food"
+                                  : "Clothing"}
+                            </span>
+                          )}
                           <DeliveryStatusBadge status={currentStatus} />
                         </div>
                         <div className="text-xs text-muted-foreground flex items-center gap-1.5">
                           <MapPin className="h-3 w-3 text-red-400" />
                           <span>{order.shippingAddress?.fullName} • {order.shippingAddress?.city}</span>
                         </div>
-                        {order.packageDetails?.isCod && (
-                          <div className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-amber-500/10 text-[10px] font-bold text-amber-500 border border-amber-500/20">
-                            <Coins className="h-3 w-3" />
-                            COD: Rs. {formatAmount(order.payableAmount)}
-                          </div>
-                        )}
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {order.packageDetails?.isCod && (
+                            <div className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-amber-500/10 text-[10px] font-bold text-amber-500 border border-amber-500/20">
+                              <Coins className="h-3 w-3" />
+                              COD: Rs. {formatAmount(order.payableAmount)}
+                            </div>
+                          )}
+                          {order.packageDetails?.isPerishable && (
+                            <span className="px-1.5 py-0.5 rounded bg-emerald-500/10 text-[10px] font-semibold text-emerald-500 border border-emerald-500/20">
+                              Perishable
+                            </span>
+                          )}
+                          {order.packageDetails?.isHighValue && (
+                            <span className="px-1.5 py-0.5 rounded bg-purple-500/10 text-[10px] font-semibold text-purple-400 border border-purple-500/20">
+                              High Value
+                            </span>
+                          )}
+                        </div>
                       </div>
                       <div className="text-right">
                         <div className="text-sm font-semibold text-cyan-400">Rs. {formatAmount(order.delivery?.payoutAmount || 0)}</div>

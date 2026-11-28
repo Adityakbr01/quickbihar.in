@@ -1,6 +1,6 @@
-import React from "react";
-import { useNavigate } from "react-router-dom";
-import { goBack, goTo } from "@/src/utils/navigation";
+import React, { useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
+import { goBack, goTo, useRouteParams } from "@/src/utils/navigation";
 import * as Haptics from "@/lib/haptics";
 import { ChevronLeft, CirclePlus, MapPin, RefreshCw } from "lucide-react";
 import { AppIcon } from "@/src/components/common/AppIcon";
@@ -10,11 +10,15 @@ import AddressCard from "../components/AddressCard";
 import { AddressCardSkeleton } from "../components/AddressCardSkeleton";
 import { IAddress } from "../schema/address.schema";
 import IOSAlertDialog, { AlertButton } from "@/src/components/ui/IOSAlertDialog";
-import { useState } from "react";
 
 const SavedAddressesScreen = () => {
   const theme = useTheme() as any;
   const navigate = useNavigate();
+  const { pathname } = useLocation();
+  const { returnTo } = useRouteParams<{ returnTo?: string }>();
+  const isFood = pathname.startsWith("/food");
+  const formPath = isFood ? "/food/address-form" : "/account/address-form";
+  const defaultBackPath = returnTo || (isFood ? "/food/account" : "/account");
 
   const { data: addresses, isLoading, refetch, isFetching } = useAddresses();
   const { deleteAddress, setDefaultAddress } = useAddressActions();
@@ -32,14 +36,21 @@ const SavedAddressesScreen = () => {
 
   const handleAddAddress = () => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-    goTo(navigate, "/account/address-form");
+    goTo(navigate, {
+      pathname: formPath as any,
+      params: returnTo ? { returnTo } : {},
+    });
   };
 
   const handleEditAddress = (address: IAddress) => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
     goTo(navigate, {
-      pathname: "/account/address-form",
-      params: { id: address._id, data: JSON.stringify(address) }
+      pathname: formPath as any,
+      params: {
+        id: address._id,
+        data: JSON.stringify(address),
+        ...(returnTo ? { returnTo } : {}),
+      },
     });
   };
 
@@ -87,7 +98,7 @@ const SavedAddressesScreen = () => {
 
   const handleBack = () => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => null);
-    goBack(navigate, "/account");
+    goBack(navigate, defaultBackPath);
   };
 
   const renderSkeletons = () => (

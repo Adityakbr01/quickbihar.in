@@ -13,6 +13,7 @@ import type {
   ClothingStore,
   CollectionPage,
   FAQPage,
+  FoodEstablishment,
   ItemList,
   JewelryStore,
   ListItem,
@@ -293,6 +294,23 @@ export function jewelryStoreSchema(canonical: string): JewelryStore {
     telephone: SITE_CONTACT_PHONE,
     email: SITE_CONTACT_EMAIL,
     priceRange: '₹₹₹',
+    paymentAccepted: ['Cash', 'Credit Card', 'Debit Card', 'UPI'],
+    currenciesAccepted: 'INR',
+    address: hubAddress(),
+  };
+}
+
+/** QuickBihar Food storefront entity (local kitchens, fresh delivery). */
+export function foodEstablishmentSchema(canonical: string): FoodEstablishment {
+  return {
+    '@type': 'FoodEstablishment',
+    '@id': `${getSiteOrigin()}/food#store`,
+    name: `${SITE_NAME} Food`,
+    url: canonical,
+    description: `${SITE_NAME} Food — order freshly cooked local thalis, biryani, snacks & pure-veg meals from approved Bihar kitchens.`,
+    telephone: SITE_CONTACT_PHONE,
+    email: SITE_CONTACT_EMAIL,
+    priceRange: '₹',
     paymentAccepted: ['Cash', 'Credit Card', 'Debit Card', 'UPI'],
     currenciesAccepted: 'INR',
     address: hubAddress(),

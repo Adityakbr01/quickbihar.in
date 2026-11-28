@@ -61,7 +61,10 @@ import { useCartStore } from "@/src/features/common/cart/store/cartStore";
 import { useAuthStore } from "@/src/features/common/auth/store/authStore";
 import * as Haptics from "@/lib/haptics";
 import { goBack, goTo, replaceTo } from "@/src/utils/navigation";
-import { isJeweleryProduct } from "@/src/features/common/order/lib/orderModule";
+import {
+  isFoodProduct,
+  isJeweleryProduct,
+} from "@/src/features/common/order/lib/orderModule";
 import { getCanonicalUrl } from "@/src/seo/site";
 
 import {
@@ -102,6 +105,11 @@ const ProductDetailScreen: React.FC<ProductDetailProps> = ({ id }) => {
       if (isJewelery) {
         replaceTo(navigate, {
           pathname: "/jewelery/product/[id]" as any,
+          params: { id: prodAny.slug || prodAny._id || id },
+        });
+      } else if (isFoodProduct(prodAny)) {
+        replaceTo(navigate, {
+          pathname: "/food/dish/[id]" as any,
           params: { id: prodAny.slug || prodAny._id || id },
         });
       }

@@ -1,0 +1,18 @@
+[
+ {
+  "_id": "6ab0a3622d4e39dc145ad27b",
+  "productId": "6aae5b932d4e39dc145a844c",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "__v": 0,
+  "createdAt": "2026-09-21T03:24:18.910Z",
+  "updatedAt": "2026-09-21T03:24:18.910Z"
+ },
+ {
+  "_id": "6ad4a5aa03003e95fbe3d97e",
+  "productId": "6aae5b932d4e39dc145a844c",
+  "userId": "6a9d7f4dc72623fd414aca84",
+  "__v": 0,
+  "createdAt": "2026-10-18T10:55:38.801Z",
+  "updatedAt": "2026-10-18T10:55:38.801Z"
+ }
+]

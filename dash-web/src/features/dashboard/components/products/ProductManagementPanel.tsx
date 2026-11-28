@@ -33,10 +33,17 @@ import {
 import { CatalogVerticalTabs } from "@/features/catalog/components/CatalogVerticalTabs";
 import {
   ADMIN_VERTICAL_OPTIONS,
+  CATALOG_VERTICALS,
+  FOOD_DIETARY_TYPES,
+  FOOD_SPICE_LEVELS,
   toCatalogVertical,
   type AdminVerticalFilter,
   type CatalogVertical,
 } from "@/features/catalog/lib/catalogVerticals";
+import {
+  resolveVerticalCapabilities,
+  resolveVerticalFeatureSetting,
+} from "@/features/catalog/lib/verticalCapabilities";
 import {
   defaultCatalogVertical,
   useAdminVerticalStore,
@@ -49,7 +56,7 @@ import {
   useDeleteCatalogProduct,
   useAdminSellerSizeCharts,
 } from "../../hooks/useCatalogManagement";
-import { useAdminPolicies } from "../../hooks/useAdminManagement";
+import { useAdminPolicies, useAppConfig } from "../../hooks/useAdminManagement";
 import {
   inputClass,
   selectClass,
@@ -248,11 +255,31 @@ export function ProductManagementPanel({
                     className="border-border hover:bg-muted"
                   >
                     <TableCell className="px-4">
-                      <div className="font-medium text-foreground">
-                        {product.title}
+                      <div className="flex flex-wrap items-center gap-1.5 font-medium text-foreground">
+                        <span>{product.title}</span>
+                        {product.vertical === "FOOD" && product.foodDetails?.dietaryType && (
+                          <span className="rounded border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold uppercase text-emerald-700 dark:text-emerald-300">
+                            {product.foodDetails.dietaryType}
+                          </span>
+                        )}
                       </div>
                       <div className="text-xs text-muted-foreground">
                         {product.slug}
+                        {product.vertical === "FOOD" && product.foodDetails ? (
+                          <span className="ml-2 text-amber-700 dark:text-amber-300">
+                            {[
+                              product.foodDetails.prepTimeMinutes
+                                ? `${product.foodDetails.prepTimeMinutes}m prep`
+                                : null,
+                              product.foodDetails.spiceLevel && product.foodDetails.spiceLevel !== "NONE"
+                                ? product.foodDetails.spiceLevel
+                                : null,
+                              product.foodDetails.isPerishable ? "Perishable" : null,
+                            ]
+                              .filter(Boolean)
+                              .join(" · ")}
+                          </span>
+                        ) : null}
                       </div>
                     </TableCell>
                     <TableCell>
@@ -521,6 +548,33 @@ function ProductForm({
   const [collar, setCollar] = useState(product?.details?.collar || "");
   const [sleeve, setSleeve] = useState(product?.details?.sleeve || "");
   const [washCare, setWashCare] = useState(product?.details?.washCare || "");
+  const [dietaryType, setDietaryType] = useState<"VEG" | "NON_VEG" | "EGG" | "VEGAN">(
+    product?.foodDetails?.dietaryType || "VEG",
+  );
+  const [spiceLevel, setSpiceLevel] = useState<"NONE" | "MILD" | "MEDIUM" | "SPICY">(
+    product?.foodDetails?.spiceLevel || "NONE",
+  );
+  const [prepTimeMinutes, setPrepTimeMinutes] = useState(
+    product?.foodDetails?.prepTimeMinutes !== undefined
+      ? String(product.foodDetails.prepTimeMinutes)
+      : "",
+  );
+  const [servingSize, setServingSize] = useState(product?.foodDetails?.servingSize || "");
+  const [calories, setCalories] = useState(
+    product?.foodDetails?.calories !== undefined ? String(product.foodDetails.calories) : "",
+  );
+  const [allergens, setAllergens] = useState((product?.foodDetails?.allergens || []).join(", "));
+  const [isPerishable, setIsPerishable] = useState(
+    product?.foodDetails?.isPerishable ?? true,
+  );
+  const [shelfLifeHours, setShelfLifeHours] = useState(
+    product?.foodDetails?.shelfLifeHours !== undefined
+      ? String(product.foodDetails.shelfLifeHours)
+      : "",
+  );
+  const [fssaiLicenseNo, setFssaiLicenseNo] = useState(
+    product?.foodDetails?.fssaiLicenseNo || "",
+  );
   const [tags, setTags] = useState((product?.tags || []).join(", "));
   const [isFeatured, setIsFeatured] = useState(Boolean(product?.isFeatured));
   const [isActive, setIsActive] = useState(product?.isActive ?? true);
@@ -586,6 +640,19 @@ function ProductForm({
   );
   const sizeChartsQuery = useAdminSellerSizeCharts(sellerId);
   const refundPoliciesQuery = useAdminPolicies({ page: 1, limit: 100, status: "true" });
+  const appConfigQuery = useAppConfig();
+  const verticalSettings = appConfigQuery.data?.verticalSettings;
+  const verticalCaps = useMemo(
+    () => resolveVerticalCapabilities(vertical, verticalSettings),
+    [vertical, verticalSettings],
+  );
+  const enabledVerticals = useMemo(
+    () =>
+      CATALOG_VERTICALS.map((item) => item.value).filter(
+        (item) => resolveVerticalFeatureSetting(item, verticalSettings).enabled,
+      ),
+    [verticalSettings],
+  );
   const sizeCharts = sizeChartsQuery.data || [];
   const refundPolicies = refundPoliciesQuery.data?.data || [];
   const activeCategories = useMemo(
@@ -642,6 +709,9 @@ function ProductForm({
       if (!purity) return "Purity is required for jewelry.";
       if (!weightGrams || Number(weightGrams) <= 0) return "Weight (grams) is required for jewelry.";
     }
+    if (vertical === "FOOD" && !dietaryType) {
+      return "Dietary type is required for food products.";
+    }
 
     return "";
   }, [
@@ -658,6 +728,7 @@ function ProductForm({
     metalType,
     purity,
     weightGrams,
+    dietaryType,
   ]);
 
   const changeSeller = (nextSellerId: string) => {
@@ -713,7 +784,7 @@ function ProductForm({
         brand: optionalValue(brand),
         category: effectiveCategory,
         subCategory: subCategory || undefined,
-        gender: optionalValue(gender),
+        gender: verticalCaps.productSections.clothingDetails ? optionalValue(gender) : undefined,
         vertical: (vertical || "CLOTHING") as ProductVertical,
         jeweleryDetails:
           vertical === "JEWELERY"
@@ -731,22 +802,40 @@ function ProductForm({
                 certUrl: optionalValue(certUrl),
               }
             : undefined,
+        foodDetails:
+          vertical === "FOOD"
+            ? {
+                dietaryType,
+                spiceLevel,
+                prepTimeMinutes: numericOrUndefined(prepTimeMinutes),
+                servingSize: optionalValue(servingSize),
+                calories: numericOrUndefined(calories),
+                allergens: splitCsv(allergens),
+                isPerishable,
+                shelfLifeHours: numericOrUndefined(shelfLifeHours),
+                fssaiLicenseNo: optionalValue(fssaiLicenseNo),
+              }
+            : undefined,
         description: optionalValue(description),
         shortDescription: optionalValue(shortDescription),
         price: Number(price),
         originalPrice: numericOrUndefined(originalPrice),
-        sizeChartId: optionalValue(sizeChartId),
+        sizeChartId: verticalCaps.productSections.sizeChart
+          ? optionalValue(sizeChartId)
+          : undefined,
         isGstApplicable,
         gstPercentage: numericOrUndefined(gstPercentage) || 0,
-        details: {
-          sku: optionalValue(sku),
-          fit: optionalValue(fit),
-          pattern: optionalValue(pattern),
-          material: optionalValue(material),
-          collar: optionalValue(collar),
-          sleeve: optionalValue(sleeve),
-          washCare: optionalValue(washCare),
-        },
+        details: verticalCaps.productSections.clothingDetails
+          ? {
+              sku: optionalValue(sku),
+              fit: optionalValue(fit),
+              pattern: optionalValue(pattern),
+              material: optionalValue(material),
+              collar: optionalValue(collar),
+              sleeve: optionalValue(sleeve),
+              washCare: optionalValue(washCare),
+            }
+          : { sku: optionalValue(sku) },
         tags: splitCsv(tags),
         variants: variants.map((variant) => ({
           ...variant,
@@ -880,28 +969,34 @@ function ProductForm({
               ))}
             </select>
           </ProductField>
-          <ProductField
-            label="Gender"
-            helper="Optional. Select target audience gender."
-          >
-            <select
-              value={gender}
-              onChange={(event) => setGender(event.target.value)}
-              className={selectClass}
+          {verticalCaps.productSections.clothingDetails && (
+            <ProductField
+              label="Gender"
+              helper="Optional. Select target audience gender."
             >
-              <option value="">Select Gender</option>
-              <option value="Men">Men</option>
-              <option value="Women">Women</option>
-              <option value="Kids">Kids</option>
-              <option value="Unisex">Unisex</option>
-            </select>
-          </ProductField>
+              <select
+                value={gender}
+                onChange={(event) => setGender(event.target.value)}
+                className={selectClass}
+              >
+                <option value="">Select Gender</option>
+                <option value="Men">Men</option>
+                <option value="Women">Women</option>
+                <option value="Kids">Kids</option>
+                <option value="Unisex">Unisex</option>
+              </select>
+            </ProductField>
+          )}
           <ProductField
             label="Catalog"
             required
             helper="Clothing, Jewelry, or Food — each shows its own tailored section below."
           >
-            <CatalogVerticalTabs value={vertical} onChange={setVertical} />
+            <CatalogVerticalTabs
+              value={vertical}
+              onChange={setVertical}
+              allowedVerticals={enabledVerticals}
+            />
           </ProductField>
           <ProductField
             label="Product SKU"
@@ -1026,6 +1121,95 @@ function ProductForm({
             <div className="flex items-center justify-between rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground h-9 self-end">
               <span>Hallmarked</span>
               <Switch checked={hallmark} onCheckedChange={setHallmark} />
+            </div>
+          </div>
+        )}
+
+        {verticalCaps.productSections.foodDetails && (
+          <div className="grid gap-3 md:grid-cols-4">
+            <ProductField label="Dietary Type" required helper="Veg, Non-Veg, Egg, or Vegan.">
+              <select
+                value={dietaryType}
+                onChange={(event) => setDietaryType(event.target.value as typeof dietaryType)}
+                className={selectClass}
+              >
+                {FOOD_DIETARY_TYPES.map((item) => (
+                  <option key={item.value} value={item.value}>
+                    {item.label}
+                  </option>
+                ))}
+              </select>
+            </ProductField>
+            <ProductField label="Spice Level" helper="Optional heat level.">
+              <select
+                value={spiceLevel}
+                onChange={(event) => setSpiceLevel(event.target.value as typeof spiceLevel)}
+                className={selectClass}
+              >
+                {FOOD_SPICE_LEVELS.map((item) => (
+                  <option key={item.value} value={item.value}>
+                    {item.label}
+                  </option>
+                ))}
+              </select>
+            </ProductField>
+            <ProductField label="Prep Time (mins)" helper="Average preparation time.">
+              <Input
+                value={prepTimeMinutes}
+                onChange={(event) => setPrepTimeMinutes(event.target.value)}
+                placeholder="20"
+                type="number"
+                min="0"
+                className={inputClass}
+              />
+            </ProductField>
+            <ProductField label="Serving Size" helper="e.g. 1 plate, 250g, Serves 2.">
+              <Input
+                value={servingSize}
+                onChange={(event) => setServingSize(event.target.value)}
+                placeholder="Serves 2"
+                className={inputClass}
+              />
+            </ProductField>
+            <ProductField label="Calories (kcal)" helper="Optional nutritional info.">
+              <Input
+                value={calories}
+                onChange={(event) => setCalories(event.target.value)}
+                placeholder="420"
+                type="number"
+                min="0"
+                className={inputClass}
+              />
+            </ProductField>
+            <ProductField label="Shelf Life (hours)" helper="Freshness window.">
+              <Input
+                value={shelfLifeHours}
+                onChange={(event) => setShelfLifeHours(event.target.value)}
+                placeholder="6"
+                type="number"
+                min="0"
+                className={inputClass}
+              />
+            </ProductField>
+            <ProductField label="Allergens" helper="Comma separated, e.g. dairy, nuts.">
+              <Input
+                value={allergens}
+                onChange={(event) => setAllergens(event.target.value)}
+                placeholder="dairy, gluten"
+                className={inputClass}
+              />
+            </ProductField>
+            <ProductField label="FSSAI License No." helper="Optional food safety license.">
+              <Input
+                value={fssaiLicenseNo}
+                onChange={(event) => setFssaiLicenseNo(event.target.value)}
+                placeholder="10425000000001"
+                className={inputClass}
+              />
+            </ProductField>
+            <div className="flex items-center justify-between rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground h-9">
+              <span>Perishable Item</span>
+              <Switch checked={isPerishable} onCheckedChange={setIsPerishable} />
             </div>
           </div>
         )}
@@ -1191,26 +1375,28 @@ function ProductForm({
 
       <VariantEditor variants={variants} onChange={setVariants} />
 
-      <ProductFormSection title="Size Chart" helper="Fetched from server for the selected seller.">
-        <select
-          value={sizeChartId}
-          onChange={(event) => setSizeChartId(event.target.value)}
-          className={selectClass}
-        >
-          <option value="">No size chart</option>
-          {sizeCharts.map((chart) => (
-            <option key={chart._id} value={chart._id}>
-              {chart.name} ({chart.category})
-            </option>
-          ))}
-        </select>
-        {selectedChart?.description && (
-          <div className="text-xs text-blue-700 dark:text-blue-300/90 bg-blue-500/5 border border-blue-500/20 rounded p-2">
-            {selectedChart.description}
-          </div>
-        )}
-        {selectedChart && <SizeChartPreview chart={selectedChart} />}
-      </ProductFormSection>
+      {verticalCaps.productSections.sizeChart && (
+        <ProductFormSection title="Size Chart" helper="Fetched from server for the selected seller.">
+          <select
+            value={sizeChartId}
+            onChange={(event) => setSizeChartId(event.target.value)}
+            className={selectClass}
+          >
+            <option value="">No size chart</option>
+            {sizeCharts.map((chart) => (
+              <option key={chart._id} value={chart._id}>
+                {chart.name} ({chart.category})
+              </option>
+            ))}
+          </select>
+          {selectedChart?.description && (
+            <div className="text-xs text-blue-700 dark:text-blue-300/90 bg-blue-500/5 border border-blue-500/20 rounded p-2">
+              {selectedChart.description}
+            </div>
+          )}
+          {selectedChart && <SizeChartPreview chart={selectedChart} />}
+        </ProductFormSection>
+      )}
 
       <ProductFormSection
         title="Policies"
@@ -1349,28 +1535,30 @@ function ProductForm({
         </div>
       </ProductFormSection>
 
-      <ProductFormSection title="Specifications">
-        <div className="grid gap-3 md:grid-cols-3">
-          <ProductField label="Fit" helper="Optional clothing attribute.">
-            <Input value={fit} onChange={(event) => setFit(event.target.value)} className={inputClass} />
-          </ProductField>
-          <ProductField label="Pattern" helper="Optional clothing attribute.">
-            <Input value={pattern} onChange={(event) => setPattern(event.target.value)} className={inputClass} />
-          </ProductField>
-          <ProductField label="Material" helper="Optional clothing attribute.">
-            <Input value={material} onChange={(event) => setMaterial(event.target.value)} className={inputClass} />
-          </ProductField>
-          <ProductField label="Collar" helper="Optional clothing attribute.">
-            <Input value={collar} onChange={(event) => setCollar(event.target.value)} className={inputClass} />
-          </ProductField>
-          <ProductField label="Sleeve" helper="Optional clothing attribute.">
-            <Input value={sleeve} onChange={(event) => setSleeve(event.target.value)} className={inputClass} />
-          </ProductField>
-          <ProductField label="Wash Care" helper="Optional clothing attribute.">
-            <Input value={washCare} onChange={(event) => setWashCare(event.target.value)} className={inputClass} />
-          </ProductField>
-        </div>
-      </ProductFormSection>
+      {verticalCaps.productSections.clothingDetails && (
+        <ProductFormSection title="Specifications">
+          <div className="grid gap-3 md:grid-cols-3">
+            <ProductField label="Fit" helper="Optional clothing attribute.">
+              <Input value={fit} onChange={(event) => setFit(event.target.value)} className={inputClass} />
+            </ProductField>
+            <ProductField label="Pattern" helper="Optional clothing attribute.">
+              <Input value={pattern} onChange={(event) => setPattern(event.target.value)} className={inputClass} />
+            </ProductField>
+            <ProductField label="Material" helper="Optional clothing attribute.">
+              <Input value={material} onChange={(event) => setMaterial(event.target.value)} className={inputClass} />
+            </ProductField>
+            <ProductField label="Collar" helper="Optional clothing attribute.">
+              <Input value={collar} onChange={(event) => setCollar(event.target.value)} className={inputClass} />
+            </ProductField>
+            <ProductField label="Sleeve" helper="Optional clothing attribute.">
+              <Input value={sleeve} onChange={(event) => setSleeve(event.target.value)} className={inputClass} />
+            </ProductField>
+            <ProductField label="Wash Care" helper="Optional clothing attribute.">
+              <Input value={washCare} onChange={(event) => setWashCare(event.target.value)} className={inputClass} />
+            </ProductField>
+          </div>
+        </ProductFormSection>
+      )}
 
       <ProductFormSection title="Tags & SEO">
         <div className="grid gap-3 md:grid-cols-3">

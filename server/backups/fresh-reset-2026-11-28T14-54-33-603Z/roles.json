@@ -1,0 +1,42 @@
+[
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd3",
+  "name": "DELIVERY",
+  "description": "System role for DELIVERY",
+  "isActive": true,
+  "createdAt": "2026-08-31T10:58:13.732Z",
+  "updatedAt": "2026-08-31T10:58:13.732Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd2",
+  "name": "SELLER",
+  "description": "System role for SELLER",
+  "isActive": true,
+  "createdAt": "2026-08-31T10:58:13.732Z",
+  "updatedAt": "2026-08-31T10:58:13.732Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd4",
+  "name": "ADMIN",
+  "description": "System role for ADMIN",
+  "isActive": true,
+  "createdAt": "2026-08-31T10:58:13.732Z",
+  "updatedAt": "2026-08-31T10:58:13.732Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd5",
+  "name": "SUPER_ADMIN",
+  "description": "System role for SUPER_ADMIN",
+  "isActive": true,
+  "createdAt": "2026-08-31T10:58:13.732Z",
+  "updatedAt": "2026-08-31T10:58:13.732Z"
+ },
+ {
+  "_id": "6a955e4548bd7c3cfd5c3fd1",
+  "name": "USER",
+  "description": "System role for USER",
+  "isActive": true,
+  "createdAt": "2026-08-31T10:58:13.731Z",
+  "updatedAt": "2026-08-31T10:58:13.731Z"
+ }
+]

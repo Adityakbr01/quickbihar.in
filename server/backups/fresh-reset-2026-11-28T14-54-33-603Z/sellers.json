@@ -1,0 +1,105 @@
+[
+ {
+  "_id": "6a9c30b4443d4e1d0c9729fa",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "businessName": "Aditya Fashion Mall",
+  "bankDetails": {
+   "accountNumber": "38664577899",
+   "ifsc": "SBIN0003027",
+   "bankName": "State bank of india",
+   "pan": "OKUPK2950R",
+   "upi": "aditya@paytm",
+   "aadhar": "386645778999"
+  },
+  "wallet": {
+   "availableBalance": 679.15,
+   "pendingPayoutBalance": 0,
+   "lifetimeEarnings": 679.15
+  },
+  "address": {
+   "address": "एनएच-84\nBhojpur Kadim",
+   "city": "Dumraon",
+   "state": "Buxar",
+   "pincode": "802133"
+  },
+  "currentLocation": {
+   "type": "Point",
+   "coordinates": [
+    85.1376,
+    25.5941
+   ]
+  },
+  "sellerType": "CLOTHING",
+  "isVerified": true,
+  "status": "APPROVED",
+  "payoutMethods": [
+   {
+    "type": "UPI",
+    "status": "VERIFIED",
+    "isDefault": true,
+    "upi": {
+     "upiId": "seller@paytm.test"
+    },
+    "createdAt": "2026-09-19T07:09:30.745Z",
+    "_id": "6aae352a75bfde2333f981ce",
+    "verifiedAt": "2026-09-19T07:09:56.546Z",
+    "verifiedBy": "6a955e4648bd7c3cfd5c40a0"
+   }
+  ],
+  "createdAt": "2026-09-05T15:09:40.313Z",
+  "updatedAt": "2026-09-19T07:09:56.549Z",
+  "__v": 1,
+  "mallFloor": "Ground Floor",
+  "mallId": "6aa2c2ad2d4e39dc14563daf",
+  "mallRequest": {
+   "mallId": "6aa2c2ad2d4e39dc14563daf",
+   "mallUnit": "Showroom #101, Ground Floor",
+   "mallFloor": "Ground Floor",
+   "message": "Primary anchor store in Aditya Fashion Mall",
+   "status": "APPROVED",
+   "requestedAt": "2026-09-10T14:46:04.583Z",
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "reviewedAt": "2026-09-10T14:46:04.583Z"
+  },
+  "mallUnit": "Showroom #101, Ground Floor"
+ },
+ {
+  "_id": "6a9c318e443d4e1d0c972a0f",
+  "userId": "6a9c3102443d4e1d0c9729fc",
+  "businessName": "Nandani Fashion Hub (Dumaron)",
+  "gstNumber": "10ABCDE1234F1Z5",
+  "bankDetails": {
+   "accountNumber": "38664577899",
+   "ifsc": "SBIN0003027",
+   "bankName": "State Bank of India",
+   "pan": "OKUPK2950R",
+   "upi": "Paytm@aditya.app",
+   "aadhar": "386646778999"
+  },
+  "wallet": {
+   "availableBalance": 0,
+   "pendingPayoutBalance": 0,
+   "lifetimeEarnings": 0
+  },
+  "address": {
+   "address": "Naya bhojpur ambedkar nagar",
+   "city": "Dumaron",
+   "state": "Bihar",
+   "pincode": "802133"
+  },
+  "currentLocation": {
+   "type": "Point",
+   "coordinates": [
+    85.1376,
+    25.5941
+   ]
+  },
+  "sellerType": "CLOTHING",
+  "isVerified": true,
+  "status": "APPROVED",
+  "payoutMethods": [],
+  "createdAt": "2026-09-05T15:13:18.605Z",
+  "updatedAt": "2026-09-05T15:13:18.605Z",
+  "__v": 0
+ }
+]

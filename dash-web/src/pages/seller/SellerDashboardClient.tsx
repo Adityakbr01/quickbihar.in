@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate, useSearchParams, Link } from "react-router-dom";
 import { ChevronRight, LogOut, Menu, RefreshCcw, Clock, AlertTriangle, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -17,7 +17,12 @@ import {
   type SellerSection,
   type SellerSectionIntent,
 } from "@/features/seller/components/SellerManagementModules";
-import { useSellerSetupStatusV2 } from "@/features/seller/hooks/useSellerManagement";
+import {
+  useSellerAppConfig,
+  useSellerSetupStatusV2,
+} from "@/features/seller/hooks/useSellerManagement";
+import { toCatalogVertical } from "@/features/catalog/lib/catalogVerticals";
+import { resolveVerticalCapabilities } from "@/features/catalog/lib/verticalCapabilities";
 
 import { isSeller } from "@/lib/rbac";
 
@@ -28,7 +33,16 @@ export function SellerDashboardClient() {
   const { user, isAuthenticated, clearAuth } = useAuthStore();
   const hasHydrated = useAuthHydrated();
   const setupQuery = useSellerSetupStatusV2();
+  const appConfigQuery = useSellerAppConfig();
   const [navOpen, setNavOpen] = useState(false);
+
+  const sellerVertical = toCatalogVertical(
+    setupQuery.data?.seller?.sellerType || setupQuery.data?.store?.type || "CLOTHING",
+  );
+  const sellerCaps = useMemo(
+    () => resolveVerticalCapabilities(sellerVertical, appConfigQuery.data?.verticalSettings),
+    [sellerVertical, appConfigQuery.data?.verticalSettings],
+  );
 
   const isApprovedOnboarding =
     Boolean(setupQuery.data?.seller) ||
@@ -88,6 +102,15 @@ export function SellerDashboardClient() {
   const changeSection = (section: SellerSection, intent: SellerSectionIntent = {}) => {
     navigate(sellerSectionHref(section, intent));
   };
+
+  useEffect(() => {
+    if (setupQuery.isLoading || !setupQuery.data) return;
+    if (activeSection === "mall" && !sellerCaps.supportsMalls) {
+      navigate(sellerSectionHref("dashboard"), { replace: true });
+    } else if (activeSection === "size-chart" && !sellerCaps.supportsSizeCharts) {
+      navigate(sellerSectionHref("dashboard"), { replace: true });
+    }
+  }, [activeSection, navigate, sellerCaps.supportsMalls, sellerCaps.supportsSizeCharts, setupQuery.data, setupQuery.isLoading]);
 
   if (!hasHydrated || !isAuthenticated) {
     return <div className="min-h-screen bg-background" />;
@@ -162,7 +185,12 @@ export function SellerDashboardClient() {
     <main className="min-h-screen h-screen overflow-hidden bg-background text-foreground">
       <div className="flex min-h-screen h-screen overflow-hidden flex-col lg:flex-row">
         <div className="hidden lg:contents">
-          <SellerSidebar activeSection={activeSection} onSectionChange={(section) => changeSection(section)} />
+          <SellerSidebar
+            activeSection={activeSection}
+            onSectionChange={(section) => changeSection(section)}
+            sellerVertical={sellerVertical}
+            capabilities={sellerCaps}
+          />
         </div>
 
         <section className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden">
@@ -225,6 +253,8 @@ export function SellerDashboardClient() {
                 setup={setupQuery.data}
                 intent={sectionIntent}
                 onSectionChange={changeSection}
+                sellerVertical={sellerVertical}
+                capabilities={sellerCaps}
               />
             </div>
           </ScrollArea>
@@ -238,6 +268,8 @@ export function SellerDashboardClient() {
           <SellerSidebar
             forceVertical
             activeSection={activeSection}
+            sellerVertical={sellerVertical}
+            capabilities={sellerCaps}
             onSectionChange={(section) => {
               setNavOpen(false);
               changeSection(section);

@@ -1,8 +1,14 @@
 import { Suspense, lazy, useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate, Link } from "react-router-dom";
-import { ChevronRight, Layers, LogOut, Menu, RefreshCcw } from "lucide-react";
+import { ChevronRight, Layers, LogOut, Menu, RefreshCcw, SlidersHorizontal } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useConfirm } from "@/components/ui/confirm-dialog";
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { useAuthStore } from "@/features/auth/store/authStore";
@@ -13,7 +19,9 @@ import {
   ADMIN_VERTICAL_OPTIONS,
   type AdminVerticalFilter,
 } from "@/features/catalog/lib/catalogVerticals";
+import { resolveVerticalCapabilities } from "@/features/catalog/lib/verticalCapabilities";
 import { useAdminVerticalStore } from "@/features/dashboard/store/verticalStore";
+import { VerticalFeatureToggles } from "@/features/dashboard/components/storefront/VerticalFeatureToggles";
 // Heavy section panels load on demand (one chunk per section) so the
 // initial dashboard bundle stays small and first paint is fast. Each panel
 // mounts only when its section opens (see the render switch below).
@@ -157,6 +165,7 @@ export default function AdminDashboardPage() {
   const isAdminUser = isAdmin(user);
   const activeSection = adminSectionFromPathname(pathname);
   const [navOpen, setNavOpen] = useState(false);
+  const [togglesOpen, setTogglesOpen] = useState(false);
   const { vertical, setVertical } = useAdminVerticalStore();
 
   // persist hydration is tracked via useAuthHydrated() above.
@@ -188,7 +197,20 @@ export default function AdminDashboardPage() {
 
   const dashboardQuery = useAdminDashboard(vertical);
   const catalogQuery = useManagementCatalog({ enabled: needsStoreConfig });
-  const appConfigQuery = useAppConfig({ enabled: needsStoreConfig });
+  const appConfigQuery = useAppConfig();
+  const caps = resolveVerticalCapabilities(
+    vertical,
+    appConfigQuery.data?.verticalSettings,
+  );
+
+  useEffect(() => {
+    if (
+      (activeSection === "seller-mall" && !caps.supportsMalls) ||
+      (activeSection === "size-charts" && !caps.supportsSizeCharts)
+    ) {
+      navigate(adminSectionHref("overview"), { replace: true });
+    }
+  }, [activeSection, caps.supportsMalls, caps.supportsSizeCharts, navigate]);
   const peopleQuery = useManagedPeople(peopleParams, { enabled: needsPeopleDirectory });
   const allPeopleQuery = useManagedPeople(allPeopleParams, { enabled: needsPeopleLists });
   const payoutsQuery = usePayouts({ enabled: activeSection === "payouts" });
@@ -332,6 +354,17 @@ export default function AdminDashboardPage() {
                   ))}
                 </select>
               </label>
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() => setTogglesOpen(true)}
+                className="h-9 border-border bg-muted text-foreground hover:bg-accent"
+                title="Toggle catalog verticals, Malls, and Size Charts on or off"
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5 text-primary" />
+                <span className="hidden md:inline">Toggles</span>
+              </Button>
               <ThemeToggle />
               <Button
                 variant="outline"
@@ -577,6 +610,18 @@ export default function AdminDashboardPage() {
             </div>
           </ScrollArea>
         </section>
+
+        <Dialog open={togglesOpen} onOpenChange={setTogglesOpen}>
+          <DialogContent className="max-h-[90vh] overflow-y-auto border-border bg-card text-foreground sm:max-w-2xl">
+            <DialogHeader>
+              <DialogTitle className="flex items-center gap-2">
+                <SlidersHorizontal className="h-4 w-4 text-primary" />
+                Vertical &amp; Feature Toggles
+              </DialogTitle>
+            </DialogHeader>
+            <VerticalFeatureToggles compact />
+          </DialogContent>
+        </Dialog>
 
         <MobileNavDrawer
           open={navOpen}

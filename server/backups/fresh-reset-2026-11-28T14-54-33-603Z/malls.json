@@ -1,0 +1,54 @@
+[
+ {
+  "_id": "6aa2c2ad2d4e39dc14563daf",
+  "slug": "aditya-fashion-mall",
+  "address": {
+   "line1": "NH-84, Bhojpur Kadim",
+   "city": "Dumraon",
+   "state": "Bihar",
+   "pincode": "802133",
+   "latitude": 25.5941,
+   "longitude": 85.1376
+  },
+  "contact": {
+   "managerName": "ADITYA KBR",
+   "email": "aditykbr01@gmail.com"
+  },
+  "coverImagePublicId": "6aa2caaaead997d09a896c9b",
+  "coverImageUrl": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+  "createdAt": "2026-09-10T14:46:04.150Z",
+  "description": "Dumraon's premier fashion & lifestyle mall featuring high fashion apparel, ethnic wear, Banarasi sarees, casual wear, and kids collection with instant hyperlocal delivery.",
+  "images": [
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+    "fileId": "6aa2caaaead997d09a896c9b",
+    "_id": "6aac115261e2c72af9d3fbd8"
+   },
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_atrium_1789053609997_2bSYT2LUY.jpg",
+    "fileId": "6aa2caacead997d09a8972e7",
+    "_id": "6aac115261e2c72af9d3fbd9"
+   },
+   {
+    "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_showroom_1789053611671_IXmliXooe.jpg",
+    "fileId": "6aa2caadead997d09a8979a3",
+    "_id": "6aac115261e2c72af9d3fbda"
+   }
+  ],
+  "isActive": true,
+  "isFeatured": true,
+  "isMobileVisible": true,
+  "logoImagePublicId": "6aa2c2aaead997d09a58ff0d",
+  "logoUrl": "https://ik.imagekit.io/k2n57ywshu/malls/logos/aditya_fashion_mall_logo_1789051559435_GZSbjLXlr.jpg",
+  "mobileNumber": "09304922632",
+  "name": "Aditya Fashion Mall",
+  "rating": 3.8,
+  "requestedBy": "6a9c2739a9693d1c9e7603da",
+  "reviewCount": 4,
+  "reviewedAt": "2026-09-10T14:46:04.146Z",
+  "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+  "status": "APPROVED",
+  "totalStores": 1,
+  "updatedAt": "2026-09-17T16:12:02.823Z"
+ }
+]

@@ -14,6 +14,9 @@ import { Seller } from "@/modules/common/seller/seller.model";
 import { ApiError } from "@/utils/ApiError";
 import { buildStoreSetupStatus, mergeStoreForSetup } from "./store.setup";
 import { findServiceableStores, type ServiceabilityTarget } from "./serviceability.service";
+import { Store } from "./store.model";
+import { Product } from "@/modules/clothing/products/product.model";
+import { coordinatesFromGeoJson, distanceKmBetween } from "@/utils/geo.util";
 
 
 export const createStoreService = async (data: CreateStoreInput, sellerId: string) => {
@@ -140,15 +143,130 @@ export const getSellerStoresService = async (sellerId: string) => {
     return getStoresBySellerDAO(sellerId);
 };
 
+export const getPublicStoresService = async (query: any = {}) => {
+    const page = Math.max(1, Number(query.page) || 1);
+    const limit = Math.min(50, Math.max(1, Number(query.limit) || 20));
+    const filter: any = { isActive: true, isVerified: true };
+
+    if (query.type) {
+        filter.type = query.type;
+    }
+    if (query.city && String(query.city).trim()) {
+        filter["address.city"] = { $regex: new RegExp(String(query.city).trim(), "i") };
+    }
+    if (query.isPureVeg === "true" || query.isPureVeg === true) {
+        filter["foodConfig.isPureVeg"] = true;
+    }
+    if (query.isOpen === "true") {
+        filter.isOpen = true;
+    } else if (query.isOpen === "false") {
+        filter.isOpen = false;
+    }
+    if (query.cuisine && String(query.cuisine).trim()) {
+        filter["foodConfig.cuisineTypes"] = { $regex: new RegExp(String(query.cuisine).trim(), "i") };
+    }
+    if (query.search && String(query.search).trim()) {
+        const rx = new RegExp(String(query.search).trim(), "i");
+        filter.$or = [
+            { name: rx },
+            { description: rx },
+            { "address.city": rx },
+            { "foodConfig.cuisineTypes": rx },
+        ];
+    }
+
+    const stores = await Store.find(filter).sort({ isOpen: -1, createdAt: -1 }).lean();
+    const storeIds = stores.map((s: any) => s._id);
+
+    const productCounts = storeIds.length
+        ? await Product.aggregate([
+            {
+                $match: {
+                    storeId: { $in: storeIds },
+                    isDeleted: false,
+                    isActive: true,
+                    $or: [{ approvalStatus: "APPROVED" }, { approvalStatus: { $exists: false } }],
+                },
+            },
+            { $group: { _id: "$storeId", count: { $sum: 1 } } },
+        ])
+        : [];
+    const countMap = new Map(productCounts.map((row: any) => [row._id.toString(), Number(row.count || 0)]));
+
+    const userLat = query.lat != null ? Number(query.lat) : null;
+    const userLng = query.lng != null ? Number(query.lng) : null;
+
+    const userCoords =
+        userLat != null && userLng != null && Number.isFinite(userLat) && Number.isFinite(userLng)
+            ? { latitude: userLat, longitude: userLng }
+            : null;
+
+    const enriched = stores.map((store: any) => {
+        const storeCoords = coordinatesFromGeoJson(store.currentLocation);
+        const km = userCoords && storeCoords ? distanceKmBetween(userCoords, storeCoords) : null;
+        const distanceKm = km != null ? Number(km.toFixed(2)) : null;
+        return {
+            ...store,
+            productCount: countMap.get(store._id.toString()) || 0,
+            distanceKm,
+        };
+    });
+
+    if (query.sortBy === "prepTime") {
+        enriched.sort(
+            (a: any, b: any) =>
+                Number(a.foodConfig?.avgPrepTimeMinutes || 999) - Number(b.foodConfig?.avgPrepTimeMinutes || 999),
+        );
+    } else if (query.sortBy === "name") {
+        enriched.sort((a: any, b: any) => String(a.name || "").localeCompare(String(b.name || "")));
+    } else if (query.sortBy === "nearest") {
+        enriched.sort(
+            (a: any, b: any) =>
+                (a.distanceKm ?? Number.POSITIVE_INFINITY) - (b.distanceKm ?? Number.POSITIVE_INFINITY),
+        );
+    }
+
+    const total = enriched.length;
+    const skip = (page - 1) * limit;
+    return {
+        data: enriched.slice(skip, skip + limit),
+        total,
+        page,
+        limit,
+        totalPages: Math.max(1, Math.ceil(total / limit)),
+    };
+};
+
 export const getStoreDetailsService = async (id: string) => {
     const store = await getStoreByIdDAO(id);
     if (!store) return null;
 
-    const config = await getStoreConfigDAO(store.type as StoreType, store._id as unknown as string);
+    const countProductsSafely = async (): Promise<number> => {
+        try {
+            const db = (Product as any)?.db;
+            if (db && typeof db.readyState === "number" && db.readyState !== 1) {
+                return 0;
+            }
+            return await Product.countDocuments({
+                storeId: store._id,
+                isDeleted: false,
+                isActive: true,
+                $or: [{ approvalStatus: "APPROVED" }, { approvalStatus: { $exists: false } }],
+            });
+        } catch {
+            return 0;
+        }
+    };
+
+    const [config, productCount] = await Promise.all([
+        getStoreConfigDAO(store.type as StoreType, store._id as unknown as string),
+        countProductsSafely(),
+    ]);
 
     return {
-        ...store.toObject(),
-        config
+        ...(typeof (store as any).toObject === "function" ? (store as any).toObject() : store),
+        config,
+        productCount,
     };
 };
 

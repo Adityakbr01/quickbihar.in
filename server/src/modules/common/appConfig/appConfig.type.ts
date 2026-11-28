@@ -1,5 +1,11 @@
 import type { Document } from "mongoose";
 
+export interface IVerticalFeatureConfig {
+    enabled: boolean;
+    mallsEnabled: boolean;
+    sizeChartsEnabled: boolean;
+}
+
 export interface IAppConfig extends Document {
     store: {
         storeName: string;
@@ -47,6 +53,11 @@ export interface IAppConfig extends Document {
     };
     marketplace?: {
         commissionPercent?: number;
+    };
+    verticalSettings?: {
+        CLOTHING?: IVerticalFeatureConfig;
+        JEWELERY?: IVerticalFeatureConfig;
+        FOOD?: IVerticalFeatureConfig;
     };
     delivery: {
         defaultRadiusKm: number;

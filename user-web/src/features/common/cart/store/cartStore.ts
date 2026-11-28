@@ -25,6 +25,9 @@ export interface CartItem {
   taxAmount?: number;
   sellerId?: string;
   storeId?: string;
+  storeName?: string;
+  dietaryType?: string;
+  prepTimeMinutes?: number;
   /**
    * Storefront module that owns this line. Optional so carts persisted
    * before module tagging keep working — resolvers treat a missing
@@ -34,7 +37,7 @@ export interface CartItem {
 }
 
 /** Storefront cart modules sharing the single server cart. */
-export type CartModule = "clothing" | "jewelery";
+export type CartModule = "clothing" | "jewelery" | "food";
 
 /**
  * Resolves a line's owning module. Lines persisted before module
@@ -242,12 +245,18 @@ export const useCartStore = create<CartState>()(
           const itemPrice = Math.round(isGst ? basePrice * (1 + gstPercent / 100) : basePrice);
           const taxAmount = Math.round(itemPrice - basePrice);
           const stock = variant?.stock ?? product.totalStock ?? product.stock;
+          const resolvedModule: CartModule =
+            product?.vertical === "FOOD"
+              ? "food"
+              : product?.vertical === "JEWELERY"
+                ? "jewelery"
+                : module;
 
           const newItem: CartItem = {
             productId: typeof product._id === 'object' ? product._id.toString() : (product._id || product.id),
             sku,
             quantity,
-            module,
+            module: resolvedModule,
             productTitle: product.title || product.name || "Product",
             price: itemPrice,
             taxAmount, // Save tax per unit
@@ -258,7 +267,16 @@ export const useCartStore = create<CartState>()(
             availableStock: typeof stock === 'number' ? stock : undefined,
             stockStatus: typeof stock === 'number' && stock <= 0 ? "OUT_OF_STOCK" : typeof stock === 'number' && stock <= 3 ? "LOW_STOCK" : "IN_STOCK",
             sellerId: product.sellerId || product.seller?._id || product.seller,
-            storeId: product.storeId || product.store?._id || product.store,
+            storeId:
+              typeof product.storeId === "object"
+                ? product.storeId?._id
+                : product.storeId || product.store?._id || product.store,
+            storeName:
+              typeof product.storeId === "object"
+                ? product.storeId?.name
+                : product.store?.name,
+            dietaryType: product?.foodDetails?.dietaryType,
+            prepTimeMinutes: product?.foodDetails?.prepTimeMinutes,
           };
           newItems.push(newItem);
         }

@@ -688,7 +688,9 @@ async function matchSubOrder(subOrder: any) {
     socketService.emitToUser(riderUserId, SocketEvents.RIDER_JOB_OFFER, {
       offerId: offer.offerId,
       subOrderId: subOrder.subOrderId,
+      vertical: subOrder.vertical || store.type || "CLOTHING",
       storeName: store.name,
+      storeType: store.type || subOrder.vertical || "CLOTHING",
       storeAddress: store.address,
       storeLocation: storeCoords,
       customerLocation: customerCoords,
@@ -701,6 +703,8 @@ async function matchSubOrder(subOrder: any) {
         weight: subOrder.packageDetails?.weight || 0,
         packageCount: subOrder.packageDetails?.packageCount || 1,
         isFragile: !!subOrder.packageDetails?.isFragile,
+        isPerishable: Boolean(subOrder.packageDetails?.isPerishable || (subOrder.vertical || store.type) === "FOOD"),
+        isHighValue: Boolean(subOrder.packageDetails?.isHighValue || (subOrder.vertical || store.type) === "JEWELERY"),
         isCod: !!subOrder.packageDetails?.isCod,
       },
       elapsedSeconds: Math.round(elapsedSeconds),

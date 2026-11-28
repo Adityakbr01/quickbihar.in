@@ -30,7 +30,13 @@ import {
 } from "../shared/TableHelpers";
 import { selectClass, inputClass, formatDate } from "../../utils";
 import type { AdminListParams, ManagedPerson } from "../../api/adminManagement.api";
-import { useAdminVerticalStore } from "../../store/verticalStore";
+import { defaultCatalogVertical, useAdminVerticalStore } from "../../store/verticalStore";
+import {
+  CATALOG_VERTICALS,
+  toCatalogVertical,
+  verticalLabel,
+  type CatalogVertical,
+} from "@/features/catalog/lib/catalogVerticals";
 
 export function SellerManagementPanel() {
   const confirm = useConfirm();
@@ -111,7 +117,12 @@ export function SellerManagementPanel() {
                 {sellers.map((seller: ManagedPerson) => (
                   <TableRow key={seller._id} className="border-border hover:bg-muted">
                     <TableCell className="px-4">
-                      <div className="font-medium text-foreground">{seller.sellerProfile?.businessName || seller.email}</div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-medium text-foreground">{seller.sellerProfile?.businessName || seller.email}</span>
+                        <span className="rounded border border-border bg-muted px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">
+                          {verticalLabel(seller.sellerProfile?.sellerType)}
+                        </span>
+                      </div>
                       <div className="text-xs text-muted-foreground">
                         {seller.fullName || "Owner"} · {seller.email}
                       </div>
@@ -185,6 +196,7 @@ export function SellerManagementPanel() {
             <DialogTitle>Add Seller Account</DialogTitle>
           </DialogHeader>
           <SellerForm
+            defaultVertical={defaultCatalogVertical(vertical)}
             policies={policies}
             isPending={createSeller.isPending}
             onCancel={() => setIsCreateOpen(false)}
@@ -201,6 +213,7 @@ export function SellerManagementPanel() {
           {editing && (
             <SellerForm
               seller={editing}
+              defaultVertical={defaultCatalogVertical(vertical)}
               policies={policies}
               isPending={updateSeller.isPending}
               onCancel={() => setEditing(null)}
@@ -217,12 +230,14 @@ export function SellerManagementPanel() {
 
 function SellerForm({
   seller,
+  defaultVertical,
   policies,
   isPending,
   onCancel,
   onSubmit,
 }: {
   seller?: any;
+  defaultVertical: CatalogVertical;
   policies: any[];
   isPending: boolean;
   onCancel: () => void;
@@ -235,12 +250,21 @@ function SellerForm({
   const [password, setPassword] = useState("");
 
   // Business Profile details
+  const [sellerType, setSellerType] = useState<CatalogVertical>(
+    toCatalogVertical(seller?.sellerProfile?.sellerType, defaultVertical),
+  );
   const [businessName, setBusinessName] = useState(seller?.sellerProfile?.businessName || "");
-  const [businessEmail, setBusinessEmail] = useState(seller?.sellerProfile?.businessEmail || seller?.email || "");
-  const [businessPhone, setBusinessPhone] = useState(seller?.sellerProfile?.businessPhone || seller?.phone || "");
+  const [businessEmail, setBusinessEmail] = useState(
+    seller?.sellerProfile?.store?.contact?.email || seller?.sellerProfile?.businessEmail || seller?.email || "",
+  );
+  const [businessPhone, setBusinessPhone] = useState(
+    seller?.sellerProfile?.store?.contact?.phone || seller?.sellerProfile?.businessPhone || seller?.phone || "",
+  );
   const [gstin, setGstin] = useState(seller?.sellerProfile?.gstNumber || seller?.sellerProfile?.gstin || "");
   const [pan, setPan] = useState(seller?.sellerProfile?.pan || "");
-  const [status, setStatus] = useState(seller?.sellerProfile?.status || "APPROVED");
+  const [status, setStatus] = useState(
+    seller?.isBlocked ? "INACTIVE" : seller?.sellerProfile?.status || "APPROVED",
+  );
 
   // Default Policy template configurations
   const [returnPolicyId, setReturnPolicyId] = useState(seller?.sellerProfile?.store?.policyRefs?.returnPolicy || "");
@@ -250,27 +274,36 @@ function SellerForm({
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
+    const isDeactivated = status === "INACTIVE";
+    const resolvedStatus: "PENDING" | "APPROVED" | "REJECTED" = isDeactivated
+      ? "REJECTED"
+      : (status as "PENDING" | "APPROVED" | "REJECTED");
+
     const payload = {
-      // User account settings
       fullName,
       email,
       phone,
       ...(password ? { password } : {}),
-
-      // Seller business settings
-      businessName,
-      businessEmail,
-      businessPhone,
-      gstin,
-      pan,
-      status,
-
-      // Default policies setup for store
-      policyRefs: {
-        returnPolicy: returnPolicyId || undefined,
-        refundPolicy: refundPolicyId || undefined,
-        shippingPolicy: shippingPolicyId || undefined,
-        termsPolicy: termsPolicyId || undefined,
+      isBlocked: isDeactivated,
+      seller: {
+        businessName,
+        sellerType,
+        gstNumber: gstin || undefined,
+        status: resolvedStatus,
+        isVerified: resolvedStatus === "APPROVED",
+      },
+      store: {
+        name: businessName || fullName,
+        contact: {
+          email: businessEmail || email || undefined,
+          phone: businessPhone || phone || undefined,
+        },
+        policyRefs: {
+          returnPolicy: returnPolicyId || undefined,
+          refundPolicy: refundPolicyId || undefined,
+          shippingPolicy: shippingPolicyId || undefined,
+          termsPolicy: termsPolicyId || undefined,
+        },
       },
     };
     onSubmit(payload);
@@ -312,6 +345,20 @@ function SellerForm({
       <section className="grid gap-2 border-b border-border pb-3">
         <div className="text-xs font-semibold uppercase text-primary tracking-wide">Business Profile</div>
         <div className="grid gap-3 md:grid-cols-2">
+          <div className="grid gap-1">
+            <span className="text-xs font-medium uppercase text-muted-foreground">Catalog Vertical</span>
+            <select
+              value={sellerType}
+              onChange={(e) => setSellerType(e.target.value as CatalogVertical)}
+              className={selectClass}
+            >
+              {CATALOG_VERTICALS.map((opt) => (
+                <option key={opt.value} value={opt.value}>
+                  {opt.label} ({opt.hint})
+                </option>
+              ))}
+            </select>
+          </div>
           <div className="grid gap-1">
             <span className="text-xs font-medium uppercase text-muted-foreground">Business Name</span>
             <Input required value={businessName} onChange={(e) => setBusinessName(e.target.value)} className={inputClass} placeholder="Bihar Apparel Co." />

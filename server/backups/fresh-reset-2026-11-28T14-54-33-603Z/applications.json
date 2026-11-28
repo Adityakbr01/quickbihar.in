@@ -1,0 +1,122 @@
+[
+ {
+  "_id": "6a9c30a8a9693d1c9e760413",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "type": "SELLER",
+  "status": "APPROVED",
+  "documents": [
+   {
+    "name": "hero-about-skyline.png",
+    "url": "https://ik.imagekit.io/k2n57ywshu/onboarding-documents/hero_about_skyline_1788620964647_-XBHUywCv.png",
+    "fileId": "6a9c30a7ead997d09ae87d1e",
+    "_id": "6a9c30a8a9693d1c9e760414"
+   }
+  ],
+  "details": {
+   "phone": "09304922632",
+   "businessName": "Aditya Fashion Mall",
+   "sellerType": "CLOTHING",
+   "bankDetails": {
+    "accountNumber": "38664577899",
+    "ifsc": "SBIN0003027",
+    "bankName": "State bank of india",
+    "pan": "OKUPK2950R",
+    "upi": "aditya@paytm",
+    "aadhar": "386645778999"
+   },
+   "address": {
+    "address": "एनएच-84\nBhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Buxar",
+    "pincode": "802133"
+   }
+  },
+  "createdAt": "2026-09-05T15:09:28.383Z",
+  "updatedAt": "2026-09-05T15:09:40.164Z",
+  "__v": 0,
+  "reviewedAt": "2026-09-05T15:09:40.133Z",
+  "reviewedBy": "6a955e4648bd7c3cfd5c40a0"
+ },
+ {
+  "_id": "6a9c3182443d4e1d0c972a08",
+  "userId": "6a9c3102443d4e1d0c9729fc",
+  "type": "SELLER",
+  "status": "APPROVED",
+  "documents": [
+   {
+    "name": "IMG-20260904-WA0025.jpg",
+    "url": "https://ik.imagekit.io/k2n57ywshu/onboarding-documents/img_20260904_wa0025_1788621183497_MOsNIiEaZ.jpg",
+    "fileId": "6a9c3180ead997d09aed8c0f",
+    "_id": "6a9c3182443d4e1d0c972a09"
+   }
+  ],
+  "details": {
+   "phone": "9507712255",
+   "businessName": "Nandani Fashion Hub (Dumaron)",
+   "sellerType": "CLOTHING",
+   "gstNumber": "10ABCDE1234F1Z5",
+   "bankDetails": {
+    "accountNumber": "38664577899",
+    "ifsc": "SBIN0003027",
+    "bankName": "State Bank of India",
+    "pan": "OKUPK2950R",
+    "upi": "Paytm@aditya.app",
+    "aadhar": "386646778999"
+   },
+   "address": {
+    "address": "Naya bhojpur ambedkar nagar",
+    "city": "Dumaron",
+    "state": "Bihar",
+    "pincode": "802133"
+   }
+  },
+  "createdAt": "2026-09-05T15:13:06.401Z",
+  "updatedAt": "2026-09-05T15:13:18.569Z",
+  "__v": 0,
+  "reviewedAt": "2026-09-05T15:13:18.567Z",
+  "reviewedBy": "6a955e4648bd7c3cfd5c40a0"
+ },
+ {
+  "_id": "6aa37c9f52f6dd360267a938",
+  "userId": "6aa37c4452f6dd360267a92c",
+  "type": "RIDER",
+  "status": "APPROVED",
+  "documents": [
+   {
+    "name": "WhatsApp Image 2026-09-10 at 12.16.19 PM.jpeg",
+    "url": "https://ik.imagekit.io/k2n57ywshu/onboarding-documents/whatsapp_image_2026_09_10_at_12_16_19_pm_1789099165458_r9owrbP-C.jpeg",
+    "fileId": "6aa37c9eead997d09aaf95e8",
+    "_id": "6aa37c9f52f6dd360267a939"
+   }
+  ],
+  "details": {
+   "phone": "9798666046",
+   "vehicleType": "CYCLE",
+   "vehicleNumber": "BR44D9046",
+   "licenseNumber": "BR44D904612345",
+   "bankDetails": {
+    "accountNumber": "38664577899",
+    "ifsc": "SBIN0003027",
+    "bankName": "State bank of india",
+    "pan": "OKUPK2950R",
+    "upi": "aditya@paytm",
+    "aadhar": "386645778999"
+   },
+   "address": {
+    "address": "एनएच-84\nBhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Buxar",
+    "pincode": "802133"
+   },
+   "location": {
+    "lat": 25.5459,
+    "lng": 85.2339
+   }
+  },
+  "createdAt": "2026-09-11T03:59:27.760Z",
+  "updatedAt": "2026-09-11T03:59:59.759Z",
+  "__v": 0,
+  "reviewedAt": "2026-09-11T03:59:59.758Z",
+  "reviewedBy": "6a955e4648bd7c3cfd5c40a0"
+ }
+]

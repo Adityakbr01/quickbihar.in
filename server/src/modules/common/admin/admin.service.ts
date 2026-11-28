@@ -8,6 +8,7 @@ import { Coupon } from "@/modules/common/coupon/coupon.model";
 import { DeliveryBoy } from "@/modules/common/deliveryBoy/delivery.model";
 import { Mall } from "@/modules/common/mall/mall.model";
 import * as mallService from "@/modules/common/mall/mall.service";
+import * as appConfigService from "@/modules/common/appConfig/appConfig.service";
 import { Order } from "@/modules/common/order/order.model";
 import { SubOrder } from "@/modules/common/order/subOrder.model";
 import { Product } from "@/modules/clothing/products/product.model";
@@ -1642,12 +1643,26 @@ export async function getDashboard(vertical?: string) {
     Announcement.countDocuments({ status: "SENT" }),
   ]);
 
-  const recentPayouts = await AdminPayout.find()
-    .populate("partnerId", "fullName email")
-    .sort({ createdAt: -1 })
-    .limit(5)
-    .lean();
-  const topMalls = await mallService.getTopMalls(10);
+  const [recentPayouts, rawTopMalls, appConfig] = await Promise.all([
+    AdminPayout.find()
+      .populate("partnerId", "fullName email")
+      .sort({ createdAt: -1 })
+      .limit(5)
+      .lean(),
+    mallService.getTopMalls(10),
+    appConfigService.getConfig().catch(() => null),
+  ]);
+
+  const verticalKey =
+    vertical === "CLOTHING" || vertical === "JEWELERY" || vertical === "FOOD"
+      ? vertical
+      : null;
+  const verticalConfig = verticalKey ? (appConfig as any)?.verticalSettings?.[verticalKey] : null;
+  const defaultMallsEnabled = verticalKey !== "FOOD";
+  const mallsEnabledForVertical =
+    verticalConfig?.mallsEnabled !== undefined ? Boolean(verticalConfig.mallsEnabled) : defaultMallsEnabled;
+
+  const topMalls = mallsEnabledForVertical ? rawTopMalls : [];
 
   return {
     stats: {
@@ -1659,11 +1674,11 @@ export async function getDashboard(vertical?: string) {
       pendingPartners: pendingSellers + pendingDelivery,
       pendingPayouts,
       totalPaid: payoutAgg[0]?.totalPaid || 0,
-      malls,
-      activeMalls,
-      mallLinkedSellers,
-      pendingMallRequests,
-      pendingMallCreations,
+      malls: mallsEnabledForVertical ? malls : 0,
+      activeMalls: mallsEnabledForVertical ? activeMalls : 0,
+      mallLinkedSellers: mallsEnabledForVertical ? mallLinkedSellers : 0,
+      pendingMallRequests: mallsEnabledForVertical ? pendingMallRequests : 0,
+      pendingMallCreations: mallsEnabledForVertical ? pendingMallCreations : 0,
       pendingPayoutMethods,
       totalOrders,
       pendingOrders,
@@ -2202,7 +2217,7 @@ export async function updateSeller(adminId: string, userId: string, data: any) {
         $set: {
           ...mergedStore,
           sellerId: asObjectId(userId),
-          type: mergedStore.type || "CLOTHING",
+          type: data.seller?.sellerType || mergedStore.type || "CLOTHING",
           isSetupComplete: setup.isComplete,
           setupMissingFields: setup.missingFields,
           setupCompletedAt: setup.isComplete ? new Date() : undefined,

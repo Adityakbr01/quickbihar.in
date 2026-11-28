@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ManagementGroupSection } from "./ManagementGroupSection";
+import { VerticalFeatureToggles } from "./storefront/VerticalFeatureToggles";
 import { useUpdateAppConfig } from "@/features/dashboard/hooks/useAdminManagement";
 import { inputClass, optionalValue, numericValue, selectClass } from "./utils";
 import type { AppConfig, ManagementGroup } from "@/features/dashboard/api/adminManagement.api";
@@ -70,6 +71,7 @@ export function StoreConfigurationSection({
 
   return (
     <div className="grid gap-4">
+      <VerticalFeatureToggles />
       {group && (
         <ManagementGroupSection
           group={group}

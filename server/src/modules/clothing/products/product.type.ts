@@ -52,6 +52,17 @@ export interface IProduct {
     };
 
     tags?: string[];
+    foodDetails?: {
+        dietaryType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
+        spiceLevel?: "NONE" | "MILD" | "MEDIUM" | "SPICY";
+        prepTimeMinutes?: number;
+        servingSize?: string;
+        calories?: number;
+        allergens?: string[];
+        isPerishable?: boolean;
+        shelfLifeHours?: number;
+        fssaiLicenseNo?: string;
+    };
 
     seo?: {
         metaTitle?: string;

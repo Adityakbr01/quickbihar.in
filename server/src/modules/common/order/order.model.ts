@@ -97,6 +97,8 @@ const orderSchema = new Schema<IOrder>(
         productDiscount: { type: Number, default: 0 },
         discountAmount: { type: Number, default: 0 },
         shippingFee: { type: Number, default: 0, required: false },
+        packagingFee: { type: Number, default: 0 },
+        estimatedPrepMinutes: { type: Number },
         dynamicDeliverySurcharge: { type: Number, default: 0 },
         platformCommissionTotal: { type: Number, default: 0 },
         riderPayoutEstimateTotal: { type: Number, default: 0 },

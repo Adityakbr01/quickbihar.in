@@ -8,7 +8,9 @@ import {
   Search,
   ShoppingBag,
   ShoppingCart,
+  Store,
   User,
+  UtensilsCrossed,
 } from "lucide-react";
 import * as Haptics from "@/lib/haptics";
 import { useTheme } from "@/src/theme/Provider/ThemeProvider";
@@ -23,6 +25,7 @@ import {
   useAuthStore,
 } from "@/src/features/common/auth/store/authStore";
 import { useColors as useJeweleryColors } from "@/src/features/Jewelery/hooks/useColors";
+import { useFoodColors } from "@/src/features/food/hooks/useFoodColors";
 import { BREAKPOINTS, useWindowWidth } from "@/src/utils/responsive";
 import { cn } from "@/src/lib/utils";
 
@@ -175,17 +178,17 @@ export const BottomTabBar: React.FC = () => {
   if (
     pathname === "/auth" ||
     pathname.startsWith("/auth/") ||
-    pathname.startsWith("/jewelery/auth/")
+    pathname.startsWith("/jewelery/auth/") ||
+    pathname.startsWith("/food/auth/")
   ) {
     return null;
   }
 
-  // In QuickBihar, all Jewelry routes start with /jewelery or /jewelry.
-  // Every other route (/clothing, /product, /mall, /category, /top-selling,
-  // /malls, /locations, /orders, /account, /addresses, /profile, /cart,
-  // /checkout, etc.) belongs to the Clothing/Common catalog.
+  // In QuickBihar, all Jewelry routes start with /jewelery or /jewelry,
+  // all Food routes start with /food, and Clothing owns the remaining routes.
   const isJewelery =
     pathname.startsWith("/jewelery") || pathname.startsWith("/jewelry");
+  const isFood = pathname === "/food" || pathname.startsWith("/food/");
 
   const pressTab = (route: string) => {
     try {
@@ -199,6 +202,10 @@ export const BottomTabBar: React.FC = () => {
   // Jewelry gets its own 5-tab bar (mobile parity) — never the clothing set.
   if (isJewelery) {
     return <JeweleryTabBar pathname={pathname} onPress={pressTab} />;
+  }
+
+  if (isFood) {
+    return <FoodTabBar pathname={pathname} onPress={pressTab} />;
   }
 
   const homeRoute = "/clothing/home";
@@ -360,6 +367,116 @@ export const BottomTabBar: React.FC = () => {
             <span
               className="mt-0.5 truncate text-[10px] tracking-wide"
               style={{ color, fontWeight: active ? "700" : "500" }}
+            >
+              {tab.label}
+            </span>
+          </button>
+        );
+      })}
+    </nav>
+  );
+};
+
+/**
+ * Food 5-tab bar: Home · Kitchens · Search · Tray · Account.
+ * Shown on all /food* routes on mobile so Food never inherits Clothing tabs.
+ */
+const FoodTabBar: React.FC<{
+  pathname: string;
+  onPress: (route: string) => void;
+}> = ({ pathname, onPress }) => {
+  const colors = useFoodColors();
+  const foodCount = useCartStore((s) =>
+    filterItemsByModule(s.items, "food").reduce(
+      (sum, item) => sum + (item.quantity || 1),
+      0,
+    ),
+  );
+  const [pressedTab, setPressedTab] = useState<string | null>(null);
+
+  const tabs = [
+    { name: "home", label: "Food", icon: UtensilsCrossed, route: "/food" },
+    { name: "kitchens", label: "Kitchens", icon: Store, route: "/food/kitchens" },
+    { name: "search", label: "Search", icon: Search, route: "/food/search" },
+    {
+      name: "cart",
+      label: "Tray",
+      icon: ShoppingBag,
+      route: "/food/cart",
+      badge: foodCount,
+    },
+    { name: "account", label: "Account", icon: User, route: "/food/account" },
+  ];
+
+  const isActive = (route: string) => {
+    if (route === "/food") {
+      return pathname === "/food" || pathname === "/food/" || pathname.startsWith("/food/dish/");
+    }
+    if (route === "/food/kitchens") {
+      return pathname.startsWith("/food/kitchen");
+    }
+    if (route === "/food/search") {
+      return pathname.startsWith("/food/search") || pathname.startsWith("/food/veg");
+    }
+    if (route === "/food/cart") {
+      return pathname.startsWith("/food/cart") || pathname.startsWith("/food/checkout");
+    }
+    if (route === "/food/account") {
+      return (
+        pathname.startsWith("/food/account") ||
+        pathname.startsWith("/food/orders") ||
+        pathname.startsWith("/food/order") ||
+        pathname.startsWith("/food/addresses") ||
+        pathname.startsWith("/food/address-form") ||
+        pathname.startsWith("/food/wishlist") ||
+        pathname.startsWith("/food/notifications")
+      );
+    }
+    return pathname === route;
+  };
+
+  return (
+    <nav
+      className="fixed right-0 bottom-0 left-0 z-[9999] flex h-[calc(60px+env(safe-area-inset-bottom))] max-h-[calc(60px+env(safe-area-inset-bottom))] min-h-[calc(60px+env(safe-area-inset-bottom))] shrink-0 flex-row items-center justify-around overflow-hidden border-t px-0 py-1"
+      style={{
+        backgroundColor: colors.surface,
+        borderTopColor: colors.border,
+      }}
+      aria-label="Food navigation tabs"
+      role="tablist"
+    >
+      {tabs.map((tab) => {
+        const active = isActive(tab.route);
+        const TabIcon = tab.icon;
+        const tint = active ? colors.primary : colors.mutedText;
+        return (
+          <button
+            key={tab.name}
+            type="button"
+            onClick={() => onPress(tab.route)}
+            onMouseDown={() => setPressedTab(tab.name)}
+            onMouseUp={() => setPressedTab(null)}
+            onMouseLeave={() => setPressedTab(null)}
+            role="tab"
+            aria-selected={active}
+            aria-label={tab.label}
+            className="flex flex-1 cursor-pointer flex-col items-center justify-center py-1 transition-opacity"
+            style={{ opacity: pressedTab === tab.name ? 0.7 : 1 }}
+          >
+            <span className="relative flex h-[26px] w-7 items-center justify-center">
+              <TabIcon size={20} color={tint} />
+              {typeof tab.badge === "number" && tab.badge > 0 ? (
+                <span
+                  className="absolute -top-1 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[9px] font-extrabold text-white"
+                  style={{ backgroundColor: colors.primary }}
+                >
+                  {tab.badge > 99 ? "99+" : tab.badge}
+                </span>
+              ) : null}
+            </span>
+            <span
+              className="mt-0.5 truncate text-[10px] tracking-wide"
+              style={{ color: tint, fontWeight: active ? "700" : "500" }}
             >
               {tab.label}
             </span>

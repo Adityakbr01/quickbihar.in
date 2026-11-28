@@ -110,6 +110,25 @@ const productSchema = new Schema(
             certUrl: String,
         },
 
+        foodDetails: {
+            dietaryType: {
+                type: String,
+                enum: ["VEG", "NON_VEG", "EGG", "VEGAN"],
+            },
+            spiceLevel: {
+                type: String,
+                enum: ["NONE", "MILD", "MEDIUM", "SPICY"],
+                default: "NONE",
+            },
+            prepTimeMinutes: Number,
+            servingSize: String,
+            calories: Number,
+            allergens: [String],
+            isPerishable: { type: Boolean, default: true },
+            shelfLifeHours: Number,
+            fssaiLicenseNo: String,
+        },
+
         tags: [String],
 
         seo: {

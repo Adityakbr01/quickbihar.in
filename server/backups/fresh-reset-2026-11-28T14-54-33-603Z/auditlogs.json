@@ -1,0 +1,2063 @@
+[
+ {
+  "_id": "6aa147e0083b964e7511ac5c",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "REVIEW_SELLER_SUBMISSION",
+  "resourceType": "banners",
+  "resourceId": "6aa1477c083b964e7511ac4e",
+  "before": {
+   "_id": "6aa1477c083b964e7511ac4e",
+   "title": "UPTO 50% OFF SHOP ABOVE 999",
+   "subtitle": "UPTO 50% OFF SHOP ABOVE 999",
+   "image": "https://ik.imagekit.io/k2n57ywshu/seller-banners/chatgpt_image_sep_9_2026_05_17_12_pm_1788954491344_zSH695d-cw.png",
+   "imagePublicId": "6aa1477cead997d09a5cc97b",
+   "redirectType": "external",
+   "externalUrl": "https://dashboard.quickbihar.in",
+   "placement": "home_top",
+   "priority": 0,
+   "isActive": false,
+   "clicks": 0,
+   "impressions": 0,
+   "isAds": false,
+   "scope": "SELLER",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "approvalStatus": "PENDING_REVIEW",
+   "createdAt": "2026-09-09T11:48:13.001Z",
+   "updatedAt": "2026-09-09T11:48:15.337Z",
+   "__v": 0
+  },
+  "after": {
+   "_id": "6aa1477c083b964e7511ac4e",
+   "title": "UPTO 50% OFF SHOP ABOVE 999",
+   "subtitle": "UPTO 50% OFF SHOP ABOVE 999",
+   "image": "https://ik.imagekit.io/k2n57ywshu/seller-banners/chatgpt_image_sep_9_2026_05_17_12_pm_1788954491344_zSH695d-cw.png",
+   "imagePublicId": "6aa1477cead997d09a5cc97b",
+   "redirectType": "external",
+   "externalUrl": "https://dashboard.quickbihar.in",
+   "placement": "home_top",
+   "priority": 1,
+   "isActive": true,
+   "clicks": 0,
+   "impressions": 0,
+   "isAds": false,
+   "scope": "SELLER",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "approvalStatus": "APPROVED",
+   "createdAt": "2026-09-09T11:48:13.001Z",
+   "updatedAt": "2026-09-09T11:49:52.243Z",
+   "__v": 0,
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "reviewedAt": "2026-09-09T11:49:52.239Z",
+   "startDate": "2026-09-09T00:00:00.000Z"
+  },
+  "metadata": {
+   "status": "APPROVED"
+  },
+  "createdAt": "2026-09-09T11:49:52.266Z",
+  "updatedAt": "2026-09-09T11:49:52.266Z"
+ },
+ {
+  "_id": "6aa147e3083b964e7511ac5f",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "REVIEW_SELLER_SUBMISSION",
+  "resourceType": "banners",
+  "resourceId": "6aa14711083b964e7511ac43",
+  "before": {
+   "_id": "6aa14711083b964e7511ac43",
+   "title": "UPTO 90% OFF SHOP ABOVE 1899",
+   "subtitle": "UPTO 90% OFF SHOP ABOVE 1899",
+   "image": "https://ik.imagekit.io/k2n57ywshu/seller-banners/chatgpt_image_sep_9_2026_09_43_03_am_1788954383316_NuQB5KOfX.png",
+   "imagePublicId": "6aa14710ead997d09a5ab278",
+   "redirectType": "category",
+   "redirectId": "6aa0ccbae23e01d66910436a",
+   "placement": "home_top",
+   "priority": 0,
+   "isActive": false,
+   "clicks": 0,
+   "impressions": 0,
+   "isAds": false,
+   "scope": "SELLER",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "approvalStatus": "PENDING_REVIEW",
+   "createdAt": "2026-09-09T11:46:25.293Z",
+   "updatedAt": "2026-09-09T11:46:29.020Z",
+   "__v": 0
+  },
+  "after": {
+   "_id": "6aa14711083b964e7511ac43",
+   "title": "UPTO 90% OFF SHOP ABOVE 1899",
+   "subtitle": "UPTO 90% OFF SHOP ABOVE 1899",
+   "image": "https://ik.imagekit.io/k2n57ywshu/seller-banners/chatgpt_image_sep_9_2026_09_43_03_am_1788954383316_NuQB5KOfX.png",
+   "imagePublicId": "6aa14710ead997d09a5ab278",
+   "redirectType": "category",
+   "redirectId": "6aa0ccbae23e01d66910436a",
+   "placement": "home_top",
+   "priority": 1,
+   "isActive": true,
+   "clicks": 0,
+   "impressions": 0,
+   "isAds": false,
+   "scope": "SELLER",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "approvalStatus": "APPROVED",
+   "createdAt": "2026-09-09T11:46:25.293Z",
+   "updatedAt": "2026-09-09T11:49:55.271Z",
+   "__v": 0,
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "reviewedAt": "2026-09-09T11:49:55.270Z",
+   "startDate": "2026-09-09T00:00:00.000Z"
+  },
+  "metadata": {
+   "status": "APPROVED"
+  },
+  "createdAt": "2026-09-09T11:49:55.284Z",
+  "updatedAt": "2026-09-09T11:49:55.284Z"
+ },
+ {
+  "_id": "6aac114e61e2c72af9d3fbd6",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE",
+  "resourceType": "Mall",
+  "resourceId": "6aa2c2ad2d4e39dc14563daf",
+  "before": {
+   "_id": "6aa2c2ad2d4e39dc14563daf",
+   "slug": "aditya-fashion-mall",
+   "address": {
+    "line1": "NH-84, Bhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Bihar",
+    "pincode": "802133",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "contact": {
+    "managerName": "ADITYA KBR",
+    "email": "aditykbr01@gmail.com"
+   },
+   "coverImagePublicId": "6aa2caaaead997d09a896c9b",
+   "coverImageUrl": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+   "createdAt": "2026-09-10T14:46:04.150Z",
+   "description": "Dumraon's premier fashion & lifestyle mall featuring high fashion apparel, ethnic wear, Banarasi sarees, casual wear, and kids collection with instant hyperlocal delivery.",
+   "featuredRank": 1,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+     "fileId": "6aa2caaaead997d09a896c9b",
+     "_id": "6aa2caadc20e87bb2b60a0d1"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_atrium_1789053609997_2bSYT2LUY.jpg",
+     "fileId": "6aa2caacead997d09a8972e7",
+     "_id": "6aa2caadc20e87bb2b60a0d2"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_showroom_1789053611671_IXmliXooe.jpg",
+     "fileId": "6aa2caadead997d09a8979a3",
+     "_id": "6aa2caadc20e87bb2b60a0d3"
+    }
+   ],
+   "isActive": true,
+   "isFeatured": true,
+   "isMobileVisible": true,
+   "logoImagePublicId": "6aa2c2aaead997d09a58ff0d",
+   "logoUrl": "https://ik.imagekit.io/k2n57ywshu/malls/logos/aditya_fashion_mall_logo_1789051559435_GZSbjLXlr.jpg",
+   "mobileNumber": "09304922632",
+   "name": "Aditya Fashion Mall",
+   "rating": 3.8,
+   "requestedBy": "6a9c2739a9693d1c9e7603da",
+   "reviewCount": 4,
+   "reviewedAt": "2026-09-10T14:46:04.146Z",
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "status": "APPROVED",
+   "totalStores": 1,
+   "updatedAt": "2026-09-16T15:35:33.157Z"
+  },
+  "after": {
+   "address": {
+    "line1": "NH-84, Bhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Bihar",
+    "pincode": "802133",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "contact": {
+    "managerName": "ADITYA KBR",
+    "email": "aditykbr01@gmail.com"
+   },
+   "_id": "6aa2c2ad2d4e39dc14563daf",
+   "slug": "aditya-fashion-mall",
+   "coverImagePublicId": "6aa2caaaead997d09a896c9b",
+   "coverImageUrl": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+   "createdAt": "2026-09-10T14:46:04.150Z",
+   "description": "Dumraon's premier fashion & lifestyle mall featuring high fashion apparel, ethnic wear, Banarasi sarees, casual wear, and kids collection with instant hyperlocal delivery.",
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+     "fileId": "6aa2caaaead997d09a896c9b",
+     "_id": "6aac114e61e2c72af9d3fbd0"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_atrium_1789053609997_2bSYT2LUY.jpg",
+     "fileId": "6aa2caacead997d09a8972e7",
+     "_id": "6aac114e61e2c72af9d3fbd1"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_showroom_1789053611671_IXmliXooe.jpg",
+     "fileId": "6aa2caadead997d09a8979a3",
+     "_id": "6aac114e61e2c72af9d3fbd2"
+    }
+   ],
+   "isActive": true,
+   "isFeatured": false,
+   "isMobileVisible": true,
+   "logoImagePublicId": "6aa2c2aaead997d09a58ff0d",
+   "logoUrl": "https://ik.imagekit.io/k2n57ywshu/malls/logos/aditya_fashion_mall_logo_1789051559435_GZSbjLXlr.jpg",
+   "mobileNumber": "09304922632",
+   "name": "Aditya Fashion Mall",
+   "rating": 3.8,
+   "requestedBy": "6a9c2739a9693d1c9e7603da",
+   "reviewCount": 4,
+   "reviewedAt": "2026-09-10T14:46:04.146Z",
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "status": "APPROVED",
+   "totalStores": 1,
+   "updatedAt": "2026-09-17T16:11:58.519Z"
+  },
+  "createdAt": "2026-09-17T16:11:58.666Z",
+  "updatedAt": "2026-09-17T16:11:58.666Z"
+ },
+ {
+  "_id": "6aac115261e2c72af9d3fbde",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE",
+  "resourceType": "Mall",
+  "resourceId": "6aa2c2ad2d4e39dc14563daf",
+  "before": {
+   "_id": "6aa2c2ad2d4e39dc14563daf",
+   "slug": "aditya-fashion-mall",
+   "address": {
+    "line1": "NH-84, Bhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Bihar",
+    "pincode": "802133",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "contact": {
+    "managerName": "ADITYA KBR",
+    "email": "aditykbr01@gmail.com"
+   },
+   "coverImagePublicId": "6aa2caaaead997d09a896c9b",
+   "coverImageUrl": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+   "createdAt": "2026-09-10T14:46:04.150Z",
+   "description": "Dumraon's premier fashion & lifestyle mall featuring high fashion apparel, ethnic wear, Banarasi sarees, casual wear, and kids collection with instant hyperlocal delivery.",
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+     "fileId": "6aa2caaaead997d09a896c9b",
+     "_id": "6aac114e61e2c72af9d3fbd0"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_atrium_1789053609997_2bSYT2LUY.jpg",
+     "fileId": "6aa2caacead997d09a8972e7",
+     "_id": "6aac114e61e2c72af9d3fbd1"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_showroom_1789053611671_IXmliXooe.jpg",
+     "fileId": "6aa2caadead997d09a8979a3",
+     "_id": "6aac114e61e2c72af9d3fbd2"
+    }
+   ],
+   "isActive": true,
+   "isFeatured": false,
+   "isMobileVisible": true,
+   "logoImagePublicId": "6aa2c2aaead997d09a58ff0d",
+   "logoUrl": "https://ik.imagekit.io/k2n57ywshu/malls/logos/aditya_fashion_mall_logo_1789051559435_GZSbjLXlr.jpg",
+   "mobileNumber": "09304922632",
+   "name": "Aditya Fashion Mall",
+   "rating": 3.8,
+   "requestedBy": "6a9c2739a9693d1c9e7603da",
+   "reviewCount": 4,
+   "reviewedAt": "2026-09-10T14:46:04.146Z",
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "status": "APPROVED",
+   "totalStores": 1,
+   "updatedAt": "2026-09-17T16:11:58.519Z"
+  },
+  "after": {
+   "address": {
+    "line1": "NH-84, Bhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Bihar",
+    "pincode": "802133",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "contact": {
+    "managerName": "ADITYA KBR",
+    "email": "aditykbr01@gmail.com"
+   },
+   "_id": "6aa2c2ad2d4e39dc14563daf",
+   "slug": "aditya-fashion-mall",
+   "coverImagePublicId": "6aa2caaaead997d09a896c9b",
+   "coverImageUrl": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+   "createdAt": "2026-09-10T14:46:04.150Z",
+   "description": "Dumraon's premier fashion & lifestyle mall featuring high fashion apparel, ethnic wear, Banarasi sarees, casual wear, and kids collection with instant hyperlocal delivery.",
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/covers/aditya_fashion_mall_exterior_1789053606505_rF71WTj5f.jpg",
+     "fileId": "6aa2caaaead997d09a896c9b",
+     "_id": "6aac115261e2c72af9d3fbd8"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_atrium_1789053609997_2bSYT2LUY.jpg",
+     "fileId": "6aa2caacead997d09a8972e7",
+     "_id": "6aac115261e2c72af9d3fbd9"
+    },
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/malls/images/aditya_fashion_mall_showroom_1789053611671_IXmliXooe.jpg",
+     "fileId": "6aa2caadead997d09a8979a3",
+     "_id": "6aac115261e2c72af9d3fbda"
+    }
+   ],
+   "isActive": true,
+   "isFeatured": true,
+   "isMobileVisible": true,
+   "logoImagePublicId": "6aa2c2aaead997d09a58ff0d",
+   "logoUrl": "https://ik.imagekit.io/k2n57ywshu/malls/logos/aditya_fashion_mall_logo_1789051559435_GZSbjLXlr.jpg",
+   "mobileNumber": "09304922632",
+   "name": "Aditya Fashion Mall",
+   "rating": 3.8,
+   "requestedBy": "6a9c2739a9693d1c9e7603da",
+   "reviewCount": 4,
+   "reviewedAt": "2026-09-10T14:46:04.146Z",
+   "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+   "status": "APPROVED",
+   "totalStores": 1,
+   "updatedAt": "2026-09-17T16:12:02.823Z"
+  },
+  "createdAt": "2026-09-17T16:12:02.907Z",
+  "updatedAt": "2026-09-17T16:12:02.907Z"
+ },
+ {
+  "_id": "6aac130461e2c72af9d3fbe1",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "before": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": true,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T14:49:52.476Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "after": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": false,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:15.912Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "createdAt": "2026-09-17T16:19:16.026Z",
+  "updatedAt": "2026-09-17T16:19:16.026Z"
+ },
+ {
+  "_id": "6aac130461e2c72af9d3fbe3",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "before": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": true,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T14:49:52.476Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "after": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": false,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:15.953Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "createdAt": "2026-09-17T16:19:16.039Z",
+  "updatedAt": "2026-09-17T16:19:16.039Z"
+ },
+ {
+  "_id": "6aac130761e2c72af9d3fbe5",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "before": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": false,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:15.953Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "after": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": true,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:19.801Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "createdAt": "2026-09-17T16:19:19.873Z",
+  "updatedAt": "2026-09-17T16:19:19.873Z"
+ },
+ {
+  "_id": "6aac130c61e2c72af9d3fbe7",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "before": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": true,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:19.801Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "after": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": false,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:24.279Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "createdAt": "2026-09-17T16:19:24.360Z",
+  "updatedAt": "2026-09-17T16:19:24.360Z"
+ },
+ {
+  "_id": "6aac130e61e2c72af9d3fbe9",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "before": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": false,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:24.279Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "after": {
+   "_id": "6aa2c2bd2d4e39dc14563dbc",
+   "slug": "boys-festive-jacquard-silk-kurta-pajama-set",
+   "__v": 0,
+   "approvalStatus": "PENDING_REVIEW",
+   "brand": "Aditya Juniors",
+   "category": "Kids Wear",
+   "compliance": {
+    "countryOfOrigin": "India",
+    "manufacturerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133",
+    "packerDetail": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Bihar - 802133"
+   },
+   "createdAt": "2026-09-10T14:46:20.059Z",
+   "currency": "INR",
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 2,
+    "returnPolicy": "7 days easy return"
+   },
+   "description": "Vibrant and comfortable festive kurta set tailored for boys. Made from gentle, skin-friendly jacquard weave with soft cotton lining, elasticated churidar, and contrast pocket square.",
+   "details": {
+    "fit": "Comfort Fit",
+    "pattern": "Jacquard Weave",
+    "material": "Silk Blend with Cotton Lining",
+    "sku": "ADI-KID-DEH20"
+   },
+   "discountPercentage": 47,
+   "foodDetails": {
+    "ingredients": []
+   },
+   "gender": "Kids",
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/aditya_kids_festive_kurta_1789051578078_Nhw34q13h.jpg",
+     "fileId": "6aa2c2bcead997d09a598863",
+     "_id": "6aa2c2bcfbb5b8c19b3aaa8c"
+    }
+   ],
+   "isActive": false,
+   "isDeleted": false,
+   "isFeatured": true,
+   "isGstApplicable": false,
+   "isNewArrival": true,
+   "isTrending": true,
+   "logistics": {
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+   },
+   "originalPrice": 1499,
+   "policyRefs": {
+    "returnPolicy": "6a955e4648bd7c3cfd5c40aa",
+    "refundPolicy": "6a955e4648bd7c3cfd5c40ac",
+    "shippingPolicy": "6a955e4648bd7c3cfd5c40ae",
+    "termsPolicy": "6a955e4648bd7c3cfd5c40af"
+   },
+   "price": 799,
+   "ratings": {
+    "average": 5,
+    "count": 2
+   },
+   "refundPolicy": "6a955e4648bd7c3cfd5c40aa",
+   "scope": "GLOBAL",
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "seo": {
+    "metaTitle": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square | Aditya Fashion Mall",
+    "metaDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+    "keywords": [
+     "kids",
+     "boys",
+     "kurta",
+     "festive",
+     "ethnic"
+    ]
+   },
+   "shortDescription": "Skin-friendly Jacquard Kurta Pajama for Boys",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "subCategory": "Boys Clothing",
+   "tags": [
+    "kids",
+    "boys",
+    "kurta",
+    "festive",
+    "ethnic"
+   ],
+   "title": "Boys Festive Jacquard Silk Kurta Pajama Set with Pocket Square",
+   "totalStock": 46,
+   "updatedAt": "2026-09-17T16:19:26.037Z",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 9,
+     "sku": "KID-YEL-23"
+    },
+    {
+     "size": "4-5Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 15,
+     "sku": "KID-YEL-45"
+    },
+    {
+     "size": "6-7Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 12,
+     "sku": "KID-YEL-67"
+    },
+    {
+     "size": "8-9Y",
+     "color": "Marigold Yellow",
+     "price": 799,
+     "stock": 10,
+     "sku": "KID-YEL-89"
+    }
+   ],
+   "vertical": "CLOTHING"
+  },
+  "createdAt": "2026-09-17T16:19:26.133Z",
+  "updatedAt": "2026-09-17T16:19:26.133Z"
+ },
+ {
+  "_id": "6aae354475bfde2333f981da",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "REVIEW_PAYOUT_METHOD",
+  "resourceType": "SellerPayoutMethod",
+  "resourceId": "6aae352a75bfde2333f981ce",
+  "before": {
+   "mallRequest": {
+    "mallId": "6aa2c2ad2d4e39dc14563daf",
+    "mallUnit": "Showroom #101, Ground Floor",
+    "mallFloor": "Ground Floor",
+    "message": "Primary anchor store in Aditya Fashion Mall",
+    "status": "APPROVED",
+    "requestedAt": "2026-09-10T14:46:04.583Z",
+    "reviewedBy": "6a955e4648bd7c3cfd5c40a0",
+    "reviewedAt": "2026-09-10T14:46:04.583Z"
+   },
+   "bankDetails": {
+    "accountNumber": "38664577899",
+    "ifsc": "SBIN0003027",
+    "bankName": "State bank of india",
+    "pan": "OKUPK2950R",
+    "upi": "aditya@paytm",
+    "aadhar": "386645778999"
+   },
+   "wallet": {
+    "availableBalance": 679.15,
+    "pendingPayoutBalance": 0,
+    "lifetimeEarnings": 679.15
+   },
+   "address": {
+    "address": "एनएच-84\nBhojpur Kadim",
+    "city": "Dumraon",
+    "state": "Buxar",
+    "pincode": "802133"
+   },
+   "currentLocation": {
+    "type": "Point",
+    "coordinates": [
+     85.1376,
+     25.5941
+    ]
+   },
+   "_id": "6a9c30b4443d4e1d0c9729fa",
+   "userId": "6a9c2739a9693d1c9e7603da",
+   "businessName": "Aditya Fashion Mall",
+   "sellerType": "CLOTHING",
+   "isVerified": true,
+   "status": "APPROVED",
+   "payoutMethods": [
+    {
+     "upi": {
+      "upiId": "seller@paytm.test"
+     },
+     "type": "UPI",
+     "status": "PENDING_VERIFICATION",
+     "isDefault": true,
+     "createdAt": "2026-09-19T07:09:30.745Z",
+     "_id": "6aae352a75bfde2333f981ce"
+    }
+   ],
+   "createdAt": "2026-09-05T15:09:40.313Z",
+   "updatedAt": "2026-09-19T07:09:30.756Z",
+   "__v": 1,
+   "mallFloor": "Ground Floor",
+   "mallId": "6aa2c2ad2d4e39dc14563daf",
+   "mallUnit": "Showroom #101, Ground Floor"
+  },
+  "after": {
+   "upi": {
+    "upiId": "seller@paytm.test"
+   },
+   "type": "UPI",
+   "status": "VERIFIED",
+   "isDefault": true,
+   "createdAt": "2026-09-19T07:09:30.745Z",
+   "_id": "6aae352a75bfde2333f981ce",
+   "verifiedBy": "6a955e4648bd7c3cfd5c40a0",
+   "verifiedAt": "2026-09-19T07:09:56.546Z"
+  },
+  "metadata": {
+   "userId": "6a9c2739a9693d1c9e7603da",
+   "status": "VERIFIED"
+  },
+  "createdAt": "2026-09-19T07:09:56.566Z",
+  "updatedAt": "2026-09-19T07:09:56.566Z"
+ },
+ {
+  "_id": "6b0ad9751a0be74a0631eeaa",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6acefd5e222f73bdb90d8e38",
+  "before": {
+   "_id": "6acefd5e222f73bdb90d8e38",
+   "title": "Sunshine Yellow Hooded Jacket for Kids",
+   "slug": "sunshine-yellow-hooded-jacket-for-kids-87drj",
+   "description": "Bright monsoon-and-winter armour for little explorers — a sunny-yellow hooded jacket in water-resistant fabric with a cosy lining, front zip and side pockets. Light enough for daily school runs, warm enough for chilly Bihar mornings. Delivered in Buxar within 60 to 120 minutes.",
+   "shortDescription": "Yellow hooded winter jacket for kids",
+   "brand": "Aditya Kids",
+   "category": "Boys Clothing",
+   "gender": "Kids",
+   "price": 899,
+   "originalPrice": 1799,
+   "currency": "INR",
+   "isGstApplicable": false,
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/kids_fashion_1791950173307_CE4D4veGK.jpg",
+     "fileId": "6acefd5dead997d09a9d5b43",
+     "_id": "6acefd5e222f73bdb90d8e39"
+    }
+   ],
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "scope": "SELLER",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-2-3Y"
+    },
+    {
+     "size": "4-5Y",
+     "stock": 10,
+     "sku": "ADI-BOY-5O8G7-4-5Y"
+    },
+    {
+     "size": "6-7Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-6-7Y"
+    }
+   ],
+   "totalStock": 26,
+   "ratings": {
+    "average": 0,
+    "count": 0
+   },
+   "vertical": "CLOTHING",
+   "details": {
+    "material": "Water-Resistant Polyester",
+    "sku": "ADI-BOY-5O8G7"
+   },
+   "foodDetails": {
+    "ingredients": []
+   },
+   "tags": [
+    "kids jacket",
+    "hooded",
+    "yellow",
+    "winter",
+    "monsoon"
+   ],
+   "seo": {
+    "keywords": []
+   },
+   "isFeatured": false,
+   "isTrending": false,
+   "isNewArrival": false,
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 3,
+    "returnPolicy": "7 days easy return"
+   },
+   "compliance": {
+    "countryOfOrigin": "India"
+   },
+   "isActive": true,
+   "isDeleted": false,
+   "approvalStatus": "APPROVED",
+   "discountPercentage": 50,
+   "createdAt": "2026-10-14T03:56:14.328Z",
+   "updatedAt": "2026-10-14T03:56:14.328Z",
+   "__v": 0
+  },
+  "after": {
+   "_id": "6acefd5e222f73bdb90d8e38",
+   "title": "Sunshine Yellow Hooded Jacket for Kids",
+   "slug": "sunshine-yellow-hooded-jacket-for-kids-87drj",
+   "description": "Bright monsoon-and-winter armour for little explorers — a sunny-yellow hooded jacket in water-resistant fabric with a cosy lining, front zip and side pockets. Light enough for daily school runs, warm enough for chilly Bihar mornings. Delivered in Buxar within 60 to 120 minutes.",
+   "shortDescription": "Yellow hooded winter jacket for kids",
+   "brand": "Aditya Kids",
+   "category": "Boys Clothing",
+   "gender": "Kids",
+   "price": 899,
+   "originalPrice": 1799,
+   "currency": "INR",
+   "isGstApplicable": false,
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/kids_fashion_1791950173307_CE4D4veGK.jpg",
+     "fileId": "6acefd5dead997d09a9d5b43",
+     "_id": "6acefd5e222f73bdb90d8e39"
+    }
+   ],
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "scope": "SELLER",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-2-3Y"
+    },
+    {
+     "size": "4-5Y",
+     "stock": 10,
+     "sku": "ADI-BOY-5O8G7-4-5Y"
+    },
+    {
+     "size": "6-7Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-6-7Y"
+    }
+   ],
+   "totalStock": 26,
+   "ratings": {
+    "average": 0,
+    "count": 0
+   },
+   "vertical": "CLOTHING",
+   "details": {
+    "material": "Water-Resistant Polyester",
+    "sku": "ADI-BOY-5O8G7"
+   },
+   "foodDetails": {
+    "ingredients": []
+   },
+   "tags": [
+    "kids jacket",
+    "hooded",
+    "yellow",
+    "winter",
+    "monsoon"
+   ],
+   "seo": {
+    "keywords": []
+   },
+   "isFeatured": true,
+   "isTrending": false,
+   "isNewArrival": false,
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 3,
+    "returnPolicy": "7 days easy return"
+   },
+   "compliance": {
+    "countryOfOrigin": "India"
+   },
+   "isActive": true,
+   "isDeleted": false,
+   "approvalStatus": "APPROVED",
+   "discountPercentage": 50,
+   "createdAt": "2026-10-14T03:56:14.328Z",
+   "updatedAt": "2026-11-28T13:39:01.903Z",
+   "__v": 0
+  },
+  "createdAt": "2026-11-28T13:39:01.971Z",
+  "updatedAt": "2026-11-28T13:39:01.971Z"
+ },
+ {
+  "_id": "6b0ad9791a0be74a0631eeaf",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6acefd5e222f73bdb90d8e38",
+  "before": {
+   "_id": "6acefd5e222f73bdb90d8e38",
+   "title": "Sunshine Yellow Hooded Jacket for Kids",
+   "slug": "sunshine-yellow-hooded-jacket-for-kids-87drj",
+   "description": "Bright monsoon-and-winter armour for little explorers — a sunny-yellow hooded jacket in water-resistant fabric with a cosy lining, front zip and side pockets. Light enough for daily school runs, warm enough for chilly Bihar mornings. Delivered in Buxar within 60 to 120 minutes.",
+   "shortDescription": "Yellow hooded winter jacket for kids",
+   "brand": "Aditya Kids",
+   "category": "Boys Clothing",
+   "gender": "Kids",
+   "price": 899,
+   "originalPrice": 1799,
+   "currency": "INR",
+   "isGstApplicable": false,
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/kids_fashion_1791950173307_CE4D4veGK.jpg",
+     "fileId": "6acefd5dead997d09a9d5b43",
+     "_id": "6acefd5e222f73bdb90d8e39"
+    }
+   ],
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "scope": "SELLER",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-2-3Y"
+    },
+    {
+     "size": "4-5Y",
+     "stock": 10,
+     "sku": "ADI-BOY-5O8G7-4-5Y"
+    },
+    {
+     "size": "6-7Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-6-7Y"
+    }
+   ],
+   "totalStock": 26,
+   "ratings": {
+    "average": 0,
+    "count": 0
+   },
+   "vertical": "CLOTHING",
+   "details": {
+    "material": "Water-Resistant Polyester",
+    "sku": "ADI-BOY-5O8G7"
+   },
+   "foodDetails": {
+    "ingredients": []
+   },
+   "tags": [
+    "kids jacket",
+    "hooded",
+    "yellow",
+    "winter",
+    "monsoon"
+   ],
+   "seo": {
+    "keywords": []
+   },
+   "isFeatured": true,
+   "isTrending": false,
+   "isNewArrival": false,
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 3,
+    "returnPolicy": "7 days easy return"
+   },
+   "compliance": {
+    "countryOfOrigin": "India"
+   },
+   "isActive": true,
+   "isDeleted": false,
+   "approvalStatus": "APPROVED",
+   "discountPercentage": 50,
+   "createdAt": "2026-10-14T03:56:14.328Z",
+   "updatedAt": "2026-11-28T13:39:01.903Z",
+   "__v": 0
+  },
+  "after": {
+   "_id": "6acefd5e222f73bdb90d8e38",
+   "title": "Sunshine Yellow Hooded Jacket for Kids",
+   "slug": "sunshine-yellow-hooded-jacket-for-kids-87drj",
+   "description": "Bright monsoon-and-winter armour for little explorers — a sunny-yellow hooded jacket in water-resistant fabric with a cosy lining, front zip and side pockets. Light enough for daily school runs, warm enough for chilly Bihar mornings. Delivered in Buxar within 60 to 120 minutes.",
+   "shortDescription": "Yellow hooded winter jacket for kids",
+   "brand": "Aditya Kids",
+   "category": "Boys Clothing",
+   "gender": "Kids",
+   "price": 899,
+   "originalPrice": 1799,
+   "currency": "INR",
+   "isGstApplicable": false,
+   "gstPercentage": 0,
+   "images": [
+    {
+     "url": "https://ik.imagekit.io/k2n57ywshu/products/kids_fashion_1791950173307_CE4D4veGK.jpg",
+     "fileId": "6acefd5dead997d09a9d5b43",
+     "_id": "6acefd5e222f73bdb90d8e39"
+    }
+   ],
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "scope": "SELLER",
+   "variants": [
+    {
+     "size": "2-3Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-2-3Y"
+    },
+    {
+     "size": "4-5Y",
+     "stock": 10,
+     "sku": "ADI-BOY-5O8G7-4-5Y"
+    },
+    {
+     "size": "6-7Y",
+     "stock": 8,
+     "sku": "ADI-BOY-5O8G7-6-7Y"
+    }
+   ],
+   "totalStock": 26,
+   "ratings": {
+    "average": 0,
+    "count": 0
+   },
+   "vertical": "CLOTHING",
+   "details": {
+    "material": "Water-Resistant Polyester",
+    "sku": "ADI-BOY-5O8G7"
+   },
+   "foodDetails": {
+    "ingredients": []
+   },
+   "tags": [
+    "kids jacket",
+    "hooded",
+    "yellow",
+    "winter",
+    "monsoon"
+   ],
+   "seo": {
+    "keywords": []
+   },
+   "isFeatured": false,
+   "isTrending": false,
+   "isNewArrival": false,
+   "deliveryInfo": {
+    "isExpressAvailable": false,
+    "isCodAvailable": true,
+    "estimatedDays": 3,
+    "returnPolicy": "7 days easy return"
+   },
+   "compliance": {
+    "countryOfOrigin": "India"
+   },
+   "isActive": true,
+   "isDeleted": false,
+   "approvalStatus": "APPROVED",
+   "discountPercentage": 50,
+   "createdAt": "2026-10-14T03:56:14.328Z",
+   "updatedAt": "2026-11-28T13:39:05.094Z",
+   "__v": 0
+  },
+  "createdAt": "2026-11-28T13:39:05.168Z",
+  "updatedAt": "2026-11-28T13:39:05.168Z"
+ }
+]

@@ -1,0 +1,415 @@
+[
+ {
+  "_id": "6ad4538241b22441c67730e1",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-2656393532",
+  "orderObjectId": "6ad395818bb54985515eb42f",
+  "subOrderId": "QB-2656393532-S1",
+  "subOrderObjectId": "6ad395828bb54985515eb432",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a955e4648bd7c3cfd5c40a0",
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-2656393532",
+   "order_QB-2656393532",
+   "suborder:QB-2656393532-S1",
+   "suborder_QB-2656393532-S1",
+   "user:6a955e4648bd7c3cfd5c40a0",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:06.613Z",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "createdAt": "2026-10-18T05:05:06.624Z",
+  "updatedAt": "2026-10-18T05:05:06.624Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad4538541b22441c67730f9",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-1711718606",
+  "orderObjectId": "6ad3990b8bb54985515eb43b",
+  "subOrderId": "QB-1711718606-S1",
+  "subOrderObjectId": "6ad3990e8bb54985515eb43e",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a955e4648bd7c3cfd5c40a0",
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-1711718606",
+   "order_QB-1711718606",
+   "suborder:QB-1711718606-S1",
+   "suborder_QB-1711718606-S1",
+   "user:6a955e4648bd7c3cfd5c40a0",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:09.014Z",
+  "eventId": "evt_1792299909016_7782usi2",
+  "createdAt": "2026-10-18T05:05:09.017Z",
+  "updatedAt": "2026-10-18T05:05:09.017Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad4538841b22441c6773117",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-4049455732",
+  "orderObjectId": "6ad3a1c4c5f693c371b3b248",
+  "subOrderId": "QB-4049455732-S1",
+  "subOrderObjectId": "6ad3a1c5c5f693c371b3b24b",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-4049455732",
+   "order_QB-4049455732",
+   "suborder:QB-4049455732-S1",
+   "suborder_QB-4049455732-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:12.211Z",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "createdAt": "2026-10-18T05:05:12.213Z",
+  "updatedAt": "2026-10-18T05:05:12.213Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad4538b41b22441c677313c",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-0198965119",
+  "orderObjectId": "6ad3abfb146760993239c171",
+  "subOrderId": "QB-0198965119-S1",
+  "subOrderObjectId": "6ad3abfc146760993239c174",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-0198965119",
+   "order_QB-0198965119",
+   "suborder:QB-0198965119-S1",
+   "suborder_QB-0198965119-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:15.102Z",
+  "eventId": "evt_1792299915103_woi361i2",
+  "createdAt": "2026-10-18T05:05:15.103Z",
+  "updatedAt": "2026-10-18T05:05:15.103Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad4538c41b22441c6773155",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-4242321975",
+  "orderObjectId": "6ad3ad90146760993239c212",
+  "subOrderId": "QB-4242321975-S1",
+  "subOrderObjectId": "6ad3ada9146760993239c219",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-4242321975",
+   "order_QB-4242321975",
+   "suborder:QB-4242321975-S1",
+   "suborder_QB-4242321975-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:16.655Z",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "createdAt": "2026-10-18T05:05:16.656Z",
+  "updatedAt": "2026-10-18T05:05:16.656Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad4538e41b22441c6773172",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-7391889885",
+  "orderObjectId": "6ad452db41b22441c6772fc6",
+  "subOrderId": "QB-7391889885-S1",
+  "subOrderObjectId": "6ad452e241b22441c6772fc9",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-7391889885",
+   "order_QB-7391889885",
+   "suborder:QB-7391889885-S1",
+   "suborder_QB-7391889885-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:18.110Z",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "createdAt": "2026-10-18T05:05:18.114Z",
+  "updatedAt": "2026-10-18T05:05:18.114Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad4539941b22441c67731cb",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-4282995370",
+  "orderObjectId": "6ad3a1dcc5f693c371b3b26e",
+  "subOrderId": "QB-4282995370-S1",
+  "subOrderObjectId": "6ad3a1f4c5f693c371b3b273",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-4282995370",
+   "order_QB-4282995370",
+   "suborder:QB-4282995370-S1",
+   "suborder_QB-4282995370-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:05:29.712Z",
+  "eventId": "evt_1792299929712_047sdzes",
+  "createdAt": "2026-10-18T05:05:29.712Z",
+  "updatedAt": "2026-10-18T05:05:29.712Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a665",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-2712481126",
+  "orderObjectId": "6ad454ef41b22441c677337a",
+  "subOrderId": "QB-2712481126-S1",
+  "subOrderObjectId": "6ad454f641b22441c677337d",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-2712481126",
+   "order_QB-2712481126",
+   "suborder:QB-2712481126-S1",
+   "suborder_QB-2712481126-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:36:07.205Z",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "createdAt": "2026-10-18T05:36:07.224Z",
+  "updatedAt": "2026-10-18T05:36:07.224Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f0",
+  "sequence": 2,
+  "type": "suborder_packed",
+  "orderId": "QB-2712481126",
+  "orderObjectId": "6ad454ef41b22441c677337a",
+  "subOrderId": "QB-2712481126-S1",
+  "subOrderObjectId": "6ad454f641b22441c677337d",
+  "status": "PACKED",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-2712481126",
+   "order_QB-2712481126",
+   "suborder:QB-2712481126-S1",
+   "suborder_QB-2712481126-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Sub-order QB-2712481126-S1 has been packed.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-10-18T05:37:17.823Z",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "createdAt": "2026-10-18T05:37:17.824Z",
+  "updatedAt": "2026-10-18T05:37:17.824Z",
+  "__v": 0
+ },
+ {
+  "_id": "6b0ae3abb7c1cfd30f416ec3",
+  "sequence": 1,
+  "type": "seller_accepted",
+  "orderId": "QB-9936543800",
+  "orderObjectId": "6ad453d941b22441c6773242",
+  "subOrderId": "QB-9936543800-S1",
+  "subOrderObjectId": "6ad453e041b22441c6773247",
+  "status": "PROCESSING",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-9936543800",
+   "order_QB-9936543800",
+   "suborder:QB-9936543800-S1",
+   "suborder_QB-9936543800-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+   "deliveryStatus": "UNASSIGNED"
+  },
+  "occurredAt": "2026-11-28T14:22:35.915Z",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "createdAt": "2026-11-28T14:22:35.919Z",
+  "updatedAt": "2026-11-28T14:22:35.919Z",
+  "__v": 0
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416ee4",
+  "sequence": 3,
+  "type": "ready_for_pickup",
+  "orderId": "QB-2712481126",
+  "orderObjectId": "6ad454ef41b22441c677337a",
+  "subOrderId": "QB-2712481126-S1",
+  "subOrderObjectId": "6ad454f641b22441c677337d",
+  "status": "READY_FOR_PICKUP",
+  "actor": "SELLER",
+  "actorId": "6a9c2739a9693d1c9e7603da",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-2712481126",
+   "order_QB-2712481126",
+   "suborder:QB-2712481126-S1",
+   "suborder_QB-2712481126-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+   "deliveryStatus": "ASSIGNMENT_OPEN",
+   "packageDetails": {
+    "dimensions": null,
+    "weight": 500,
+    "packageCount": 1,
+    "isFragile": false,
+    "isCod": false,
+    "otpRequired": true,
+    "pickupNotes": "",
+    "pickupTiming": "2026-11-28T14:22:45.615Z",
+    "lockedAt": "2026-11-28T14:22:45.615Z"
+   }
+  },
+  "occurredAt": "2026-11-28T14:22:46.019Z",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "createdAt": "2026-11-28T14:22:46.020Z",
+  "updatedAt": "2026-11-28T14:22:46.020Z",
+  "__v": 0
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d1f",
+  "sequence": 4,
+  "type": "order_refunded",
+  "orderId": "QB-2712481126",
+  "orderObjectId": "6ad454ef41b22441c677337a",
+  "subOrderId": "QB-2712481126-S1",
+  "subOrderObjectId": "6ad454f641b22441c677337d",
+  "status": "REFUNDED",
+  "actor": "SYSTEM",
+  "recipientIds": [
+   "6a9c2739a9693d1c9e7603da"
+  ],
+  "rooms": [
+   "admin",
+   "seller:6a9c2739a9693d1c9e7603da",
+   "order:QB-2712481126",
+   "order_QB-2712481126",
+   "suborder:QB-2712481126-S1",
+   "suborder_QB-2712481126-S1",
+   "user:6a9c2739a9693d1c9e7603da"
+  ],
+  "metadata": {
+   "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+   "deliveryStatus": "CANCELLED",
+   "refundMethod": "RAZORPAY",
+   "refundId": "rfnd_U5dR27bZ2ofAtc",
+   "amount": 6398
+  },
+  "occurredAt": "2026-11-28T14:52:56.634Z",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "createdAt": "2026-11-28T14:52:56.654Z",
+  "updatedAt": "2026-11-28T14:52:56.654Z",
+  "__v": 0
+ }
+]

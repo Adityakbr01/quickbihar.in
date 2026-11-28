@@ -17,7 +17,7 @@ export const SUPPORT_EMAIL = APP_GENERAL_SUPPORT_EMAIL;
 
 // Module-Specific Vertical Configuration Interface
 export interface ModuleVerticalConfig {
-  id: "clothing" | "jewelery";
+  id: "clothing" | "jewelery" | "food";
   name: string;
   brandName: string;
   slogan: string;
@@ -31,7 +31,7 @@ export interface ModuleVerticalConfig {
 
 // Vertical Module Configs with Dedicated Support Numbers & Email Contacts
 export const MODULE_CONFIGS: Record<
-  "clothing" | "jewelery",
+  "clothing" | "jewelery" | "food",
   ModuleVerticalConfig
 > = {
   clothing: {
@@ -58,11 +58,24 @@ export const MODULE_CONFIGS: Record<
     freeShippingThreshold: 5000,
     returnPolicyDays: 30,
   },
+  food: {
+    id: "food",
+    name: "Food & Dining",
+    brandName: "QUICKBIHAR FOOD",
+    slogan: "Fresh Local Kitchens, Delivered Hot",
+    tagline: "Home-style meals, biryani, street food & treats in minutes",
+    supportEmail: "food-support@quickbihar.in",
+    supportPhone: "+91 93049 22632",
+    whatsappPhone: "+91 93049 22632",
+    freeShippingThreshold: 299,
+    returnPolicyDays: 0,
+  },
 };
 
 // Convenient Named Exports per Vertical
 export const CLOTHING_MODULE_CONFIG = MODULE_CONFIGS.clothing;
 export const JEWELERY_MODULE_CONFIG = MODULE_CONFIGS.jewelery;
+export const FOOD_MODULE_CONFIG = MODULE_CONFIGS.food;
 
 // Web Admin Dashboard
 // The mobile app does not ship an in-app admin panel — admins reach the

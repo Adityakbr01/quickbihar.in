@@ -1,5 +1,11 @@
 import { z } from "zod";
 
+const verticalFeatureSchema = z.object({
+    enabled: z.boolean().optional(),
+    mallsEnabled: z.boolean().optional(),
+    sizeChartsEnabled: z.boolean().optional(),
+});
+
 export const updateAppConfigSchema = z.object({
     store: z.object({
         storeName: z.string().optional(),
@@ -47,6 +53,11 @@ export const updateAppConfigSchema = z.object({
     }).optional(),
     marketplace: z.object({
         commissionPercent: z.coerce.number().min(0).max(100).optional(),
+    }).optional(),
+    verticalSettings: z.object({
+        CLOTHING: verticalFeatureSchema.optional(),
+        JEWELERY: verticalFeatureSchema.optional(),
+        FOOD: verticalFeatureSchema.optional(),
     }).optional(),
     delivery: z.object({
         defaultRadiusKm: z.coerce.number().min(0).optional(),

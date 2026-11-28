@@ -37,7 +37,7 @@ const ORIGIN = (
   "https://quickbihar.in"
 ).replace(/\/+$/, "");
 
-const VERTICALS = (process.env.CATALOG_VERTICALS || "CLOTHING,JEWELERY")
+const VERTICALS = (process.env.CATALOG_VERTICALS || "CLOTHING,JEWELERY,FOOD")
   .split(",")
   .map((s) => s.trim())
   .filter(Boolean);
@@ -67,7 +67,12 @@ function unwrapList(body) {
   return [];
 }
 
-function reuseOrFail(filePath, label) {
+function reuseOrFail(filePath, label, apiSucceeded = false) {
+  if (apiSucceeded && (ORIGIN.includes("localhost") || ORIGIN.includes("127.0.0.1") || process.env.ALLOW_EMPTY_CATALOG === "1")) {
+    writeFileSync(filePath, "{}\n", "utf-8");
+    console.log(`[manifest] API returned 0 ${label} for local/clean environment — wrote empty ${path.basename(filePath)}.`);
+    return true;
+  }
   if (existsSync(filePath)) {
     try {
       const existing = JSON.parse(readFileSync(filePath, "utf-8"));
@@ -98,6 +103,7 @@ async function main() {
 
   // ── Products (all verticals, merged by slug) ──────────────────────────
   const productMap = {};
+  let productsApiOk = false;
   for (const vertical of VERTICALS) {
     let items = [];
     try {
@@ -105,6 +111,7 @@ async function main() {
         `${ORIGIN}/api/v1/products/public?vertical=${encodeURIComponent(vertical)}&limit=500`
       );
       items = unwrapList(body);
+      productsApiOk = true;
     } catch (err) {
       console.warn(`[manifest] WARN: vertical ${vertical} failed: ${err?.message || err} — continuing with other verticals.`);
       continue;
@@ -133,7 +140,7 @@ async function main() {
   const prodFilePath = path.join(OUT_DIR, "products-static.json");
   const slugs = Object.keys(productMap);
   if (slugs.length === 0) {
-    reuseOrFail(prodFilePath, "products");
+    reuseOrFail(prodFilePath, "products", productsApiOk);
   } else {
     writeFileSync(prodFilePath, JSON.stringify(productMap, null, 2), "utf-8");
     console.log(`[manifest] Wrote products-static.json (${slugs.length} slugs)`);
@@ -141,8 +148,10 @@ async function main() {
 
   // ── Malls ────────────────────────────────────────────────────────────
   let malls = [];
+  let mallsApiOk = false;
   try {
     malls = unwrapList(await fetchJson(`${ORIGIN}/api/v1/malls`));
+    mallsApiOk = true;
   } catch (err) {
     console.warn(`[manifest] WARN: malls fetch failed: ${err?.message || err}.`);
   }
@@ -150,7 +159,7 @@ async function main() {
 
   const mallFilePath = path.join(OUT_DIR, "malls-static.json");
   if (malls.length === 0) {
-    reuseOrFail(mallFilePath, "malls");
+    reuseOrFail(mallFilePath, "malls", mallsApiOk);
   } else {
     const mallMap = {};
     for (const m of malls) {
@@ -177,8 +186,10 @@ async function main() {
   // Prerender discovers /category/:slug from this file. Without it, category
   // pages fall back to client-only shells (audit: thin + orphan).
   let categories = [];
+  let catsApiOk = false;
   try {
     categories = unwrapList(await fetchJson(`${ORIGIN}/api/v1/categories/public`));
+    catsApiOk = true;
   } catch (err) {
     console.warn(`[manifest] WARN: categories fetch failed: ${err?.message || err}.`);
   }
@@ -186,7 +197,7 @@ async function main() {
 
   const catFilePath = path.join(OUT_DIR, "categories-static.json");
   if (categories.length === 0) {
-    reuseOrFail(catFilePath, "categories");
+    reuseOrFail(catFilePath, "categories", catsApiOk);
   } else {
     const catMap = {};
     for (const c of categories) {

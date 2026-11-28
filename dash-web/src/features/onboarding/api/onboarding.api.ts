@@ -31,7 +31,7 @@ export interface SellerApplicationPayload {
   documents: OnboardingDocument[];
   details: {
     businessName: string;
-    sellerType: "CLOTHING" | "JEWELERY";
+    sellerType: "CLOTHING" | "JEWELERY" | "FOOD";
     gstNumber?: string;
     bankDetails?: {
       accountNumber: string;

@@ -1,0 +1,2886 @@
+[
+ {
+  "_id": "6ad4538241b22441c67730e2",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:admin",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.661Z",
+  "updatedAt": "2026-10-18T05:05:06.661Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e3",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.661Z",
+  "updatedAt": "2026-10-18T05:05:06.661Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e4",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:order:QB-2656393532",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-2656393532",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.662Z",
+  "updatedAt": "2026-10-18T05:05:06.662Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e5",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:order_QB-2656393532",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-2656393532",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.662Z",
+  "updatedAt": "2026-10-18T05:05:06.662Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e6",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:suborder:QB-2656393532-S1",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-2656393532-S1",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.662Z",
+  "updatedAt": "2026-10-18T05:05:06.662Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e7",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:suborder_QB-2656393532-S1",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-2656393532-S1",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.662Z",
+  "updatedAt": "2026-10-18T05:05:06.662Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e8",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:user:6a955e4648bd7c3cfd5c40a0",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a955e4648bd7c3cfd5c40a0",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.662Z",
+  "updatedAt": "2026-10-18T05:05:06.662Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730e9",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:06.658Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:06.662Z",
+  "updatedAt": "2026-10-18T05:05:06.662Z"
+ },
+ {
+  "_id": "6ad4538241b22441c67730ea",
+  "idempotencyKey": "evt_1792299906620_9h6x44v3:PUSH:6a955e4648bd7c3cfd5c40a0",
+  "eventId": "evt_1792299906620_9h6x44v3",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a955e4648bd7c3cfd5c40a0",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+  "payload": {
+   "eventId": "evt_1792299906620_9h6x44v3",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2656393532",
+   "subOrderId": "QB-2656393532-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:06.613Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2656393532-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:06.700Z",
+  "createdAt": "2026-10-18T05:05:06.700Z",
+  "updatedAt": "2026-10-18T05:05:07.514Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:07.512Z"
+ },
+ {
+  "_id": "6ad4538541b22441c67730fa",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:admin",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.301Z",
+  "updatedAt": "2026-10-18T05:05:09.301Z"
+ },
+ {
+  "_id": "6ad4538541b22441c67730fb",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c67730fc",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:order:QB-1711718606",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-1711718606",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c67730fd",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:order_QB-1711718606",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-1711718606",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c67730fe",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:suborder:QB-1711718606-S1",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-1711718606-S1",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c67730ff",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:suborder_QB-1711718606-S1",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-1711718606-S1",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c6773100",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:user:6a955e4648bd7c3cfd5c40a0",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a955e4648bd7c3cfd5c40a0",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c6773101",
+  "idempotencyKey": "evt_1792299909016_7782usi2:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:09.298Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:09.302Z",
+  "updatedAt": "2026-10-18T05:05:09.302Z"
+ },
+ {
+  "_id": "6ad4538541b22441c6773104",
+  "idempotencyKey": "evt_1792299909016_7782usi2:PUSH:6a955e4648bd7c3cfd5c40a0",
+  "eventId": "evt_1792299909016_7782usi2",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a955e4648bd7c3cfd5c40a0",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+  "payload": {
+   "eventId": "evt_1792299909016_7782usi2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-1711718606",
+   "subOrderId": "QB-1711718606-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:09.014Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-1711718606-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:09.403Z",
+  "createdAt": "2026-10-18T05:05:09.404Z",
+  "updatedAt": "2026-10-18T05:05:10.092Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:10.092Z"
+ },
+ {
+  "_id": "6ad4538841b22441c6773118",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:admin",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.393Z",
+  "updatedAt": "2026-10-18T05:05:12.393Z"
+ },
+ {
+  "_id": "6ad4538841b22441c6773119",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.393Z",
+  "updatedAt": "2026-10-18T05:05:12.393Z"
+ },
+ {
+  "_id": "6ad4538841b22441c677311a",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:order:QB-4049455732",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-4049455732",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.393Z",
+  "updatedAt": "2026-10-18T05:05:12.393Z"
+ },
+ {
+  "_id": "6ad4538841b22441c677311b",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:order_QB-4049455732",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-4049455732",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.393Z",
+  "updatedAt": "2026-10-18T05:05:12.393Z"
+ },
+ {
+  "_id": "6ad4538841b22441c677311c",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:suborder:QB-4049455732-S1",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-4049455732-S1",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.393Z",
+  "updatedAt": "2026-10-18T05:05:12.393Z"
+ },
+ {
+  "_id": "6ad4538841b22441c677311d",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:suborder_QB-4049455732-S1",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-4049455732-S1",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.393Z",
+  "updatedAt": "2026-10-18T05:05:12.393Z"
+ },
+ {
+  "_id": "6ad4538841b22441c677311e",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:12.391Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:12.394Z",
+  "updatedAt": "2026-10-18T05:05:12.394Z"
+ },
+ {
+  "_id": "6ad4538841b22441c6773121",
+  "idempotencyKey": "evt_1792299912212_odx5g2w4:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299912212_odx5g2w4",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+  "payload": {
+   "eventId": "evt_1792299912212_odx5g2w4",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4049455732",
+   "subOrderId": "QB-4049455732-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:12.211Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4049455732-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:12.411Z",
+  "createdAt": "2026-10-18T05:05:12.412Z",
+  "updatedAt": "2026-10-18T05:05:12.897Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:12.897Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c677313d",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:admin",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.115Z",
+  "updatedAt": "2026-10-18T05:05:15.115Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c677313e",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.116Z",
+  "updatedAt": "2026-10-18T05:05:15.116Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c677313f",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:order:QB-0198965119",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-0198965119",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.116Z",
+  "updatedAt": "2026-10-18T05:05:15.116Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c6773140",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:order_QB-0198965119",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-0198965119",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.116Z",
+  "updatedAt": "2026-10-18T05:05:15.116Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c6773141",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:suborder:QB-0198965119-S1",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-0198965119-S1",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.116Z",
+  "updatedAt": "2026-10-18T05:05:15.116Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c6773142",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:suborder_QB-0198965119-S1",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-0198965119-S1",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.116Z",
+  "updatedAt": "2026-10-18T05:05:15.116Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c6773143",
+  "idempotencyKey": "evt_1792299915103_woi361i2:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:15.114Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:15.116Z",
+  "updatedAt": "2026-10-18T05:05:15.116Z"
+ },
+ {
+  "_id": "6ad4538b41b22441c6773144",
+  "idempotencyKey": "evt_1792299915103_woi361i2:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299915103_woi361i2",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+  "payload": {
+   "eventId": "evt_1792299915103_woi361i2",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-0198965119",
+   "subOrderId": "QB-0198965119-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:15.102Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-0198965119-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:15.507Z",
+  "createdAt": "2026-10-18T05:05:15.507Z",
+  "updatedAt": "2026-10-18T05:05:15.917Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:15.917Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c6773156",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:admin",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c6773157",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c6773158",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:order:QB-4242321975",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-4242321975",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c6773159",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:order_QB-4242321975",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-4242321975",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c677315a",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:suborder:QB-4242321975-S1",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-4242321975-S1",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c677315b",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:suborder_QB-4242321975-S1",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-4242321975-S1",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c677315c",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:16.672Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:16.692Z",
+  "updatedAt": "2026-10-18T05:05:16.692Z"
+ },
+ {
+  "_id": "6ad4538c41b22441c677315d",
+  "idempotencyKey": "evt_1792299916655_exr53x1d:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299916655_exr53x1d",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+  "payload": {
+   "eventId": "evt_1792299916655_exr53x1d",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4242321975",
+   "subOrderId": "QB-4242321975-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:16.655Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4242321975-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:16.707Z",
+  "createdAt": "2026-10-18T05:05:16.707Z",
+  "updatedAt": "2026-10-18T05:05:17.038Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:17.038Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773173",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:admin",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773174",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773175",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:order:QB-7391889885",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-7391889885",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773176",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:order_QB-7391889885",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-7391889885",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773177",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:suborder:QB-7391889885-S1",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-7391889885-S1",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773178",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:suborder_QB-7391889885-S1",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-7391889885-S1",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c6773179",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:18.120Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:18.122Z",
+  "updatedAt": "2026-10-18T05:05:18.122Z"
+ },
+ {
+  "_id": "6ad4538e41b22441c677317a",
+  "idempotencyKey": "evt_1792299918113_34dxzytf:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299918113_34dxzytf",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+  "payload": {
+   "eventId": "evt_1792299918113_34dxzytf",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-7391889885",
+   "subOrderId": "QB-7391889885-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:18.110Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-7391889885-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:18.131Z",
+  "createdAt": "2026-10-18T05:05:18.132Z",
+  "updatedAt": "2026-10-18T05:05:18.498Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:18.498Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731cc",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:admin",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731cd",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731ce",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:order:QB-4282995370",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-4282995370",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731cf",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:order_QB-4282995370",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-4282995370",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731d0",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:suborder:QB-4282995370-S1",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-4282995370-S1",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731d1",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:suborder_QB-4282995370-S1",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-4282995370-S1",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731d2",
+  "idempotencyKey": "evt_1792299929712_047sdzes:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:05:29.719Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:05:29.720Z",
+  "updatedAt": "2026-10-18T05:05:29.720Z"
+ },
+ {
+  "_id": "6ad4539941b22441c67731d3",
+  "idempotencyKey": "evt_1792299929712_047sdzes:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792299929712_047sdzes",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+  "payload": {
+   "eventId": "evt_1792299929712_047sdzes",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-4282995370",
+   "subOrderId": "QB-4282995370-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:05:29.712Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-4282995370-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:05:29.731Z",
+  "createdAt": "2026-10-18T05:05:29.731Z",
+  "updatedAt": "2026-10-18T05:05:30.134Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:05:30.134Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a666",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:admin",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.268Z",
+  "updatedAt": "2026-10-18T05:36:07.268Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a667",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.269Z",
+  "updatedAt": "2026-10-18T05:36:07.269Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a668",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:order:QB-2712481126",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-2712481126",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.270Z",
+  "updatedAt": "2026-10-18T05:36:07.270Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a669",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:order_QB-2712481126",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-2712481126",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.270Z",
+  "updatedAt": "2026-10-18T05:36:07.270Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a66a",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:suborder:QB-2712481126-S1",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.270Z",
+  "updatedAt": "2026-10-18T05:36:07.270Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a66b",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:suborder_QB-2712481126-S1",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.270Z",
+  "updatedAt": "2026-10-18T05:36:07.270Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a66c",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:36:07.253Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:36:07.270Z",
+  "updatedAt": "2026-10-18T05:36:07.270Z"
+ },
+ {
+  "_id": "6ad45ac7df2c77ec7d54a66d",
+  "idempotencyKey": "evt_1792301767221_dojl8r13:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792301767221_dojl8r13",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+  "payload": {
+   "eventId": "evt_1792301767221_dojl8r13",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:36:07.205Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-2712481126-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:36:07.344Z",
+  "createdAt": "2026-10-18T05:36:07.351Z",
+  "updatedAt": "2026-10-18T05:36:08.707Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:36:08.705Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f1",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:admin",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f2",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f3",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:order:QB-2712481126",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-2712481126",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f4",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:order_QB-2712481126",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-2712481126",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f5",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:suborder:QB-2712481126-S1",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f6",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:suborder_QB-2712481126-S1",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f7",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-10-18T05:37:17.831Z",
+  "__v": 0,
+  "createdAt": "2026-10-18T05:37:17.834Z",
+  "updatedAt": "2026-10-18T05:37:17.834Z"
+ },
+ {
+  "_id": "6ad45b0ddf2c77ec7d54a6f8",
+  "idempotencyKey": "evt_1792301837823_mcbazt3y:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1792301837823_mcbazt3y",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Sub-order QB-2712481126-S1 has been packed.",
+  "payload": {
+   "eventId": "evt_1792301837823_mcbazt3y",
+   "sequence": 2,
+   "type": "suborder_packed",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "PACKED",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-10-18T05:37:17.823Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 has been packed.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-10-18T05:37:17.895Z",
+  "createdAt": "2026-10-18T05:37:17.897Z",
+  "updatedAt": "2026-10-18T05:37:18.541Z",
+  "__v": 0,
+  "sentAt": "2026-10-18T05:37:18.541Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ec6",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:admin",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.039Z",
+  "updatedAt": "2026-11-28T14:22:36.039Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ec7",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.040Z",
+  "updatedAt": "2026-11-28T14:22:36.040Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ec8",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:order:QB-9936543800",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-9936543800",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.040Z",
+  "updatedAt": "2026-11-28T14:22:36.040Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ec9",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:order_QB-9936543800",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-9936543800",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.040Z",
+  "updatedAt": "2026-11-28T14:22:36.040Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416eca",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:suborder:QB-9936543800-S1",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-9936543800-S1",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.040Z",
+  "updatedAt": "2026-11-28T14:22:36.040Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ecb",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:suborder_QB-9936543800-S1",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-9936543800-S1",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.040Z",
+  "updatedAt": "2026-11-28T14:22:36.040Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ecc",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:36.034Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:36.040Z",
+  "updatedAt": "2026-11-28T14:22:36.040Z"
+ },
+ {
+  "_id": "6b0ae3acb7c1cfd30f416ecd",
+  "idempotencyKey": "evt_1795875755919_2cula8k5:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795875755919_2cula8k5",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+  "payload": {
+   "eventId": "evt_1795875755919_2cula8k5",
+   "sequence": 1,
+   "type": "seller_accepted",
+   "orderId": "QB-9936543800",
+   "subOrderId": "QB-9936543800-S1",
+   "status": "PROCESSING",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:35.915Z",
+   "metadata": {
+    "message": "Seller accepted and started processing sub-order QB-9936543800-S1.",
+    "deliveryStatus": "UNASSIGNED"
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-11-28T14:22:36.277Z",
+  "createdAt": "2026-11-28T14:22:36.278Z",
+  "updatedAt": "2026-11-28T14:22:37.819Z",
+  "__v": 0,
+  "sentAt": "2026-11-28T14:22:37.819Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416ee5",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:admin",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.191Z",
+  "updatedAt": "2026-11-28T14:22:46.191Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416ee6",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.192Z",
+  "updatedAt": "2026-11-28T14:22:46.192Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416ee7",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:order:QB-2712481126",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-2712481126",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.192Z",
+  "updatedAt": "2026-11-28T14:22:46.192Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416ee8",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:order_QB-2712481126",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-2712481126",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.192Z",
+  "updatedAt": "2026-11-28T14:22:46.192Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416ee9",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:suborder:QB-2712481126-S1",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.192Z",
+  "updatedAt": "2026-11-28T14:22:46.192Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416eea",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:suborder_QB-2712481126-S1",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.192Z",
+  "updatedAt": "2026-11-28T14:22:46.192Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416eeb",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:22:46.191Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:22:46.192Z",
+  "updatedAt": "2026-11-28T14:22:46.192Z"
+ },
+ {
+  "_id": "6b0ae3b6b7c1cfd30f416eec",
+  "idempotencyKey": "evt_1795875766019_qjo72oi5:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795875766019_qjo72oi5",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+  "payload": {
+   "eventId": "evt_1795875766019_qjo72oi5",
+   "sequence": 3,
+   "type": "ready_for_pickup",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "READY_FOR_PICKUP",
+   "actor": "SELLER",
+   "actorId": "6a9c2739a9693d1c9e7603da",
+   "timestamp": "2026-11-28T14:22:46.019Z",
+   "metadata": {
+    "message": "Sub-order QB-2712481126-S1 is ready for pickup. Searching for nearby riders.",
+    "deliveryStatus": "ASSIGNMENT_OPEN",
+    "packageDetails": {
+     "dimensions": null,
+     "weight": 500,
+     "packageCount": 1,
+     "isFragile": false,
+     "isCod": false,
+     "otpRequired": true,
+     "pickupNotes": "",
+     "pickupTiming": "2026-11-28T14:22:45.615Z",
+     "lockedAt": "2026-11-28T14:22:45.615Z"
+    }
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-11-28T14:22:46.388Z",
+  "createdAt": "2026-11-28T14:22:46.389Z",
+  "updatedAt": "2026-11-28T14:22:47.130Z",
+  "__v": 0,
+  "sentAt": "2026-11-28T14:22:47.129Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d20",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:admin",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "admin",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.702Z",
+  "updatedAt": "2026-11-28T14:52:56.702Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d21",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:seller:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "seller:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.703Z",
+  "updatedAt": "2026-11-28T14:52:56.703Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d22",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:order:QB-2712481126",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order:QB-2712481126",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.703Z",
+  "updatedAt": "2026-11-28T14:52:56.703Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d23",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:order_QB-2712481126",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "order_QB-2712481126",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.703Z",
+  "updatedAt": "2026-11-28T14:52:56.703Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d24",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:suborder:QB-2712481126-S1",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder:QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.703Z",
+  "updatedAt": "2026-11-28T14:52:56.703Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d25",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:suborder_QB-2712481126-S1",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "suborder_QB-2712481126-S1",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.703Z",
+  "updatedAt": "2026-11-28T14:52:56.703Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d26",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:SOCKET:user:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "SOCKET",
+  "status": "SENT",
+  "room": "user:6a9c2739a9693d1c9e7603da",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "sentAt": "2026-11-28T14:52:56.682Z",
+  "__v": 0,
+  "createdAt": "2026-11-28T14:52:56.703Z",
+  "updatedAt": "2026-11-28T14:52:56.703Z"
+ },
+ {
+  "_id": "6b0aeac8d787761f41e28d27",
+  "idempotencyKey": "evt_1795877576652_eg3q189o:PUSH:6a9c2739a9693d1c9e7603da",
+  "eventId": "evt_1795877576652_eg3q189o",
+  "channel": "PUSH",
+  "status": "SENT",
+  "recipientId": "6a9c2739a9693d1c9e7603da",
+  "title": "Order update",
+  "body": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+  "payload": {
+   "eventId": "evt_1795877576652_eg3q189o",
+   "sequence": 4,
+   "type": "order_refunded",
+   "orderId": "QB-2712481126",
+   "subOrderId": "QB-2712481126-S1",
+   "status": "REFUNDED",
+   "actor": "SYSTEM",
+   "timestamp": "2026-11-28T14:52:56.634Z",
+   "metadata": {
+    "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+    "deliveryStatus": "CANCELLED",
+    "refundMethod": "RAZORPAY",
+    "refundId": "rfnd_U5dR27bZ2ofAtc",
+    "amount": 6398
+   }
+  },
+  "attempts": 1,
+  "nextAttemptAt": "2026-11-28T14:52:56.757Z",
+  "createdAt": "2026-11-28T14:52:56.761Z",
+  "updatedAt": "2026-11-28T14:52:57.536Z",
+  "__v": 0,
+  "sentAt": "2026-11-28T14:52:57.535Z"
+ }
+]

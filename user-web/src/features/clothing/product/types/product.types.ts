@@ -91,16 +91,40 @@ export interface IProduct {
   gstPercentage: number;
 
   images: IProductImage[];
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
+  foodDetails?: {
+    dietaryType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
+    spiceLevel?: "NONE" | "MILD" | "MEDIUM" | "SPICY";
+    prepTimeMinutes?: number;
+    servingSize?: string;
+    calories?: number;
+    allergens?: string[];
+    isPerishable?: boolean;
+  };
   sellerId: string | { _id: string; fullName?: string; email?: string; phone?: string; businessName?: string };
   storeId?: string | {
     _id: string;
     name: string;
-    address?: string;
+    type?: string;
+    address?: string | { line1?: string; city?: string; state?: string; pincode?: string };
     city?: string;
     state?: string;
     contactNumber?: string;
     rating?: number;
+    isOpen?: boolean;
+    logoUrl?: string;
+    deliveryRadiusKm?: number;
     logo?: { url: string };
+    foodConfig?: {
+      cuisines?: string[];
+      avgPrepTimeMinutes?: number;
+      minOrderAmount?: number;
+      isPureVeg?: boolean;
+      packagingFee?: number;
+      openingTime?: string;
+      closingTime?: string;
+      fssaiNumber?: string;
+    };
   };
   variants: IVariant[];
   totalStock: number;

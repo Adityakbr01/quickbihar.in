@@ -4,24 +4,37 @@ import { cn } from "@/lib/utils";
 interface CatalogVerticalTabsProps {
   value: CatalogVertical;
   onChange: (next: CatalogVertical) => void;
-  /** Lock tabs when editing (vertical is fixed after creation). */
+  /** Lock tabs when editing or scoped to a single-vertical seller. */
   disabled?: boolean;
+  /** Limit selectable tabs (e.g. when a vertical is toggled off globally). */
+  allowedVerticals?: CatalogVertical[];
+  disabledHint?: string;
 }
 
 /**
  * Catalog picker for product forms — one tab per vertical.
  * Shared by the admin + seller dialogs so both stay in sync.
  */
-export function CatalogVerticalTabs({ value, onChange, disabled }: CatalogVerticalTabsProps) {
+export function CatalogVerticalTabs({
+  value,
+  onChange,
+  disabled,
+  allowedVerticals,
+  disabledHint = "Catalog is fixed for existing products.",
+}: CatalogVerticalTabsProps) {
+  const tabs = allowedVerticals?.length
+    ? CATALOG_VERTICALS.filter((tab) => allowedVerticals.includes(tab.value) || tab.value === value)
+    : CATALOG_VERTICALS;
+
   return (
     <div>
       <div
         role="tablist"
         aria-label="Product catalog"
         className="grid gap-1 rounded-lg border border-border bg-muted p-1"
-        style={{ gridTemplateColumns: `repeat(${CATALOG_VERTICALS.length}, minmax(0, 1fr))` }}
+        style={{ gridTemplateColumns: `repeat(${Math.max(tabs.length, 1)}, minmax(0, 1fr))` }}
       >
-        {CATALOG_VERTICALS.map((tab) => {
+        {tabs.map((tab) => {
           const active = tab.value === value;
           return (
             <button
@@ -46,9 +59,7 @@ export function CatalogVerticalTabs({ value, onChange, disabled }: CatalogVertic
         })}
       </div>
       {disabled && (
-        <p className="mt-1 text-xs text-muted-foreground">
-          Catalog is fixed for existing products.
-        </p>
+        <p className="mt-1 text-xs text-muted-foreground">{disabledHint}</p>
       )}
     </div>
   );

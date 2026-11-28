@@ -55,17 +55,27 @@ import {
 } from "./SellerHelpers";
 import { CatalogVerticalTabs } from "@/features/catalog/components/CatalogVerticalTabs";
 import {
+  CATALOG_VERTICALS,
+  FOOD_DIETARY_TYPES,
+  FOOD_SPICE_LEVELS,
   JEWELERY_PURITIES,
   toCatalogVertical,
+  verticalLabel,
   type CatalogVertical,
 } from "@/features/catalog/lib/catalogVerticals";
+import {
+  resolveVerticalCapabilities,
+  resolveVerticalFeatureSetting,
+} from "@/features/catalog/lib/verticalCapabilities";
 
 type SellerCategoryOption = { _id: string; title: string; slug?: string; isActive?: boolean };
 
 export function SellerProductsPanel({
   initialApprovalStatus,
+  sellerVertical,
 }: {
   initialApprovalStatus?: SellerQueryParams["approvalStatus"];
+  sellerVertical?: CatalogVertical;
 }) {
   const [params, setParams] = useState<SellerQueryParams>({ page: 1, limit: 10 });
   const confirm = useConfirm();
@@ -101,6 +111,7 @@ export function SellerProductsPanel({
         <ProductDialog
           categories={assignedCategoryOptions}
           store={storeQuery.data?.store}
+          sellerVertical={sellerVertical}
           appConfig={appConfigQuery.data}
           sizeCharts={sizeChartsQuery.data?.data || []}
           refundPolicies={refundPoliciesQuery.data || []}
@@ -142,6 +153,7 @@ export function SellerProductsPanel({
               product={product}
               categories={assignedCategoryOptions}
               store={storeQuery.data?.store}
+              sellerVertical={sellerVertical}
               appConfig={appConfigQuery.data}
               sizeCharts={sizeChartsQuery.data?.data || []}
               refundPolicies={refundPoliciesQuery.data || []}
@@ -188,6 +200,7 @@ function ProductDialog({
   product,
   categories,
   store,
+  sellerVertical,
   appConfig,
   sizeCharts,
   refundPolicies,
@@ -198,6 +211,7 @@ function ProductDialog({
   product?: SellerProduct;
   categories: SellerCategoryOption[];
   store?: SellerStoreResponse["store"];
+  sellerVertical?: CatalogVertical;
   appConfig?: SellerMarketplaceConfig;
   sizeCharts: SellerSizeChart[];
   refundPolicies: SellerPolicy[];
@@ -264,11 +278,33 @@ function ProductDialog({
       ? product.category
       : categoryOptions[0]?.title || "";
 
+  const lockedVertical = sellerVertical || (store?.type ? toCatalogVertical(store.type) : undefined);
   const [category, setCategory] = useState(initialCategory);
   const [subCategory, setSubCategory] = useState(product?.subCategory || "");
   const [gender, setGender] = useState(product?.gender || "");
   const [vertical, setVertical] = useState<CatalogVertical>(
-    toCatalogVertical((product as any)?.vertical),
+    toCatalogVertical((product as any)?.vertical || lockedVertical),
+  );
+  const [foodDietaryType, setFoodDietaryType] = useState<"VEG" | "NON_VEG" | "EGG" | "VEGAN">(
+    product?.foodDetails?.dietaryType || "VEG",
+  );
+  const [foodSpiceLevel, setFoodSpiceLevel] = useState<"NONE" | "MILD" | "MEDIUM" | "SPICY">(
+    product?.foodDetails?.spiceLevel || "NONE",
+  );
+  const [foodIsPerishable, setFoodIsPerishable] = useState<boolean>(
+    product?.foodDetails?.isPerishable ?? true,
+  );
+  const verticalSettings = appConfig?.verticalSettings;
+  const verticalCaps = useMemo(
+    () => resolveVerticalCapabilities(vertical, verticalSettings),
+    [vertical, verticalSettings],
+  );
+  const enabledVerticals = useMemo(
+    () =>
+      CATALOG_VERTICALS.map((item) => item.value).filter(
+        (item) => resolveVerticalFeatureSetting(item, verticalSettings).enabled,
+      ),
+    [verticalSettings],
   );
   const categoryBlocked = !categoryOptions.length;
 
@@ -322,7 +358,10 @@ function ProductDialog({
     setCategory(product?.category || categoryOptions[0]?.title || "");
     setSubCategory(product?.subCategory || "");
     setGender(product?.gender || "");
-    setVertical(toCatalogVertical((product as any)?.vertical));
+    setVertical(toCatalogVertical((product as any)?.vertical || lockedVertical));
+    setFoodDietaryType(product?.foodDetails?.dietaryType || "VEG");
+    setFoodSpiceLevel(product?.foodDetails?.spiceLevel || "NONE");
+    setFoodIsPerishable(product?.foodDetails?.isPerishable ?? true);
     setExistingImages(product?.images || []);
     setNewImages([]);
     setImageError("");
@@ -402,8 +441,22 @@ function ProductDialog({
         brand: text(form, "brand") || undefined,
         category: category,
         subCategory: subCategory || undefined,
-        gender: gender || undefined,
+        gender: verticalCaps.productSections.clothingDetails ? gender || undefined : undefined,
         vertical,
+        foodDetails:
+          vertical === "FOOD"
+            ? {
+                dietaryType: foodDietaryType,
+                spiceLevel: foodSpiceLevel,
+                prepTimeMinutes: numberValue(form, "foodPrepTimeMinutes") || undefined,
+                servingSize: text(form, "foodServingSize") || undefined,
+                calories: numberValue(form, "foodCalories") || undefined,
+                allergens: list(text(form, "foodAllergens")),
+                isPerishable: foodIsPerishable,
+                shelfLifeHours: numberValue(form, "foodShelfLifeHours") || undefined,
+                fssaiLicenseNo: text(form, "foodFssaiLicenseNo") || undefined,
+              }
+            : undefined,
         jeweleryDetails:
           vertical === "JEWELERY"
             ? {
@@ -424,7 +477,7 @@ function ProductDialog({
         originalPrice: oPrice,
         isGstApplicable: form.get("isGstApplicable") === "on",
         gstPercentage: numberValue(form, "gstPercentage") || 0,
-        sizeChartId: sizeChartId || undefined,
+        sizeChartId: verticalCaps.productSections.sizeChart ? sizeChartId || undefined : undefined,
         description: text(form, "description") || undefined,
         shortDescription: text(form, "shortDescription") || undefined,
         variants: variants.map((variant) => ({
@@ -433,15 +486,19 @@ function ProductDialog({
           price:
             variant.price === undefined || variant.price === null ? undefined : Number(variant.price),
         })),
-        details: {
-          sku: text(form, "baseSku") || undefined,
-          fit: text(form, "fit") || undefined,
-          pattern: text(form, "pattern") || undefined,
-          material: text(form, "material") || undefined,
-          collar: text(form, "collar") || undefined,
-          sleeve: text(form, "sleeve") || undefined,
-          washCare: text(form, "washCare") || undefined,
-        },
+        details: verticalCaps.productSections.clothingDetails
+          ? {
+              sku: text(form, "baseSku") || undefined,
+              fit: text(form, "fit") || undefined,
+              pattern: text(form, "pattern") || undefined,
+              material: text(form, "material") || undefined,
+              collar: text(form, "collar") || undefined,
+              sleeve: text(form, "sleeve") || undefined,
+              washCare: text(form, "washCare") || undefined,
+            }
+          : {
+              sku: text(form, "baseSku") || undefined,
+            },
         tags: list(text(form, "tags")),
         seo: {
           metaTitle: text(form, "metaTitle") || undefined,
@@ -484,7 +541,13 @@ function ProductDialog({
           <CatalogVerticalTabs
             value={vertical}
             onChange={changeVertical}
-            disabled={Boolean(product)}
+            disabled={Boolean(product) || Boolean(lockedVertical)}
+            allowedVerticals={enabledVerticals}
+            disabledHint={
+              product
+                ? "Catalog is fixed for existing products."
+                : `Catalog is locked to your ${verticalLabel(vertical)} store.`
+            }
           />
           {categoryBlocked && (
             <div className="rounded-lg border border-amber-400/30 bg-amber-500/10 px-3 py-2 text-sm text-amber-100">
@@ -534,22 +597,24 @@ function ProductDialog({
                 ))}
               </select>
             </label>
-            <label className={labelClass}>
-              Gender
-              <span className="text-[10px] normal-case text-muted-foreground">Optional</span>
-              <select
-                name="gender"
-                value={gender}
-                onChange={(e) => setGender(e.target.value)}
-                className={selectClass}
-              >
-                <option value="">Select Gender</option>
-                <option value="Men">Men</option>
-                <option value="Women">Women</option>
-                <option value="Kids">Kids</option>
-                <option value="Unisex">Unisex</option>
-              </select>
-            </label>
+            {verticalCaps.productSections.clothingDetails && (
+              <label className={labelClass}>
+                Gender
+                <span className="text-[10px] normal-case text-muted-foreground">Optional</span>
+                <select
+                  name="gender"
+                  value={gender}
+                  onChange={(e) => setGender(e.target.value)}
+                  className={selectClass}
+                >
+                  <option value="">Select Gender</option>
+                  <option value="Men">Men</option>
+                  <option value="Women">Women</option>
+                  <option value="Kids">Kids</option>
+                  <option value="Unisex">Unisex</option>
+                </select>
+              </label>
+            )}
             <div className="grid gap-3 md:grid-cols-2 md:col-span-2">
               <label className={labelClass}>
                 <span className="flex items-center gap-2">
@@ -752,7 +817,7 @@ function ProductDialog({
 
           <SellerVariantEditor variants={variants} onChange={setVariants} />
 
-          {vertical === "CLOTHING" && (
+          {verticalCaps.productSections.sizeChart && (
             <section className="grid gap-3 rounded-lg border border-border bg-muted p-3">
               <div className="text-sm font-medium text-foreground">Size Chart</div>
             <select
@@ -776,7 +841,7 @@ function ProductDialog({
           </section>
           )}
 
-          {vertical === "JEWELERY" && (
+          {verticalCaps.productSections.jeweleryDetails && (
             <section className="grid gap-3 rounded-lg border border-border bg-muted p-3">
               <div className="text-sm font-medium text-foreground">Jewelry Details</div>
               <div className="text-xs text-muted-foreground">
@@ -868,6 +933,92 @@ function ProductDialog({
                     defaultChecked={Boolean(product?.jeweleryDetails?.hallmark)}
                   />
                   Hallmarked
+                </label>
+              </div>
+            </section>
+          )}
+
+          {verticalCaps.productSections.foodDetails && (
+            <section className="grid gap-3 rounded-lg border border-border bg-muted p-3">
+              <div className="text-sm font-medium text-foreground">Food &amp; Kitchen Details</div>
+              <div className="grid gap-3 md:grid-cols-3">
+                <label className={labelClass}>
+                  Dietary Type
+                  <span className="text-[10px] normal-case text-red-700 dark:text-red-300">Required</span>
+                  <select
+                    value={foodDietaryType}
+                    onChange={(e) => setFoodDietaryType(e.target.value as typeof foodDietaryType)}
+                    required
+                    className={selectClass}
+                  >
+                    {FOOD_DIETARY_TYPES.map((item) => (
+                      <option key={item.value} value={item.value}>
+                        {item.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className={labelClass}>
+                  Spice Level
+                  <span className="text-[10px] normal-case text-muted-foreground">Optional</span>
+                  <select
+                    value={foodSpiceLevel}
+                    onChange={(e) => setFoodSpiceLevel(e.target.value as typeof foodSpiceLevel)}
+                    className={selectClass}
+                  >
+                    {FOOD_SPICE_LEVELS.map((item) => (
+                      <option key={item.value} value={item.value}>
+                        {item.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <Field
+                  name="foodPrepTimeMinutes"
+                  label="Prep Time (mins)"
+                  type="number"
+                  defaultValue={product?.foodDetails?.prepTimeMinutes ?? ""}
+                  optional
+                />
+                <Field
+                  name="foodServingSize"
+                  label="Serving Size"
+                  defaultValue={product?.foodDetails?.servingSize}
+                  optional
+                />
+                <Field
+                  name="foodCalories"
+                  label="Calories (kcal)"
+                  type="number"
+                  defaultValue={product?.foodDetails?.calories ?? ""}
+                  optional
+                />
+                <Field
+                  name="foodShelfLifeHours"
+                  label="Shelf Life (hours)"
+                  type="number"
+                  defaultValue={product?.foodDetails?.shelfLifeHours ?? ""}
+                  optional
+                />
+                <Field
+                  name="foodAllergens"
+                  label="Allergens (CSV)"
+                  defaultValue={(product?.foodDetails?.allergens || []).join(", ")}
+                  optional
+                />
+                <Field
+                  name="foodFssaiLicenseNo"
+                  label="FSSAI License No."
+                  defaultValue={product?.foodDetails?.fssaiLicenseNo}
+                  optional
+                />
+                <label className="flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground self-end">
+                  <input
+                    type="checkbox"
+                    checked={foodIsPerishable}
+                    onChange={(e) => setFoodIsPerishable(e.target.checked)}
+                  />
+                  Perishable Item
                 </label>
               </div>
             </section>
@@ -997,17 +1148,19 @@ function ProductDialog({
               />
             </div>
           </section>
-          <section className="grid gap-3 rounded-lg border border-border bg-muted p-3">
-            <div className="text-sm font-medium text-foreground">Specifications</div>
-            <div className="grid gap-3 md:grid-cols-3">
-              <Field name="fit" label="Fit" defaultValue={product?.details?.fit} optional />
-              <Field name="pattern" label="Pattern" defaultValue={product?.details?.pattern} optional />
-              <Field name="material" label="Material" defaultValue={product?.details?.material} optional />
-              <Field name="collar" label="Collar" defaultValue={product?.details?.collar} optional />
-              <Field name="sleeve" label="Sleeve" defaultValue={product?.details?.sleeve} optional />
-              <Field name="washCare" label="Wash Care" defaultValue={product?.details?.washCare} optional />
-            </div>
-          </section>
+          {verticalCaps.productSections.clothingDetails && (
+            <section className="grid gap-3 rounded-lg border border-border bg-muted p-3">
+              <div className="text-sm font-medium text-foreground">Specifications</div>
+              <div className="grid gap-3 md:grid-cols-3">
+                <Field name="fit" label="Fit" defaultValue={product?.details?.fit} optional />
+                <Field name="pattern" label="Pattern" defaultValue={product?.details?.pattern} optional />
+                <Field name="material" label="Material" defaultValue={product?.details?.material} optional />
+                <Field name="collar" label="Collar" defaultValue={product?.details?.collar} optional />
+                <Field name="sleeve" label="Sleeve" defaultValue={product?.details?.sleeve} optional />
+                <Field name="washCare" label="Wash Care" defaultValue={product?.details?.washCare} optional />
+              </div>
+            </section>
+          )}
           <DialogFooter className="border-border bg-muted gap-2">
             <Button
               type="button"

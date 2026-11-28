@@ -1,0 +1,1192 @@
+[
+ {
+  "_id": "6abd3abfb54fac87ef9a0341",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2bb2d4e39dc14563db9",
+    "title": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket",
+    "sku": "KURTA-IVR-44",
+    "size": "44 (XL)",
+    "color": "Ivory & Maroon",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_silk_kurta_1789051575955_jSoUrFA9A.jpg",
+    "quantity": 1,
+    "price": 2199,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 2199,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 2199,
+  "mrpTotal": 4299,
+  "productDiscount": 2100,
+  "discountAmount": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 20,
+  "platformCommissionTotal": 329.85,
+  "riderPayoutEstimateTotal": 40,
+  "appGrossRevenue": 349.85,
+  "appNetAfterRiderEstimate": 309.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-09-30T16:37:19.676Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 0,
+   "dynamicDeliverySurcharge": 20,
+   "platformCommissionTotal": 329.85,
+   "riderPayoutEstimateTotal": 40,
+   "appGrossRevenue": 349.85,
+   "appNetAfterRiderEstimate": 309.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 2199,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 0,
+     "customerDynamicSurchargeShare": 20,
+     "platformCommission": 329.85,
+     "commissionPercent": 15,
+     "sellerNet": 1869.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 40,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 20
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": true
+     },
+     "appGrossRevenue": 349.85,
+     "appNetAfterRider": 309.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 2219,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PENDING_PAYMENT",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_TiJhDN2TzdXsrw"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-2398558265",
+  "createdAt": "2026-09-30T16:37:19.862Z",
+  "updatedAt": "2026-09-30T16:37:19.862Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad395818bb54985515eb42f",
+  "userId": "6a955e4648bd7c3cfd5c40a0",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-M",
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 899,
+  "mrpTotal": 1599,
+  "productDiscount": 700,
+  "discountAmount": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 134.85,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 174.85,
+  "appNetAfterRiderEstimate": 154.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T15:34:25.154Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 40,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 134.85,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 174.85,
+   "appNetAfterRiderEstimate": 154.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 899,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 40,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 134.85,
+     "commissionPercent": 15,
+     "sellerNet": 764.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 174.85,
+     "appNetAfterRider": 154.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 939,
+  "shippingAddress": {
+   "fullName": "Aditya Test",
+   "phone": "9876543210",
+   "street": "Station Road Dumraon",
+   "city": "Dumraon",
+   "state": "Bihar",
+   "pincode": "802133",
+   "latitude": 25.584013,
+   "longitude": 84.151218
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_Tp1hoarTcEkicF",
+   "razorpayPaymentId": "pay_live_smoke_1792251265747"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-2656393532",
+  "createdAt": "2026-10-17T15:34:25.641Z",
+  "updatedAt": "2026-10-18T05:05:06.592Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad3990b8bb54985515eb43b",
+  "userId": "6a955e4648bd7c3cfd5c40a0",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-M",
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 899,
+  "mrpTotal": 1599,
+  "productDiscount": 700,
+  "discountAmount": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 134.85,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 174.85,
+  "appNetAfterRiderEstimate": 154.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T15:49:30.263Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 40,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 134.85,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 174.85,
+   "appNetAfterRiderEstimate": 154.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 899,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 40,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 134.85,
+     "commissionPercent": 15,
+     "sellerNet": 764.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 174.85,
+     "appNetAfterRider": 154.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 939,
+  "shippingAddress": {
+   "fullName": "Aditya Industry Reaudit",
+   "phone": "9876543210",
+   "street": "Station Road Dumraon",
+   "city": "Dumraon",
+   "state": "Bihar",
+   "pincode": "802133",
+   "latitude": 25.584013,
+   "longitude": 84.151218
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_Tp1xl1YVcvipHW",
+   "razorpayPaymentId": "pay_reaudit_1792252172149"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-1711718606",
+  "createdAt": "2026-10-17T15:49:31.174Z",
+  "updatedAt": "2026-10-18T05:05:08.906Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad3a1c4c5f693c371b3b248",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2bb2d4e39dc14563db9",
+    "title": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket",
+    "sku": "KURTA-IVR-44",
+    "size": "44 (XL)",
+    "color": "Ivory & Maroon",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_silk_kurta_1789051575955_jSoUrFA9A.jpg",
+    "quantity": 1,
+    "price": 2199,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 2199,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 2199,
+  "mrpTotal": 4299,
+  "productDiscount": 2100,
+  "discountAmount": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 329.85,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 329.85,
+  "appNetAfterRiderEstimate": 309.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T16:26:44.922Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 0,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 329.85,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 329.85,
+   "appNetAfterRiderEstimate": 309.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 2199,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 0,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 329.85,
+     "commissionPercent": 15,
+     "sellerNet": 1869.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 329.85,
+     "appNetAfterRider": 309.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 2199,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "COD"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-4049455732",
+  "createdAt": "2026-10-17T16:26:44.954Z",
+  "updatedAt": "2026-10-18T05:05:12.100Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad3a1dcc5f693c371b3b26e",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-S",
+    "size": "38 (S)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 899,
+  "mrpTotal": 1599,
+  "productDiscount": 700,
+  "discountAmount": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 134.85,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 174.85,
+  "appNetAfterRiderEstimate": 154.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T16:27:08.001Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 40,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 134.85,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 174.85,
+   "appNetAfterRiderEstimate": 154.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 899,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 40,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 134.85,
+     "commissionPercent": 15,
+     "sellerNet": 764.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 174.85,
+     "appNetAfterRider": 154.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 939,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_Tp2bUjFuzAm8ta",
+   "razorpayPaymentId": "pay_Tp2bd5VodVMSHH",
+   "razorpaySignature": "71cd8c2c64b4b216e909756dc8b745286be5e3f41fff8d40366d736a9987d1a8"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-4282995370",
+  "createdAt": "2026-10-17T16:27:08.302Z",
+  "updatedAt": "2026-10-18T05:05:29.697Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad3a338c5f693c371b3b2bd",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-XL",
+    "size": "44 (XL)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 899,
+  "mrpTotal": 1599,
+  "productDiscount": 700,
+  "discountAmount": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 20,
+  "platformCommissionTotal": 134.85,
+  "riderPayoutEstimateTotal": 40,
+  "appGrossRevenue": 194.85,
+  "appNetAfterRiderEstimate": 154.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T16:32:55.930Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 40,
+   "dynamicDeliverySurcharge": 20,
+   "platformCommissionTotal": 134.85,
+   "riderPayoutEstimateTotal": 40,
+   "appGrossRevenue": 194.85,
+   "appNetAfterRiderEstimate": 154.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 899,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 40,
+     "customerDynamicSurchargeShare": 20,
+     "platformCommission": 134.85,
+     "commissionPercent": 15,
+     "sellerNet": 764.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 40,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 20
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": true
+     },
+     "appGrossRevenue": 194.85,
+     "appNetAfterRider": 154.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 959,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PENDING_PAYMENT",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_Tp2hcU5V14bLmz"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-7761602387",
+  "createdAt": "2026-10-17T16:32:56.161Z",
+  "updatedAt": "2026-10-17T16:32:56.161Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad3abfb146760993239c171",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-XL",
+    "size": "44 (XL)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 2,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 1798,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   }
+  ],
+  "totalAmount": 1798,
+  "mrpTotal": 3198,
+  "productDiscount": 1400,
+  "discountAmount": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 20,
+  "platformCommissionTotal": 269.7,
+  "riderPayoutEstimateTotal": 40,
+  "appGrossRevenue": 289.7,
+  "appNetAfterRiderEstimate": 249.7,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T17:10:19.794Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 0,
+   "dynamicDeliverySurcharge": 20,
+   "platformCommissionTotal": 269.7,
+   "riderPayoutEstimateTotal": 40,
+   "appGrossRevenue": 289.7,
+   "appNetAfterRiderEstimate": 249.7,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 1798,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 0,
+     "customerDynamicSurchargeShare": 20,
+     "platformCommission": 269.7,
+     "commissionPercent": 15,
+     "sellerNet": 1528.3,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 40,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 20
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": true
+     },
+     "appGrossRevenue": 289.7,
+     "appNetAfterRider": 249.7
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 1818,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "COD"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-0198965119",
+  "createdAt": "2026-10-17T17:10:19.916Z",
+  "updatedAt": "2026-10-18T05:05:14.991Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad3ad90146760993239c212",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-S",
+    "size": "38 (S)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183
+   },
+   {
+    "productId": "6acefd3d222f73bdb90d8e12",
+    "title": "Beige Graphic-Print Streetwear T-Shirt",
+    "sku": "ADI-MEN-KPSYC-S",
+    "size": "S",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/tee_mustard_1791950140523_CYSJMTR2Q.jpg",
+    "quantity": 1,
+    "price": 599,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 599,
+    "settlementStatus": "PENDING"
+   }
+  ],
+  "totalAmount": 1498,
+  "mrpTotal": 2798,
+  "productDiscount": 1300,
+  "discountAmount": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 20,
+  "platformCommissionTotal": 224.7,
+  "riderPayoutEstimateTotal": 40,
+  "appGrossRevenue": 244.7,
+  "appNetAfterRiderEstimate": 204.7,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-17T17:17:04.042Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 0,
+   "dynamicDeliverySurcharge": 20,
+   "platformCommissionTotal": 224.7,
+   "riderPayoutEstimateTotal": 40,
+   "appGrossRevenue": 244.7,
+   "appNetAfterRiderEstimate": 204.7,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 1498,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 0,
+     "customerDynamicSurchargeShare": 20,
+     "platformCommission": 224.7,
+     "commissionPercent": 15,
+     "sellerNet": 1273.3,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 40,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 20
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": true
+     },
+     "appGrossRevenue": 244.7,
+     "appNetAfterRider": 204.7
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 1518,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_Tp3SEwueZK3Ku7",
+   "razorpayPaymentId": "pay_Tp3SPZsqkuWtxg",
+   "razorpaySignature": "ce64c1928c54e3c0b0a0d16c58b89955b2573979dc45a18aa4d6b595c5687e5e"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "orderId": "QB-4242321975",
+  "createdAt": "2026-10-17T17:17:04.240Z",
+  "updatedAt": "2026-10-18T05:05:16.641Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad452db41b22441c6772fc6",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-M",
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183,
+    "vertical": "CLOTHING"
+   }
+  ],
+  "totalAmount": 899,
+  "mrpTotal": 1599,
+  "productDiscount": 700,
+  "discountAmount": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 134.85,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 174.85,
+  "appNetAfterRiderEstimate": 154.85,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-18T05:02:18.680Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 40,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 134.85,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 174.85,
+   "appNetAfterRiderEstimate": 154.85,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 899,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 40,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 134.85,
+     "commissionPercent": 15,
+     "sellerNet": 764.15,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 174.85,
+     "appNetAfterRider": 154.85
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 939,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_TpFTDbTVNLHlc0",
+   "razorpayPaymentId": "pay_TpFTJGmJ7LnHtG"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "vertical": "CLOTHING",
+  "orderId": "QB-7391889885",
+  "createdAt": "2026-10-18T05:02:19.201Z",
+  "updatedAt": "2026-10-18T05:05:18.095Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad453d941b22441c6773242",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-L",
+    "size": "42 (L)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 899,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183,
+    "vertical": "CLOTHING"
+   },
+   {
+    "productId": "6aa2c2bb2d4e39dc14563db9",
+    "title": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket",
+    "sku": "KURTA-IVR-40",
+    "size": "40 (M)",
+    "color": "Ivory & Maroon",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_silk_kurta_1789051575955_jSoUrFA9A.jpg",
+    "quantity": 1,
+    "price": 2199,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 2199,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5840133,
+    "longitude": 84.1512183,
+    "vertical": "CLOTHING"
+   }
+  ],
+  "totalAmount": 3098,
+  "mrpTotal": 5898,
+  "productDiscount": 2800,
+  "discountAmount": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 464.7,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 464.7,
+  "appNetAfterRiderEstimate": 444.7,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-18T05:06:33.554Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 0,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 464.7,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 464.7,
+   "appNetAfterRiderEstimate": 444.7,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 3098,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 0,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 464.7,
+     "commissionPercent": 15,
+     "sellerNet": 2633.3,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 464.7,
+     "appNetAfterRider": 444.7
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 3098,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "PROCESSING",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_TpFXhQ2QDCU4Oz",
+   "razorpayPaymentId": "pay_TpFXmlvkR7xci1"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "vertical": "CLOTHING",
+  "orderId": "QB-9936543800",
+  "createdAt": "2026-10-18T05:06:33.656Z",
+  "updatedAt": "2026-11-28T14:22:35.737Z",
+  "__v": 0
+ },
+ {
+  "_id": "6ad454ef41b22441c677337a",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "items": [
+   {
+    "productId": "6aae5b932d4e39dc145a844c",
+    "title": "Stardust Celestial 925 Sterling Silver Crescent Moon & Star Charm Bracelet",
+    "sku": "GZ-BR-STAR-01",
+    "size": "6.5 + 1.5 Inch Extender",
+    "color": "Rhodium Silver",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_celestial_star_bracelet_1789811600209_OkjVCVKvr.jpg",
+    "quantity": 2,
+    "price": 3199,
+    "sellerId": "6a9c2739a9693d1c9e7603da",
+    "storeId": "6a9c30b4443d4e1d0c9729fb",
+    "sellerSubtotal": 6398,
+    "settlementStatus": "PENDING",
+    "pickupLocation": "Aditya Fashion Mall, NH-84, Bhojpur Kadim, Dumraon, Buxar - 802133",
+    "warehouseName": "Aditya Dumraon Central",
+    "latitude": 25.5941,
+    "longitude": 85.1376,
+    "vertical": "JEWELERY"
+   }
+  ],
+  "totalAmount": 6398,
+  "mrpTotal": 9798,
+  "productDiscount": 3400,
+  "discountAmount": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommissionTotal": 959.7,
+  "riderPayoutEstimateTotal": 20,
+  "appGrossRevenue": 959.7,
+  "appNetAfterRiderEstimate": 939.7,
+  "pricingSnapshot": {
+   "model": "HYBRID_MARKETPLACE_V1",
+   "quotedAt": "2026-10-18T05:11:11.021Z",
+   "marketplaceCommissionPercent": 15,
+   "shippingFee": 0,
+   "dynamicDeliverySurcharge": 0,
+   "platformCommissionTotal": 959.7,
+   "riderPayoutEstimateTotal": 20,
+   "appGrossRevenue": 959.7,
+   "appNetAfterRiderEstimate": 939.7,
+   "sellerBreakdowns": [
+    {
+     "sellerId": "6a9c2739a9693d1c9e7603da",
+     "storeId": "6a9c30b4443d4e1d0c9729fb",
+     "sellerItemSubtotal": 6398,
+     "sellerCouponShare": 0,
+     "customerDeliveryFeeShare": 0,
+     "customerDynamicSurchargeShare": 0,
+     "platformCommission": 959.7,
+     "commissionPercent": 15,
+     "sellerNet": 5438.3,
+     "distanceKm": 0,
+     "riderBasePayout": 20,
+     "riderPayoutEstimate": 20,
+     "riderBonuses": {
+      "rain": 0,
+      "peak": 0,
+      "festival": 0,
+      "night": 0
+     },
+     "bonusFlags": {
+      "rain": false,
+      "peak": false,
+      "festival": false,
+      "night": false
+     },
+     "appGrossRevenue": 959.7,
+     "appNetAfterRider": 939.7
+    }
+   ]
+  },
+  "totalTax": 0,
+  "payableAmount": 6398,
+  "shippingAddress": {
+   "fullName": "Aditya kumar",
+   "phone": "9304922632",
+   "street": "H5M2+VGQ",
+   "city": "Naya Bhojpur",
+   "state": "Bihar",
+   "pincode": "802133",
+   "landmark": "",
+   "latitude": 25.5840133,
+   "longitude": 84.1512183
+  },
+  "status": "REFUNDED",
+  "delivery": {
+   "status": "UNASSIGNED",
+   "payoutAmount": 0,
+   "events": []
+  },
+  "paymentInfo": {
+   "razorpayOrderId": "order_TpFcaOfOKTknU9",
+   "razorpayPaymentId": "pay_TpFcfJAr33j0JC"
+  },
+  "couponCode": "",
+  "couponCodes": [],
+  "couponDiscounts": [],
+  "vertical": "JEWELERY",
+  "orderId": "QB-2712481126",
+  "createdAt": "2026-10-18T05:11:11.258Z",
+  "updatedAt": "2026-11-28T14:52:56.613Z",
+  "__v": 0,
+  "refundedAt": "2026-11-28T14:52:56.612Z"
+ }
+]

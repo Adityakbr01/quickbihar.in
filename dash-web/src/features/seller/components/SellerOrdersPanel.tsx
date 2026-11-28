@@ -1,11 +1,13 @@
 import React, { useState } from "react";
-import { ChevronDown, Copy, Package, Phone, PhoneCall, X } from "lucide-react";
+import { ChevronDown, Copy, Package, Phone, PhoneCall, UtensilsCrossed, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useConfirm } from "@/components/ui/confirm-dialog";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { useFulfillmentRealtime } from "@/hooks/useFulfillmentRealtime";
+import type { CatalogVertical } from "@/features/catalog/lib/catalogVerticals";
 import type { SellerQueryParams } from "@/features/seller/api/sellerManagement.api";
 import {
+  useSellerStore,
   useSellerSubOrders,
   useSellerSubOrderStatusMutation,
   useSellerSubOrderCancellationMutation,
@@ -88,11 +90,18 @@ function ItemsDropdownCell({ items }: { items: any[] }) {
   );
 }
 
-export function SellerOrdersPanel() {
+export function SellerOrdersPanel({
+  sellerVertical,
+}: {
+  sellerVertical?: CatalogVertical;
+}) {
   const confirm = useConfirm();
   useFulfillmentRealtime();
   const [params, setParams] = useState<SellerQueryParams>({ page: 1, limit: 10 });
   const subOrdersQuery = useSellerSubOrders(params);
+  const storeQuery = useSellerStore();
+  const isFoodSeller =
+    sellerVertical === "FOOD" || storeQuery.data?.store?.type === "FOOD";
   const updateStatus = useSellerSubOrderStatusMutation();
   const processCancellation = useSellerSubOrderCancellationMutation();
   // Phase 9 — call-and-confirm mutations.
@@ -127,11 +136,18 @@ export function SellerOrdersPanel() {
   };
 
   const handleOpenPickupModal = (subOrder: any) => {
+    const foodOrder =
+      isFoodSeller ||
+      subOrder?.items?.some((item: any) => item?.productId?.vertical === "FOOD");
     setSelectedSubOrder(subOrder);
-    setWeight(500);
+    setWeight(foodOrder ? 400 : 500);
     setPackageCount(1);
-    setIsFragile(false);
-    setPickupNotes("");
+    setIsFragile(foodOrder);
+    setPickupNotes(
+      foodOrder
+        ? "Hot / perishable food order — keep upright, sealed container"
+        : "",
+    );
   };
 
   const handleConfirmPickup = () => {
@@ -196,6 +212,21 @@ export function SellerOrdersPanel() {
                 <span className="inline-block mt-1 px-1.5 py-0.5 text-[10px] font-bold bg-amber-500/10 text-amber-500 rounded border border-amber-500/20">
                   CASH ON DELIVERY
                 </span>
+              )}
+              {(subOrder.estimatedPrepMinutes > 0 || subOrder.packagingFee > 0) && (
+                <div className="mt-1 flex flex-wrap items-center gap-1">
+                  {subOrder.estimatedPrepMinutes > 0 && (
+                    <span className="inline-flex items-center gap-1 rounded border border-orange-500/25 bg-orange-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-orange-600 dark:text-orange-300">
+                      <UtensilsCrossed className="h-2.5 w-2.5" />
+                      {subOrder.estimatedPrepMinutes}m prep
+                    </span>
+                  )}
+                  {subOrder.packagingFee > 0 && (
+                    <span className="rounded border border-border bg-muted px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground">
+                      Pkg Rs. {formatAmount(subOrder.packagingFee)}
+                    </span>
+                  )}
+                </div>
               )}
             </div>,
             <div key={`${subOrder._id}-customer`}>
@@ -409,8 +440,14 @@ export function SellerOrdersPanel() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm">
           <div className="w-full max-w-md bg-background border border-border rounded-xl shadow-2xl overflow-hidden p-6 text-foreground animate-in fade-in zoom-in-95 duration-150">
             <h3 className="text-lg font-bold text-foreground border-b border-border pb-3">
-              Lock Package Details ({selectedSubOrder.subOrderId})
+              {isFoodSeller ? "Kitchen Dispatch Details" : "Lock Package Details"} ({selectedSubOrder.subOrderId})
             </h3>
+            {isFoodSeller && (
+              <div className="mt-3 flex items-center gap-2 rounded-lg border border-orange-500/25 bg-orange-500/10 px-3 py-2 text-xs text-orange-700 dark:text-orange-300">
+                <UtensilsCrossed className="h-3.5 w-3.5 shrink-0" />
+                <span>Hot food / perishable order — spill-safe handling pre-enabled for priority pickup.</span>
+              </div>
+            )}
             
             <div className="space-y-4 py-4">
               <div>

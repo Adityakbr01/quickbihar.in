@@ -1,0 +1,97 @@
+[
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a1",
+  "store": {
+   "storeName": "QuickBihar Fashion",
+   "appTitle": "QuickBihar"
+  },
+  "policies": {
+   "privacyPolicy": "Quick Bihar respects your privacy. All your data is encrypted and secure.",
+   "termsAndConditions": "Standard terms and conditions for Quick Bihar shopping and delivery services in Bihar.",
+   "returnPolicy": "7 Days Easy & Hassle-free Return Policy across Bihar.",
+   "shippingPolicy": "Standard and express delivery across Bihar."
+  },
+  "contact": {
+   "email": "support@quickbihar.in",
+   "phone": "+91 9876543210",
+   "whatsapp": "+91 9876543210",
+   "address": "Patna, Bihar - 800001"
+  },
+  "socialLinks": {
+   "facebook": "https://facebook.com/quickbihar",
+   "instagram": "https://instagram.com/quickbihar",
+   "twitter": "https://twitter.com/quickbihar",
+   "youtube": "https://youtube.com/quickbihar"
+  },
+  "seo": {
+   "metaTitle": "Quick Bihar - Premium E-Commerce & Fast Delivery in Bihar",
+   "metaDescription": "The best shopping and delivery experience in Bihar.",
+   "keywords": [
+    "shopping",
+    "ecommerce",
+    "bihar",
+    "quickbihar",
+    "patna"
+   ]
+  },
+  "appearance": {
+   "logoUrl": "",
+   "faviconUrl": ""
+  },
+  "shipping": {
+   "freeShippingThreshold": 999,
+   "shippingFee": 40
+  },
+  "tax": {
+   "enabled": false,
+   "rate": 0,
+   "inclusive": true
+  },
+  "currency": {
+   "code": "INR",
+   "symbol": "Rs."
+  },
+  "marketplace": {
+   "commissionPercent": 15
+  },
+  "delivery": {
+   "defaultRadiusKm": 10,
+   "minOrderAmount": 0,
+   "estimatedMinutes": 45,
+   "riderPayoutAmount": 40,
+   "riderPayoutRules": {
+    "upto3Km": 20,
+    "upto5Km": 30,
+    "upto8Km": 45,
+    "extraPerKmAfter8": 5,
+    "rainBonus": 20,
+    "peakBonus": 15,
+    "festivalBonus": 25,
+    "nightBonus": 20
+   },
+   "bonusRules": {
+    "rainBonus": 20,
+    "peakBonus": 15,
+    "festivalBonus": 25,
+    "nightBonus": 20,
+    "rainMode": "AUTO",
+    "peakMode": "AUTO",
+    "festivalMode": "AUTO",
+    "nightMode": "AUTO",
+    "peakWindows": [
+     {
+      "start": "18:00",
+      "end": "21:00",
+      "_id": "6a955e4648bd7c3cfd5c40a2"
+     }
+    ],
+    "festivalWindows": [],
+    "nightStart": "22:00",
+    "nightEnd": "06:00"
+   }
+  },
+  "createdAt": "2026-08-31T10:58:14.383Z",
+  "updatedAt": "2026-08-31T10:58:14.383Z",
+  "__v": 0
+ }
+]

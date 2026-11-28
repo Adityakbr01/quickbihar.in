@@ -60,6 +60,7 @@ export interface SellerSetupStatus {
   store: {
     _id: string;
     name?: string;
+    type?: string;
     isActive?: boolean;
     isSetupComplete?: boolean;
     setupMissingFields?: string[];

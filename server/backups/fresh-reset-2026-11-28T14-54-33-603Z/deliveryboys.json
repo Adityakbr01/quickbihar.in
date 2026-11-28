@@ -1,0 +1,60 @@
+[
+ {
+  "_id": "6aa37cbf52f6dd360267a944",
+  "userId": "6aa37c4452f6dd360267a92c",
+  "bankDetails": {
+   "accountNumber": "38664577899",
+   "ifsc": "SBIN0003027",
+   "bankName": "State bank of india",
+   "pan": "OKUPK2950R",
+   "upi": "aditya@paytm",
+   "aadhar": "386645778999"
+  },
+  "address": {
+   "address": "एनएच-84\nBhojpur Kadim",
+   "city": "Dumraon",
+   "state": "Buxar",
+   "pincode": "802133"
+  },
+  "vehicleType": "CYCLE",
+  "vehicleNumber": "BR44D9046",
+  "licenseNumber": "BR44D904612345",
+  "documents": {
+   "drivingLicense": {
+    "status": "PENDING"
+   },
+   "aadharCard": {
+    "status": "PENDING"
+   },
+   "panCard": {
+    "status": "PENDING"
+   },
+   "vehicleRC": {
+    "status": "PENDING"
+   },
+   "profilePhoto": {
+    "status": "PENDING"
+   }
+  },
+  "isVerified": true,
+  "wallet": {
+   "availableBalance": 500,
+   "pendingPayoutBalance": 0,
+   "lifetimeEarnings": 500,
+   "collectedCodLiability": 0
+  },
+  "status": "APPROVED",
+  "isOnline": true,
+  "currentLocation": {
+   "type": "Point",
+   "coordinates": [
+    84.151735,
+    25.5847117
+   ]
+  },
+  "payoutMethods": [],
+  "createdAt": "2026-09-11T03:59:59.786Z",
+  "updatedAt": "2026-09-14T09:29:06.008Z",
+  "__v": 0
+ }
+]

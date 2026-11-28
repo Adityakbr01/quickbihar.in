@@ -4,7 +4,7 @@ import type { IOrder, OrderStatus } from "./order.type";
 const orderPopulate = [
     { path: "userId", select: "fullName email phone" },
     { path: "delivery.partnerUserId", select: "fullName email phone" },
-    { path: "items.productId", select: "title images thumbnail mainImage vertical module jeweleryDetails slug" },
+    { path: "items.productId", select: "title images thumbnail mainImage vertical module jeweleryDetails foodDetails slug" },
 ];
 
 export class OrderDAO {
@@ -45,7 +45,14 @@ export class OrderDAO {
         }
 
         const normalized = String(rawVertical).toUpperCase().trim();
-        const isJeweleryTarget = normalized === "JEWELERY" || normalized === "JEWELRY";
+        const target =
+            normalized === "JEWELRY"
+                ? "JEWELERY"
+                : normalized === "FOOD"
+                  ? "FOOD"
+                  : normalized === "CLOTHING"
+                    ? "CLOTHING"
+                    : normalized;
 
         return orders.filter((order: any) => {
             const items = order.items || [];
@@ -61,10 +68,33 @@ export class OrderDAO {
                     hasJdFields
                 );
             });
+            const hasFoodItem = items.some((it: any) => {
+                const prod = it.productId;
+                const fd = prod?.foodDetails || it?.foodDetails;
+                const hasFdFields = Boolean(
+                    fd && (fd.dietaryType || fd.spiceLevel || fd.prepTimeMinutes != null || fd.servingSize)
+                );
+                return (
+                    it.vertical === "FOOD" ||
+                    prod?.vertical === "FOOD" ||
+                    hasFdFields
+                );
+            });
 
-            const isOrderJewelery = order.vertical === "JEWELERY" || hasJeweleryItem;
-
-            return isJeweleryTarget ? isOrderJewelery : !isOrderJewelery;
+            if (target === "JEWELERY") {
+                return order.vertical === "JEWELERY" || hasJeweleryItem;
+            }
+            if (target === "FOOD") {
+                return order.vertical === "FOOD" || hasFoodItem;
+            }
+            if (target === "CLOTHING") {
+                const isExplicitClothing = order.vertical === "CLOTHING";
+                if (hasJeweleryItem || hasFoodItem || order.vertical === "JEWELERY" || order.vertical === "FOOD") {
+                    return isExplicitClothing && items.some((it: any) => (it.vertical || it.productId?.vertical || "CLOTHING") === "CLOTHING");
+                }
+                return true;
+            }
+            return order.vertical === target;
         });
     }
 

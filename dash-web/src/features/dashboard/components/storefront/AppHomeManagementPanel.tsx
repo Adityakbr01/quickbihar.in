@@ -22,9 +22,10 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 import type { Mall } from "../../api/adminManagement.api";
-import { useUpdateMall } from "../../hooks/useAdminManagement";
+import { useAppConfig, useUpdateMall } from "../../hooks/useAdminManagement";
 import { useAdminBanners, useAdminCategories } from "../../hooks/useCatalogManagement";
 import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { resolveVerticalCapabilities } from "@/features/catalog/lib/verticalCapabilities";
 import { useAdminVerticalStore } from "../../store/verticalStore";
 import { BannerManagementPanel } from "../banners/BannerManagementPanel";
 import { CategoryManagementPanel } from "../categories/CategoryManagementPanel";
@@ -64,8 +65,19 @@ export function AppHomeManagementPanel({
   onNavigate?: (section: AdminSection) => void;
 }) {
   const [searchParams, setSearchParams] = useSearchParams();
-  const activeTab = resolveShowcaseTab(searchParams.get("tab"));
   const { vertical } = useAdminVerticalStore();
+  const appConfigQuery = useAppConfig();
+  const caps = resolveVerticalCapabilities(
+    vertical,
+    appConfigQuery.data?.verticalSettings,
+  );
+  const rawTab = resolveShowcaseTab(searchParams.get("tab"));
+  const activeTab: ShowcaseTab =
+    rawTab === "top-malls" && !caps.supportsTopMallsTab ? "banners" : rawTab;
+
+  const visibleTabs = caps.supportsTopMallsTab
+    ? SHOWCASE_TABS
+    : SHOWCASE_TABS.filter((tab) => tab.id !== "top-malls");
 
   const bannersQuery = useAdminBanners({ vertical });
   const categoriesQuery = useAdminCategories({
@@ -137,7 +149,7 @@ export function AppHomeManagementPanel({
                 Manage Banners, Home Categories, and Top 10 Malls from one place without switching sections.
               </p>
             </div>
-            {onNavigate && (
+            {onNavigate && caps.supportsMalls && (
               <Button
                 type="button"
                 variant="outline"
@@ -151,7 +163,12 @@ export function AppHomeManagementPanel({
             )}
           </div>
         </CardHeader>
-        <CardContent className="grid gap-3 pt-4 sm:grid-cols-3">
+        <CardContent
+          className={cn(
+            "grid gap-3 pt-4",
+            caps.supportsTopMallsTab ? "sm:grid-cols-3" : "sm:grid-cols-2",
+          )}
+        >
           <SummarySwitchCard
             active={activeTab === "banners"}
             icon={<ImageIcon className="h-4 w-4" />}
@@ -170,15 +187,17 @@ export function AppHomeManagementPanel({
             hint="Home visibility, position & hierarchy"
             onClick={() => selectTab("categories")}
           />
-          <SummarySwitchCard
-            active={activeTab === "top-malls"}
-            icon={<Building2 className="h-4 w-4" />}
-            title="Top Malls"
-            primaryStat={`${featuredMalls.length} / 10 slots`}
-            secondaryStat={`${malls.filter(isMallPubliclyEligible).length} eligible malls`}
-            hint="Curated Top 10 rail in customer app"
-            onClick={() => selectTab("top-malls")}
-          />
+          {caps.supportsTopMallsTab && (
+            <SummarySwitchCard
+              active={activeTab === "top-malls"}
+              icon={<Building2 className="h-4 w-4" />}
+              title="Top Malls"
+              primaryStat={`${featuredMalls.length} / 10 slots`}
+              secondaryStat={`${malls.filter(isMallPubliclyEligible).length} eligible malls`}
+              hint="Curated Top 10 rail in customer app"
+              onClick={() => selectTab("top-malls")}
+            />
+          )}
         </CardContent>
       </Card>
 
@@ -188,7 +207,7 @@ export function AppHomeManagementPanel({
         aria-label="App home display sections"
         className="flex flex-wrap items-center gap-2 border-b border-border pb-px"
       >
-        {SHOWCASE_TABS.map((tab) => {
+        {visibleTabs.map((tab) => {
           const isActive = activeTab === tab.id;
           return (
             <button

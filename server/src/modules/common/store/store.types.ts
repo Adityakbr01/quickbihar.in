@@ -46,6 +46,18 @@ export interface IStore extends Document {
         shippingFee?: number;
         freeShippingThreshold?: number;
     };
+    foodConfig?: {
+        fssaiNumber?: string;
+        avgPrepTimeMinutes?: number;
+        isPureVeg?: boolean;
+        cuisineTypes?: string[];
+        packagingFee?: number;
+    };
+    jeweleryConfig?: {
+        bisLicenseNumber?: string;
+        hallmarkCertified?: boolean;
+        insuredDelivery?: boolean;
+    };
     seo?: {
         storeTitle?: string;
         metaTitle?: string;

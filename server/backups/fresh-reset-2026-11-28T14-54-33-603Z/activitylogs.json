@@ -1,0 +1,144 @@
+[
+ {
+  "_id": "6aa147e0083b964e7511ac5d",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "REVIEW_SELLER_SUBMISSION",
+  "resourceType": "banners",
+  "resourceId": "6aa1477c083b964e7511ac4e",
+  "message": "REVIEW_SELLER_SUBMISSION banners",
+  "severity": "INFO",
+  "metadata": {
+   "status": "APPROVED"
+  },
+  "createdAt": "2026-09-09T11:49:52.267Z",
+  "updatedAt": "2026-09-09T11:49:52.267Z"
+ },
+ {
+  "_id": "6aa147e3083b964e7511ac60",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "REVIEW_SELLER_SUBMISSION",
+  "resourceType": "banners",
+  "resourceId": "6aa14711083b964e7511ac43",
+  "message": "REVIEW_SELLER_SUBMISSION banners",
+  "severity": "INFO",
+  "metadata": {
+   "status": "APPROVED"
+  },
+  "createdAt": "2026-09-09T11:49:55.284Z",
+  "updatedAt": "2026-09-09T11:49:55.284Z"
+ },
+ {
+  "_id": "6aac114e61e2c72af9d3fbd7",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE",
+  "resourceType": "Mall",
+  "resourceId": "6aa2c2ad2d4e39dc14563daf",
+  "message": "UPDATE Mall",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:11:58.667Z",
+  "updatedAt": "2026-09-17T16:11:58.667Z"
+ },
+ {
+  "_id": "6aac115261e2c72af9d3fbdf",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE",
+  "resourceType": "Mall",
+  "resourceId": "6aa2c2ad2d4e39dc14563daf",
+  "message": "UPDATE Mall",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:12:02.907Z",
+  "updatedAt": "2026-09-17T16:12:02.907Z"
+ },
+ {
+  "_id": "6aac130461e2c72af9d3fbe2",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:19:16.026Z",
+  "updatedAt": "2026-09-17T16:19:16.026Z"
+ },
+ {
+  "_id": "6aac130461e2c72af9d3fbe4",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:19:16.039Z",
+  "updatedAt": "2026-09-17T16:19:16.039Z"
+ },
+ {
+  "_id": "6aac130761e2c72af9d3fbe6",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:19:19.873Z",
+  "updatedAt": "2026-09-17T16:19:19.873Z"
+ },
+ {
+  "_id": "6aac130c61e2c72af9d3fbe8",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:19:24.360Z",
+  "updatedAt": "2026-09-17T16:19:24.360Z"
+ },
+ {
+  "_id": "6aac130e61e2c72af9d3fbea",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6aa2c2bd2d4e39dc14563dbc",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-09-17T16:19:26.134Z",
+  "updatedAt": "2026-09-17T16:19:26.134Z"
+ },
+ {
+  "_id": "6aae354475bfde2333f981db",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "REVIEW_PAYOUT_METHOD",
+  "resourceType": "SellerPayoutMethod",
+  "resourceId": "6aae352a75bfde2333f981ce",
+  "message": "REVIEW_PAYOUT_METHOD SellerPayoutMethod",
+  "severity": "INFO",
+  "metadata": {
+   "userId": "6a9c2739a9693d1c9e7603da",
+   "status": "VERIFIED"
+  },
+  "createdAt": "2026-09-19T07:09:56.566Z",
+  "updatedAt": "2026-09-19T07:09:56.566Z"
+ },
+ {
+  "_id": "6b0ad9751a0be74a0631eeab",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6acefd5e222f73bdb90d8e38",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-11-28T13:39:01.971Z",
+  "updatedAt": "2026-11-28T13:39:01.971Z"
+ },
+ {
+  "_id": "6b0ad9791a0be74a0631eeb0",
+  "actorId": "6a955e4648bd7c3cfd5c40a0",
+  "action": "UPDATE_FEATURED_PRODUCT",
+  "resourceType": "Product",
+  "resourceId": "6acefd5e222f73bdb90d8e38",
+  "message": "UPDATE_FEATURED_PRODUCT Product",
+  "severity": "INFO",
+  "createdAt": "2026-11-28T13:39:05.168Z",
+  "updatedAt": "2026-11-28T13:39:05.168Z"
+ }
+]

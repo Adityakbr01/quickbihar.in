@@ -168,6 +168,29 @@ export async function findAll(query: any = {}, options: { skip?: number; limit?:
     if (query.minRating) {
         finalQuery["ratings.average"] = { $gte: Number(query.minRating) };
     }
+    if (query.dietaryType) {
+        const types = splitTokens(String(query.dietaryType).replace(/,/g, "|"));
+        if (types.length) {
+            finalQuery["foodDetails.dietaryType"] = { $in: types };
+        }
+    }
+    if (query.spiceLevel) {
+        const levels = splitTokens(String(query.spiceLevel).replace(/,/g, "|"));
+        if (levels.length) {
+            finalQuery["foodDetails.spiceLevel"] = { $in: levels };
+        }
+    }
+    if (query.maxPrepTimeMinutes) {
+        const maxPrep = Number(query.maxPrepTimeMinutes);
+        if (Number.isFinite(maxPrep) && maxPrep > 0) {
+            finalQuery["foodDetails.prepTimeMinutes"] = { $lte: maxPrep };
+        }
+    }
+    if (query.isPerishable === "true" || query.isPerishable === true) {
+        finalQuery["foodDetails.isPerishable"] = true;
+    } else if (query.isPerishable === "false" || query.isPerishable === false) {
+        finalQuery["foodDetails.isPerishable"] = false;
+    }
     if (query.dealOfDay === "true" || query.dealOfDay === true) {
         finalQuery.$or = [
             ...(finalQuery.$or || []),
@@ -202,6 +225,7 @@ export async function findAll(query: any = {}, options: { skip?: number; limit?:
             case "newest": sortOption = { createdAt: -1 }; break;
             case "oldest": sortOption = { createdAt: 1 }; break;
             case "discount": sortOption = { discountPercentage: -1, price: 1 }; break;
+            case "prep_time": sortOption = { "foodDetails.prepTimeMinutes": 1, "ratings.average": -1 }; break;
             case "relevance": sortOption = { ...relevanceSort }; break;
             case "trending": sortOption = { isTrending: -1, "ratings.average": -1, "ratings.count": -1, createdAt: -1 }; break;
         }
@@ -211,6 +235,7 @@ export async function findAll(query: any = {}, options: { skip?: number; limit?:
 
     const [data, total] = await Promise.all([
         Product.find(finalQuery)
+            .populate("storeId", "name logoUrl type isOpen foodConfig jeweleryConfig address deliveryRadiusKm")
             .sort(sortOption)
             .skip(skip)
             .limit(limit)
@@ -457,15 +482,19 @@ export async function getTopSellingProducts(limit = 10, category?: string, verti
         ];
     }
 
-    const productsWithSales = await Product.find({
+    let salesQuery: any = Product.find({
         ...baseFilter,
         _id: { $in: productIds },
-    }).lean({ virtuals: true });
+    });
+    if (typeof salesQuery?.populate === "function") {
+        salesQuery = salesQuery.populate("storeId", "name logoUrl type isOpen foodConfig jeweleryConfig address deliveryRadiusKm");
+    }
+    const productsWithSales = await salesQuery.lean({ virtuals: true });
 
     const fallbackLimit = safeLimit - productsWithSales.length;
     let fallbackProducts: any[] = [];
     if (fallbackLimit > 0) {
-        fallbackProducts = await Product.find({
+        let fallbackQuery: any = Product.find({
             ...baseFilter,
             _id: { $nin: productIds },
         })
@@ -476,8 +505,11 @@ export async function getTopSellingProducts(limit = 10, category?: string, verti
             isFeatured: -1,
             createdAt: -1
         })
-        .limit(fallbackLimit)
-        .lean({ virtuals: true });
+        .limit(fallbackLimit);
+        if (typeof fallbackQuery?.populate === "function") {
+            fallbackQuery = fallbackQuery.populate("storeId", "name logoUrl type isOpen foodConfig jeweleryConfig address deliveryRadiusKm");
+        }
+        fallbackProducts = await fallbackQuery.lean({ virtuals: true });
     }
 
     const allProducts = [...productsWithSales, ...fallbackProducts];

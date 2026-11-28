@@ -1,3 +1,5 @@
+import { Store } from "@/modules/common/store/store.model";
+
 export const JEWELERY_CATEGORY_RX =
   /jewel|necklace|ring|earring|pendant|bangle|jhumka|mangalsutra|bracelet|anklet/i;
 
@@ -109,3 +111,18 @@ export function buildScopedVerticalCondition(vertical?: string): Record<string, 
   }
   return { vertical };
 }
+
+export async function buildSubOrderVerticalCondition(vertical?: string): Promise<Record<string, any> | null> {
+  if (!vertical || vertical === "ALL") return null;
+  const storeFilter =
+    vertical === "CLOTHING"
+      ? { $or: [{ type: "CLOTHING" }, { type: { $exists: false } }, { type: null }] }
+      : { type: vertical };
+  const storeIds = await Store.find(storeFilter).distinct("_id");
+  const verticalOr: any[] = [{ vertical }, { storeId: { $in: storeIds } }];
+  if (vertical === "CLOTHING") {
+    verticalOr.push({ vertical: { $exists: false } }, { vertical: null });
+  }
+  return { $or: verticalOr };
+}
+

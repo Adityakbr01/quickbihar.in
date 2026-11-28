@@ -49,6 +49,20 @@ export const JEWELERY_PURITIES = [
   "Other",
 ] as const;
 
+export const FOOD_DIETARY_TYPES = [
+  { value: "VEG", label: "Veg" },
+  { value: "NON_VEG", label: "Non-Veg" },
+  { value: "EGG", label: "Egg" },
+  { value: "VEGAN", label: "Vegan" },
+] as const;
+
+export const FOOD_SPICE_LEVELS = [
+  { value: "NONE", label: "None" },
+  { value: "MILD", label: "Mild" },
+  { value: "MEDIUM", label: "Medium" },
+  { value: "SPICY", label: "Spicy" },
+] as const;
+
 export interface JeweleryDetailsForm {
   metalType?: string;
   purity?: string;

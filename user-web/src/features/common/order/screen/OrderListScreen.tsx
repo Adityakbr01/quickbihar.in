@@ -78,6 +78,8 @@ const OrderListScreen = () => {
     // jewellery detail screen if they ever appear (e.g. deep links).
     const isJeweleryOrder =
       orderHasModule(item, "jewelery") && !orderHasModule(item, "clothing");
+    const isFoodOrder =
+      orderHasModule(item, "food") && !orderHasModule(item, "clothing");
 
     const isItemCod =
       item.paymentInfo?.razorpayOrderId === "COD" ||
@@ -93,6 +95,11 @@ const OrderListScreen = () => {
           if (isJeweleryOrder) {
             goTo(navigate, {
               pathname: "/jewelery/orders/[id]" as any,
+              params: { id: targetId },
+            });
+          } else if (isFoodOrder) {
+            goTo(navigate, {
+              pathname: "/food/orders/[id]" as any,
               params: { id: targetId },
             });
           } else {
@@ -176,6 +183,11 @@ const OrderListScreen = () => {
                     if (isJeweleryOrder) {
                       goTo(navigate, {
                         pathname: "/jewelery/product/[id]" as any,
+                        params: { id: prodIdStr },
+                      });
+                    } else if (isFoodOrder) {
+                      goTo(navigate, {
+                        pathname: "/food/dish/[id]" as any,
                         params: { id: prodIdStr },
                       });
                     } else {

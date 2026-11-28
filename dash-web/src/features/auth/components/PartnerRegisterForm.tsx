@@ -62,7 +62,7 @@ export default function PartnerRegisterForm({ mode }: { mode: PartnerMode }) {
     phone: user?.phone || "",
     // Seller fields
     businessName: "",
-    sellerType: "CLOTHING" as "CLOTHING" | "JEWELERY",
+    sellerType: "CLOTHING" as "CLOTHING" | "JEWELERY" | "FOOD",
     gstNumber: "",
     // Rider fields
     vehicleType: "",
@@ -729,6 +729,7 @@ function SellerFields({
           >
             <option value="CLOTHING">Clothing & Apparel</option>
             <option value="JEWELERY">Jewelry & Luxury</option>
+            <option value="FOOD">Food, Dining &amp; Grocery</option>
           </select>
         </div>
 

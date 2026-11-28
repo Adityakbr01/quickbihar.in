@@ -26,6 +26,11 @@ import {
   formatAmount,
 } from "./SellerHelpers";
 import type { SellerSection, SellerSectionIntent } from "./SellerManagementModules";
+import { toCatalogVertical } from "@/features/catalog/lib/catalogVerticals";
+import {
+  resolveVerticalCapabilities,
+  type VerticalCapabilities,
+} from "@/features/catalog/lib/verticalCapabilities";
 
 type ChartPayloadItem = {
   dataKey?: string;
@@ -43,8 +48,10 @@ type ChartTooltipProps = {
 
 export function SellerDashboardPanel({
   onNavigate,
+  capabilities,
 }: {
   onNavigate?: (section: SellerSection, intent?: SellerSectionIntent) => void;
+  capabilities?: VerticalCapabilities;
 }) {
   const dashboardQuery = useSellerDashboard();
   const { resolvedTheme } = useTheme();
@@ -69,6 +76,13 @@ export function SellerDashboardPanel({
 
   const dashboard = dashboardQuery.data;
   const setup = dashboard?.setup?.setup;
+  const caps =
+    capabilities ||
+    resolveVerticalCapabilities(
+      toCatalogVertical(
+        dashboard?.setup?.seller?.sellerType || dashboard?.setup?.store?.type || "CLOTHING",
+      ),
+    );
   const wallet = dashboard?.setup?.seller?.wallet;
   const dailyRevenue = dashboard?.dailyRevenue || [];
   const productPerformance = dashboard?.productPerformance || [];
@@ -101,7 +115,9 @@ export function SellerDashboardPanel({
         { label: "Store active", done: setup.storeActive, section: "store" },
         { label: "Payout verified", done: setup.hasVerifiedPayoutMethod, section: "payouts" },
         { label: "Products unlocked", done: setup.productsUnlocked, section: "products" },
-        { label: "Mall optional", done: setup.mallOptional, section: "mall" },
+        ...(caps.supportsMalls
+          ? [{ label: "Mall optional", done: setup.mallOptional, section: "mall" as SellerSection }]
+          : []),
       ]
     : [];
   const isSetupComplete = checklist.length > 0 && checklist.every((item) => item.done);

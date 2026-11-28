@@ -1,0 +1,289 @@
+[
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a0",
+  "username": "admin",
+  "email": "admin@quickbihar.in",
+  "fullName": "Quick Bihar Administrator",
+  "phone": "9876543210",
+  "password": "$2b$10$gMz6AWOVb5CEbApC3Nx7euJFKV.MhEwMZghI9WPx/3.EAkbZD/0I.",
+  "roleId": "6a955e4548bd7c3cfd5c3fd4",
+  "isVerified": true,
+  "isBlocked": false,
+  "createdAt": "2026-08-31T10:58:14.170Z",
+  "updatedAt": "2026-11-28T14:24:24.765Z",
+  "__v": 2,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTk1NWU0NjQ4YmQ3YzNjZmQ1YzQwYTAiLCJpYXQiOjE3OTU4NzU4NjQsImV4cCI6MTc5NjczOTg2NH0.lsrNaTsGXdrIAhwIwvo2-3q-GpxNBm3e33GMlTEIN08",
+  "fcmToken": "e_NgkjEuQUCUfRBxVuS4G9:APA91bGsmeY_7pxyCC1zX6Yu4xuvsFDRe3x0neVotPiA_WTv0jE7IWJix0ge0wmklLQtiTzPskvWypuWiM3N5PMkE9nUWN_at7wM-LMz1uq3sKwCQb9Uec4",
+  "identities": [
+   {
+    "provider": "password",
+    "providerId": "pwd-6a955e4648bd7c3cfd5c40a0-1791950631238",
+    "email": "admin@quickbihar.in",
+    "linkedAt": "2026-10-14T04:03:51.238Z",
+    "_id": "6aceff27222f73bdb90d8e6f"
+   }
+  ],
+  "legacyOtpOnly": false,
+  "isPhoneVerified": false
+ },
+ {
+  "_id": "6a9c2739a9693d1c9e7603da",
+  "username": "aditykbr01_880",
+  "email": "aditykbr01@gmail.com",
+  "fullName": "ADITYA KBR",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocKR-mQ0Hc2gI2Jt-S0zEAOkFevAqln2_kxEwe1D6aT4VsmKYz-o=s96-c",
+   "fileId": "google-111854658507585041451"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "111854658507585041451",
+    "email": "aditykbr01@gmail.com",
+    "linkedAt": "2026-09-05T14:29:13.769Z",
+    "_id": "6a9c2739a9693d1c9e7603db"
+   },
+   {
+    "provider": "password",
+    "providerId": "pwd-6a9c2739a9693d1c9e7603da-1791949678801",
+    "email": "aditykbr01@gmail.com",
+    "linkedAt": "2026-10-14T03:47:58.801Z",
+    "_id": "6acefb6e222f73bdb90d8dec"
+   }
+  ],
+  "createdAt": "2026-09-05T14:29:13.772Z",
+  "updatedAt": "2026-11-28T14:22:07.471Z",
+  "__v": 1,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTljMjczOWE5NjkzZDFjOWU3NjAzZGEiLCJpYXQiOjE3OTU4NzU3MjcsImV4cCI6MTc5NjczOTcyN30.tgN38_5VD6sA_OmFrZiy_ow3l7kAGYsNdicirDAkRhE",
+  "phone": "9304922632",
+  "fcmToken": "cru07xO3QvGYudQ59oTyqN:APA91bE4kbl8AHHas1SUyS72m3jHlNASMK_PdZP215iFRwM-E7nx-AdQfEIdpBNvivJvLTnoRwJUFR-EWdO8NJjo5H2sUAgT-THpEbZWa_L4juqQvDBjA7M",
+  "password": "$2b$10$wSrCkNhCrla3EaE8.rjmt.bfNaMwCTNFUEpGOEYXcUZG.YCwfnirW",
+  "isPhoneVerified": true
+ },
+ {
+  "_id": "6a9c3102443d4e1d0c9729fc",
+  "username": "guest689254_6982",
+  "email": "guest689254@gmail.com",
+  "fullName": "Guest001",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocJaHBWJg42me5envPdQKi6NoHfQedvWRh-Y57sBxzRFq_XqJBw_=s96-c",
+   "fileId": "google-103084287164010494931"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd2",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "103084287164010494931",
+    "email": "guest689254@gmail.com",
+    "linkedAt": "2026-09-05T15:10:58.604Z",
+    "_id": "6a9c3102443d4e1d0c9729fd"
+   }
+  ],
+  "createdAt": "2026-09-05T15:10:58.795Z",
+  "updatedAt": "2026-09-14T09:23:58.831Z",
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTljMzEwMjQ0M2Q0ZTFkMGM5NzI5ZmMiLCJpYXQiOjE3ODkzNzc4MDgsImV4cCI6MTc5MDI0MTgwOH0.e-6O5Q_UqBHlA-1TukQPS3q7MnJt5MmedG9GxvDpETU",
+  "phone": "9507712255",
+  "isPhoneVerified": false,
+  "fcmToken": "d-CXOIOKSQ-AIF_Pibm3QT:APA91bGAfF9ZYAIsSx7_jcXYGhiwX9zM3r52Lq89fnpGvAeZHS5io0MhJ98f96wKBKosvMOiZsIMNo0nK4SXjTo3OHLsFyMgZ-i8Wr8ieKGP_26h9pmrghs"
+ },
+ {
+  "_id": "6a9d7f4dc72623fd414aca84",
+  "username": "adityasdevdojo_1507",
+  "email": "adityasdevdojo@gmail.com",
+  "fullName": "Aditya's Dev Dojo",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocK1sTaHm0nbt8OWMhejseiWPSRK2jXPoXhyV-naE85OUQ4HdEk=s96-c",
+   "fileId": "google-112249030237036355736"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "112249030237036355736",
+    "email": "adityasdevdojo@gmail.com",
+    "linkedAt": "2026-09-06T14:57:17.602Z",
+    "_id": "6a9d7f4dc72623fd414aca85"
+   }
+  ],
+  "createdAt": "2026-09-06T14:57:17.626Z",
+  "updatedAt": "2026-10-19T13:58:47.333Z",
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTlkN2Y0ZGM3MjYyM2ZkNDE0YWNhODQiLCJpYXQiOjE3OTI0MTgzMjcsImV4cCI6MTc5MzI4MjMyN30.WCaYNt-fbcSAwB191IEibY97BQS-K8LmfCnIHirrnbU",
+  "isPhoneVerified": false,
+  "fcmToken": "d-CXOIOKSQ-AIF_Pibm3QT:APA91bGAfF9ZYAIsSx7_jcXYGhiwX9zM3r52Lq89fnpGvAeZHS5io0MhJ98f96wKBKosvMOiZsIMNo0nK4SXjTo3OHLsFyMgZ-i8Wr8ieKGP_26h9pmrghs"
+ },
+ {
+  "_id": "6aa16a930ee022e691ef2f5d",
+  "username": "kbraditya405_220",
+  "email": "kbraditya405@gmail.com",
+  "fullName": "Aditya Kbr",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocJfcN6lfh_DjglyjsAlPbJBelxO5m5PSYmEaScxWwy8GILNhQ=s96-c",
+   "fileId": "google-112469853962645839714"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "112469853962645839714",
+    "email": "kbraditya405@gmail.com",
+    "linkedAt": "2026-09-09T14:17:55.301Z",
+    "_id": "6aa16a930ee022e691ef2f5e"
+   }
+  ],
+  "createdAt": "2026-09-09T14:17:55.417Z",
+  "updatedAt": "2026-10-27T15:35:05.850Z",
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWExNmE5MzBlZTAyMmU2OTFlZjJmNWQiLCJpYXQiOjE3OTMwODgzODAsImV4cCI6MTc5Mzk1MjM4MH0.oHjxoeXOQ0BtlOFq1NyBAAmK9TnysdMleGyp0NEE5CA",
+  "fcmToken": "d-CXOIOKSQ-AIF_Pibm3QT:APA91bGAfF9ZYAIsSx7_jcXYGhiwX9zM3r52Lq89fnpGvAeZHS5io0MhJ98f96wKBKosvMOiZsIMNo0nK4SXjTo3OHLsFyMgZ-i8Wr8ieKGP_26h9pmrghs",
+  "isPhoneVerified": false
+ },
+ {
+  "_id": "6aa2c5631c9e04f22ed3c76b",
+  "username": "rohan_sharma_bihar",
+  "email": "rohan.sharma.dumraon@gmail.com",
+  "fullName": "Rohan Sharma",
+  "phone": "09835012345",
+  "password": "$2b$10$oM4gExpYdyVegUH/pau32etgCBj20HzBAHYCh1ukcQFPAzE8NaZv.",
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [],
+  "createdAt": "2026-09-10T14:57:39.089Z",
+  "updatedAt": "2026-09-10T14:57:39.089Z",
+  "__v": 0
+ },
+ {
+  "_id": "6aa2c5631c9e04f22ed3c76c",
+  "username": "pooja_singh_buxar",
+  "email": "pooja.singh.buxar@gmail.com",
+  "fullName": "Pooja Singh",
+  "phone": "09835012346",
+  "password": "$2b$10$27DV2.1/WClNpIOpsS5taudcj7t33OPwu9FsCsTwW9M4/BXgXGfvS",
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [],
+  "createdAt": "2026-09-10T14:57:39.660Z",
+  "updatedAt": "2026-09-10T14:57:39.660Z",
+  "__v": 0
+ },
+ {
+  "_id": "6aa2c5631c9e04f22ed3c76d",
+  "username": "aniket_tiwari_qb",
+  "email": "aniket.tiwari.bihar@gmail.com",
+  "fullName": "Aniket Tiwari",
+  "phone": "09835012347",
+  "password": "$2b$10$bke5dOvBAGry6IRsnm8Jne4fRZLg0kRr9yy9H3oguQsCW2SJEodwS",
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [],
+  "createdAt": "2026-09-10T14:57:39.859Z",
+  "updatedAt": "2026-09-10T14:57:39.859Z",
+  "__v": 0
+ },
+ {
+  "_id": "6aa37c4452f6dd360267a92c",
+  "username": "kbraditya897_768",
+  "email": "kbraditya897@gmail.com",
+  "fullName": "Aditya kbr",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocKXeA-lNV1jYguf_rsrn1lRewe9KPvH4O6hATA1kQuX6zsVLw=s96-c",
+   "fileId": "google-113845366045433325683"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd3",
+  "isVerified": true,
+  "isBlocked": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "113845366045433325683",
+    "email": "kbraditya897@gmail.com",
+    "linkedAt": "2026-09-11T03:57:56.214Z",
+    "_id": "6aa37c4452f6dd360267a92d"
+   }
+  ],
+  "createdAt": "2026-09-11T03:57:56.295Z",
+  "updatedAt": "2026-10-17T16:26:11.503Z",
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWEzN2M0NDUyZjZkZDM2MDI2N2E5MmMiLCJpYXQiOjE3OTIyNTQwMjMsImV4cCI6MTc5MzExODAyM30.nYyiLHRKerYZ3kyLE1VJS8MKlqzv_9fxLnE0rnIIH9U",
+  "phone": "9798666046",
+  "fcmToken": "d-CXOIOKSQ-AIF_Pibm3QT:APA91bGAfF9ZYAIsSx7_jcXYGhiwX9zM3r52Lq89fnpGvAeZHS5io0MhJ98f96wKBKosvMOiZsIMNo0nK4SXjTo3OHLsFyMgZ-i8Wr8ieKGP_26h9pmrghs",
+  "isPhoneVerified": false
+ },
+ {
+  "_id": "6aefd642980ddf1019648d87",
+  "username": "pjayapandey_2008",
+  "email": "p.jayapandey@gmail.com",
+  "fullName": "jaya pandey",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocLclXrI7JGqQquRLwDARGD7fcVVDVdbybHteZNa-eaI3GbJrM0T=s96-c",
+   "fileId": "google-112636675258008010377"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "isPhoneVerified": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "112636675258008010377",
+    "email": "p.jayapandey@gmail.com",
+    "linkedAt": "2026-11-08T01:54:10.254Z",
+    "_id": "6aefd642980ddf1019648d88"
+   }
+  ],
+  "createdAt": "2026-11-08T01:54:10.296Z",
+  "updatedAt": "2026-11-08T01:54:10.594Z",
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWVmZDY0Mjk4MGRkZjEwMTk2NDhkODciLCJpYXQiOjE3OTQxMDI4NTAsImV4cCI6MTc5NDk2Njg1MH0.i-SFYNYURpxC85dnOHUaiWBdK74WR4i2hAochVPiKtY"
+ },
+ {
+  "_id": "6af58c24980ddf1019648d98",
+  "username": "casaviprajapati03_3712",
+  "email": "casaviprajapati03@gmail.com",
+  "fullName": "savita prajapati",
+  "avatar": {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocJDvXYQWVp4Jcm-DDXxxEtyuukN5IRBLhtP0AZuhDjCd2ve5w=s96-c",
+   "fileId": "google-110246753589165247378"
+  },
+  "roleId": "6a955e4548bd7c3cfd5c3fd1",
+  "isVerified": true,
+  "isBlocked": false,
+  "isPhoneVerified": false,
+  "legacyOtpOnly": false,
+  "identities": [
+   {
+    "provider": "google",
+    "providerId": "110246753589165247378",
+    "email": "casaviprajapati03@gmail.com",
+    "linkedAt": "2026-11-12T09:51:32.009Z",
+    "_id": "6af58c24980ddf1019648d99"
+   }
+  ],
+  "createdAt": "2026-11-12T09:51:32.191Z",
+  "updatedAt": "2026-11-12T09:51:32.426Z",
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YWY1OGMyNDk4MGRkZjEwMTk2NDhkOTgiLCJpYXQiOjE3OTQ0NzcwOTIsImV4cCI6MTc5NTM0MTA5Mn0.BPxj2r_A1dWy4_H0avOxyDxLv-aLpppSTGPV0xfsbcw"
+ }
+]

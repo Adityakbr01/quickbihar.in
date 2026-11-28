@@ -62,6 +62,8 @@ export interface OrderQuoteData {
   productDiscount: number;
   discountAmount: number;
   shippingFee: number;
+  packagingFee?: number;
+  estimatedPrepMinutes?: number;
   dynamicDeliverySurcharge: number;
   payableAmount: number;
   platformCommissionTotal: number;

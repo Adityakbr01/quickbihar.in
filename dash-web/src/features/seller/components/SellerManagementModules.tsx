@@ -35,6 +35,11 @@ import { SellerPayoutsPanel } from "./SellerPayoutsPanel";
 import { SellerReportsPanel } from "./SellerReportsPanel";
 import { SellerNotificationsPanel } from "./SellerNotificationsPanel";
 import { SellerMallPanel } from "./SellerMallPanel";
+import { toCatalogVertical, type CatalogVertical } from "@/features/catalog/lib/catalogVerticals";
+import {
+  resolveVerticalCapabilities,
+  type VerticalCapabilities,
+} from "@/features/catalog/lib/verticalCapabilities";
 
 export const sellerNavigation = [
   {
@@ -170,6 +175,8 @@ export function SellerSidebar({
   activeSection,
   onSectionChange,
   forceVertical = false,
+  sellerVertical = "CLOTHING",
+  capabilities,
 }: {
   activeSection: SellerSection;
   onSectionChange: (section: SellerSection) => void;
@@ -179,7 +186,20 @@ export function SellerSidebar({
    * is a horizontal scroll strip on small screens).
    */
   forceVertical?: boolean;
+  sellerVertical?: CatalogVertical;
+  capabilities?: VerticalCapabilities;
 }) {
+  const caps = capabilities || resolveVerticalCapabilities(sellerVertical);
+  const visibleGroups = sellerNavigation
+    .map((group) => ({
+      ...group,
+      items: group.items.filter((item) => {
+        if (item.id === "mall" && !caps.supportsMalls) return false;
+        if (item.id === "size-chart" && !caps.supportsSizeCharts) return false;
+        return true;
+      }),
+    }))
+    .filter((group) => group.items.length > 0);
   return (
     <aside
       className={cn(
@@ -192,9 +212,9 @@ export function SellerSidebar({
         <div className="border-b border-border px-4 py-3 lg:px-5 lg:py-5">
           <div className="flex items-center gap-2 text-foreground">
             <ShoppingBag className="h-5 w-5 text-primary" />
-            <span className="text-base font-semibold lg:text-lg">Fashion Seller</span>
+            <span className="text-base font-semibold lg:text-lg">{caps.sellerBrandTitle}</span>
           </div>
-          <p className="mt-0.5 text-xs text-muted-foreground lg:mt-1">QuickBihar Clothing</p>
+          <p className="mt-0.5 text-xs text-muted-foreground lg:mt-1">{caps.sellerBrandSubtitle}</p>
         </div>
 
         <nav
@@ -204,7 +224,7 @@ export function SellerSidebar({
               : "scrollbar-none flex gap-2 overflow-x-auto px-3 py-3 lg:grid lg:min-h-0 lg:flex-1 lg:gap-5 lg:overflow-x-hidden lg:overflow-y-auto lg:p-4",
           )}
         >
-          {sellerNavigation.map((group) => (
+          {visibleGroups.map((group) => (
             <div key={group.title} className={cn(forceVertical ? "block" : "flex shrink-0 gap-2 lg:block")}>
               <div
                 className={cn(
@@ -246,23 +266,31 @@ export function SellerSectionRenderer({
   setup,
   intent,
   onSectionChange,
+  sellerVertical,
+  capabilities,
 }: {
   activeSection: SellerSection;
   setup?: SellerSetupStatus;
   intent?: SellerSectionIntent;
   onSectionChange?: (section: SellerSection, intent?: SellerSectionIntent) => void;
+  sellerVertical?: CatalogVertical;
+  capabilities?: VerticalCapabilities;
 }) {
-  if (activeSection === "dashboard") return <SellerDashboardPanel onNavigate={onSectionChange} />;
-  if (activeSection === "store") return <SellerStoreSetupPanel />;
-  if (activeSection === "products") return <SellerProductsPanel initialApprovalStatus={intent?.productApprovalStatus} />;
+  const effectiveVertical =
+    sellerVertical ||
+    toCatalogVertical(setup?.seller?.sellerType || setup?.store?.type || "CLOTHING");
+  const caps = capabilities || resolveVerticalCapabilities(effectiveVertical);
+  if (activeSection === "dashboard") return <SellerDashboardPanel onNavigate={onSectionChange} capabilities={caps} />;
+  if (activeSection === "store") return <SellerStoreSetupPanel sellerVertical={effectiveVertical} />;
+  if (activeSection === "products") return <SellerProductsPanel initialApprovalStatus={intent?.productApprovalStatus} sellerVertical={effectiveVertical} />;
   if (activeSection === "inventory") return <SellerInventoryPanel initialStatus={intent?.inventoryStatus} />;
-  if (activeSection === "orders") return <SellerOrdersPanel />;
+  if (activeSection === "orders") return <SellerOrdersPanel sellerVertical={effectiveVertical} />;
   if (activeSection === "coupons") return <SellerCouponsPanel />;
   if (activeSection === "customers") return <SellerCustomersPanel />;
   if (activeSection === "banner") return <SellerBannersPanel />;
-  if (activeSection === "size-chart") return <SellerSizeChartsPanel />;
+  if (activeSection === "size-chart") return caps.supportsSizeCharts ? <SellerSizeChartsPanel /> : <SellerDashboardPanel onNavigate={onSectionChange} capabilities={caps} />;
   if (activeSection === "payouts") return <SellerPayoutsPanel setup={setup} />;
   if (activeSection === "reports") return <SellerReportsPanel />;
   if (activeSection === "notifications") return <SellerNotificationsPanel />;
-  return <SellerMallPanel setup={setup} />;
+  return caps.supportsMalls ? <SellerMallPanel setup={setup} /> : <SellerDashboardPanel onNavigate={onSectionChange} capabilities={caps} />;
 }

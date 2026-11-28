@@ -98,10 +98,13 @@ export interface ISubOrder extends Document {
   parentOrderId: Types.ObjectId;
   sellerId: Types.ObjectId;
   storeId: Types.ObjectId;
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
   items: ISubOrderOrderItem[];
   subtotal: number;
   tax: number;
   shippingFee: number;
+  packagingFee?: number;
+  estimatedPrepMinutes?: number;
   dynamicDeliverySurcharge?: number;
   platformCommission?: number;
   sellerNet?: number;
@@ -118,6 +121,8 @@ export interface ISubOrder extends Document {
     weight: number;
     packageCount: number;
     isFragile: boolean;
+    isPerishable?: boolean;
+    isHighValue?: boolean;
     isCod: boolean;
     otpRequired: boolean;
     pickupNotes?: string;
@@ -232,6 +237,12 @@ const subOrderSchema = new Schema<ISubOrder>(
       required: true,
       index: true,
     },
+    vertical: {
+      type: String,
+      enum: ["CLOTHING", "JEWELERY", "FOOD"],
+      default: "CLOTHING",
+      index: true,
+    },
     items: {
       type: [subOrderOrderItemSchema],
       required: true,
@@ -239,6 +250,8 @@ const subOrderSchema = new Schema<ISubOrder>(
     subtotal: { type: Number, required: true },
     tax: { type: Number, default: 0 },
     shippingFee: { type: Number, default: 0 },
+    packagingFee: { type: Number, default: 0 },
+    estimatedPrepMinutes: { type: Number },
     dynamicDeliverySurcharge: { type: Number, default: 0 },
     platformCommission: { type: Number, default: 0 },
     sellerNet: { type: Number, default: 0 },
@@ -260,6 +273,8 @@ const subOrderSchema = new Schema<ISubOrder>(
       weight: { type: Number, default: 0 },
       packageCount: { type: Number, default: 1 },
       isFragile: { type: Boolean, default: false },
+      isPerishable: { type: Boolean, default: false },
+      isHighValue: { type: Boolean, default: false },
       isCod: { type: Boolean, default: false },
       otpRequired: { type: Boolean, default: true },
       pickupNotes: String,

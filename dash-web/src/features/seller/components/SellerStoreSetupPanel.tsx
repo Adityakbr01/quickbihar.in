@@ -26,7 +26,13 @@ import {
   files,
 } from "./SellerHelpers";
 
-export function SellerStoreSetupPanel() {
+import { toCatalogVertical, type CatalogVertical } from "@/features/catalog/lib/catalogVerticals";
+
+export function SellerStoreSetupPanel({
+  sellerVertical,
+}: {
+  sellerVertical?: CatalogVertical;
+} = {}) {
   const confirm = useConfirm();
   const storeQuery = useSellerStore();
   const saveStore = useSaveSellerStore();
@@ -34,6 +40,7 @@ export function SellerStoreSetupPanel() {
   const refundPoliciesQuery = useSellerPolicies();
 
   const store = storeQuery.data?.store;
+  const vertical = toCatalogVertical(sellerVertical || store?.type || "CLOTHING");
   const missingFields = storeQuery.data?.setup?.missingFields || [];
   const refundPolicies = refundPoliciesQuery.data || [];
 
@@ -111,6 +118,24 @@ export function SellerStoreSetupPanel() {
           freeShippingThreshold: numberValue(form, "freeShippingThreshold"),
         },
         deliveryRadiusKm: numberValue(form, "deliveryRadiusKm"),
+        foodConfig:
+          vertical === "FOOD"
+            ? {
+                fssaiNumber: text(form, "fssaiNumber") || undefined,
+                avgPrepTimeMinutes: numberValue(form, "avgPrepTimeMinutes") || undefined,
+                isPureVeg: form.get("isPureVeg") === "on",
+                cuisineTypes: list(text(form, "cuisineTypes")),
+                packagingFee: numberValue(form, "packagingFee") || undefined,
+              }
+            : undefined,
+        jeweleryConfig:
+          vertical === "JEWELERY"
+            ? {
+                bisLicenseNumber: text(form, "bisLicenseNumber") || undefined,
+                hallmarkCertified: form.get("hallmarkCertified") === "on",
+                insuredDelivery: form.get("insuredDelivery") === "on",
+              }
+            : undefined,
         seo: {
           storeTitle: text(form, "storeTitle"),
           metaTitle: text(form, "metaTitle"),
@@ -359,6 +384,78 @@ export function SellerStoreSetupPanel() {
             </div>
 
 
+
+            {vertical === "FOOD" && (
+              <div className="grid gap-3 rounded-lg border border-border bg-muted p-3">
+                <div className="text-sm font-medium text-foreground">Kitchen &amp; Food Delivery Settings</div>
+                <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+                  <Field
+                    name="fssaiNumber"
+                    label="FSSAI License No."
+                    defaultValue={store?.foodConfig?.fssaiNumber}
+                    optional
+                  />
+                  <Field
+                    name="avgPrepTimeMinutes"
+                    label="Avg Prep Time (mins)"
+                    type="number"
+                    defaultValue={store?.foodConfig?.avgPrepTimeMinutes ?? ""}
+                    optional
+                  />
+                  <Field
+                    name="packagingFee"
+                    label="Packaging Fee (Rs.)"
+                    type="number"
+                    defaultValue={store?.foodConfig?.packagingFee ?? ""}
+                    optional
+                  />
+                  <Field
+                    name="cuisineTypes"
+                    label="Cuisine Types (CSV)"
+                    defaultValue={(store?.foodConfig?.cuisineTypes || []).join(", ")}
+                    optional
+                  />
+                </div>
+                <label className="flex w-fit items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground">
+                  <input
+                    name="isPureVeg"
+                    type="checkbox"
+                    defaultChecked={Boolean(store?.foodConfig?.isPureVeg)}
+                  />
+                  Pure Veg Kitchen
+                </label>
+              </div>
+            )}
+
+            {vertical === "JEWELERY" && (
+              <div className="grid gap-3 rounded-lg border border-border bg-muted p-3">
+                <div className="text-sm font-medium text-foreground">Jewelry &amp; Hallmark Settings</div>
+                <div className="grid gap-3 md:grid-cols-3">
+                  <Field
+                    name="bisLicenseNumber"
+                    label="BIS License No."
+                    defaultValue={store?.jeweleryConfig?.bisLicenseNumber}
+                    optional
+                  />
+                  <label className="flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground self-end">
+                    <input
+                      name="hallmarkCertified"
+                      type="checkbox"
+                      defaultChecked={Boolean(store?.jeweleryConfig?.hallmarkCertified)}
+                    />
+                    BIS Hallmark Certified
+                  </label>
+                  <label className="flex items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground self-end">
+                    <input
+                      name="insuredDelivery"
+                      type="checkbox"
+                      defaultChecked={Boolean(store?.jeweleryConfig?.insuredDelivery)}
+                    />
+                    Insured High-Value Delivery
+                  </label>
+                </div>
+              </div>
+            )}
 
             <div className="grid gap-3 md:grid-cols-3">
               <Field name="storeTitle" label="Store Title" defaultValue={store?.seo?.storeTitle} />

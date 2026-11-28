@@ -6,6 +6,7 @@ import {
     checkServiceabilityService,
     createStoreService,
     getNearbyStoresService,
+    getPublicStoresService,
     getSellerStoresService,
     getStoreDetailsService,
     toggleStoreStatusService,
@@ -35,6 +36,11 @@ export const getNearbyStoresController = asyncHandler(async (req: Request, res: 
     const data = req.query as unknown as SearchNearbyStoresInput;
     const stores = await getNearbyStoresService(data.lng as number, data.lat as number, data.radius as number, data.type as StoreType, data.isOpen as boolean);
     res.status(200).json(new ApiResponse(200, stores, "Nearby stores fetched successfully"));
+});
+
+export const getPublicStoresController = asyncHandler(async (req: Request, res: Response) => {
+    const result = await getPublicStoresService(req.query);
+    res.status(200).json(new ApiResponse(200, result, "Public stores fetched successfully"));
 });
 
 /**

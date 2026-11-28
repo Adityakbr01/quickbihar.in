@@ -32,3 +32,4 @@ describe("Vertical Filter Query Builders", () => {
     expect(buildSellerVerticalCondition("ALL")).toBeNull();
   });
 });
+

@@ -1,0 +1,1186 @@
+[
+ {
+  "_id": "6ad395828bb54985515eb432",
+  "subOrderId": "QB-2656393532-S1",
+  "parentOrderId": "6ad395818bb54985515eb42f",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-M",
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerSubtotal": 899
+   }
+  ],
+  "subtotal": 899,
+  "tax": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 134.85,
+  "sellerNet": 764.15,
+  "appNetAfterRider": 154.85,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 899,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 40,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 134.85,
+   "commissionPercent": 15,
+   "sellerNet": 764.15,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 174.85,
+   "appNetAfterRider": 154.85
+  },
+  "payableAmount": 939,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "450010",
+   "deliveryOtp": "183166",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-17T15:35:54.864Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call",
+   "note": "Customer confirmed phone verification"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-17T15:34:26.953Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-17T15:35:54.864Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call",
+     "note": "Customer confirmed phone verification"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:06.414Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-17T15:34:26.957Z",
+  "updatedAt": "2026-10-18T05:05:06.510Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad3990e8bb54985515eb43e",
+  "subOrderId": "QB-1711718606-S1",
+  "parentOrderId": "6ad3990b8bb54985515eb43b",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-M",
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerSubtotal": 899
+   }
+  ],
+  "subtotal": 899,
+  "tax": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 134.85,
+  "sellerNet": 764.15,
+  "appNetAfterRider": 154.85,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 899,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 40,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 134.85,
+   "commissionPercent": 15,
+   "sellerNet": 764.15,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 174.85,
+   "appNetAfterRider": 154.85
+  },
+  "payableAmount": 939,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "663955",
+   "deliveryOtp": "557401",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-17T15:49:37.123Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call",
+   "note": "Re-audit phone verification success"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-17T15:49:34.664Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-17T15:49:37.123Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call",
+     "note": "Re-audit phone verification success"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:08.700Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-17T15:49:34.668Z",
+  "updatedAt": "2026-10-18T05:05:08.705Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad3a1c5c5f693c371b3b24b",
+  "subOrderId": "QB-4049455732-S1",
+  "parentOrderId": "6ad3a1c4c5f693c371b3b248",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2bb2d4e39dc14563db9",
+    "title": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket",
+    "sku": "KURTA-IVR-44",
+    "size": "44 (XL)",
+    "color": "Ivory & Maroon",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_silk_kurta_1789051575955_jSoUrFA9A.jpg",
+    "quantity": 1,
+    "price": 2199,
+    "sellerSubtotal": 2199
+   }
+  ],
+  "subtotal": 2199,
+  "tax": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 329.85,
+  "sellerNet": 1869.15,
+  "appNetAfterRider": 309.85,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 2199,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 0,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 329.85,
+   "commissionPercent": 15,
+   "sellerNet": 1869.15,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 329.85,
+   "appNetAfterRider": 309.85
+  },
+  "payableAmount": 2199,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": true,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "596186",
+   "deliveryOtp": "745003",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:04:58.610Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-17T16:26:45.065Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "COD order placed — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:04:58.610Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:12.012Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-17T16:26:45.095Z",
+  "updatedAt": "2026-10-18T05:05:12.014Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad3a1f4c5f693c371b3b273",
+  "subOrderId": "QB-4282995370-S1",
+  "parentOrderId": "6ad3a1dcc5f693c371b3b26e",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-S",
+    "size": "38 (S)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerSubtotal": 899
+   }
+  ],
+  "subtotal": 899,
+  "tax": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 134.85,
+  "sellerNet": 764.15,
+  "appNetAfterRider": 154.85,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 899,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 40,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 134.85,
+   "commissionPercent": 15,
+   "sellerNet": 764.15,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 174.85,
+   "appNetAfterRider": 154.85
+  },
+  "payableAmount": 939,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "783307",
+   "deliveryOtp": "226093",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:04:59.916Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-17T16:27:32.019Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:04:59.916Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:29.685Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-17T16:27:32.024Z",
+  "updatedAt": "2026-10-18T05:05:29.686Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad3abfc146760993239c174",
+  "subOrderId": "QB-0198965119-S1",
+  "parentOrderId": "6ad3abfb146760993239c171",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-XL",
+    "size": "44 (XL)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 2,
+    "price": 899,
+    "sellerSubtotal": 1798
+   }
+  ],
+  "subtotal": 1798,
+  "tax": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 20,
+  "platformCommission": 269.7,
+  "sellerNet": 1528.3,
+  "appNetAfterRider": 249.7,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 1798,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 0,
+   "customerDynamicSurchargeShare": 20,
+   "platformCommission": 269.7,
+   "commissionPercent": 15,
+   "sellerNet": 1528.3,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 40,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 20
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": true
+   },
+   "appGrossRevenue": 289.7,
+   "appNetAfterRider": 249.7
+  },
+  "payableAmount": 1818,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": true,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "890411",
+   "deliveryOtp": "891352",
+   "payoutAmount": 40,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 20
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:04:52.420Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-17T17:10:20.308Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "COD order placed — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:04:52.420Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:14.804Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-17T17:10:20.319Z",
+  "updatedAt": "2026-10-18T05:05:14.808Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad3ada9146760993239c219",
+  "subOrderId": "QB-4242321975-S1",
+  "parentOrderId": "6ad3ad90146760993239c212",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-S",
+    "size": "38 (S)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerSubtotal": 899
+   },
+   {
+    "productId": "6acefd3d222f73bdb90d8e12",
+    "title": "Beige Graphic-Print Streetwear T-Shirt",
+    "sku": "ADI-MEN-KPSYC-S",
+    "size": "S",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/tee_mustard_1791950140523_CYSJMTR2Q.jpg",
+    "quantity": 1,
+    "price": 599,
+    "sellerSubtotal": 599
+   }
+  ],
+  "subtotal": 1498,
+  "tax": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 20,
+  "platformCommission": 224.7,
+  "sellerNet": 1273.3,
+  "appNetAfterRider": 204.7,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 1498,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 0,
+   "customerDynamicSurchargeShare": 20,
+   "platformCommission": 224.7,
+   "commissionPercent": 15,
+   "sellerNet": 1273.3,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 40,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 20
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": true
+   },
+   "appGrossRevenue": 244.7,
+   "appNetAfterRider": 204.7
+  },
+  "payableAmount": 1518,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "213438",
+   "deliveryOtp": "964160",
+   "payoutAmount": 40,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 20
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:04:48.232Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-17T17:17:29.734Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:04:48.232Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:16.628Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-17T17:17:29.739Z",
+  "updatedAt": "2026-10-18T05:05:16.629Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad452e241b22441c6772fc9",
+  "subOrderId": "QB-7391889885-S1",
+  "parentOrderId": "6ad452db41b22441c6772fc6",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-M",
+    "size": "40 (M)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerSubtotal": 899
+   }
+  ],
+  "subtotal": 899,
+  "tax": 0,
+  "shippingFee": 40,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 134.85,
+  "sellerNet": 764.15,
+  "appNetAfterRider": 154.85,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 899,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 40,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 134.85,
+   "commissionPercent": 15,
+   "sellerNet": 764.15,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 174.85,
+   "appNetAfterRider": 154.85
+  },
+  "payableAmount": 939,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "131011",
+   "deliveryOtp": "699519",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:04:46.573Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-18T05:02:26.619Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:04:46.574Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:05:18.083Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-18T05:02:26.703Z",
+  "updatedAt": "2026-10-18T05:05:18.084Z",
+  "__v": 1
+ },
+ {
+  "_id": "6ad453e041b22441c6773247",
+  "subOrderId": "QB-9936543800-S1",
+  "parentOrderId": "6ad453d941b22441c6773242",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aa2c2b12d4e39dc14563db2",
+    "title": "Royal Oxford Pure Cotton Slim Fit Casual Shirt",
+    "sku": "SHIRT-NVY-L",
+    "size": "42 (L)",
+    "color": "Navy Blue",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_oxford_shirt_1789051566913_btQbmlXWC.jpg",
+    "quantity": 1,
+    "price": 899,
+    "sellerSubtotal": 899
+   },
+   {
+    "productId": "6aa2c2bb2d4e39dc14563db9",
+    "title": "Royal Handcrafted Raw Silk Kurta with Embroidered Nehru Jacket",
+    "sku": "KURTA-IVR-40",
+    "size": "40 (M)",
+    "color": "Ivory & Maroon",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/aditya_mens_silk_kurta_1789051575955_jSoUrFA9A.jpg",
+    "quantity": 1,
+    "price": 2199,
+    "sellerSubtotal": 2199
+   }
+  ],
+  "subtotal": 3098,
+  "tax": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 464.7,
+  "sellerNet": 2633.3,
+  "appNetAfterRider": 444.7,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 3098,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 0,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 464.7,
+   "commissionPercent": 15,
+   "sellerNet": 2633.3,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 464.7,
+   "appNetAfterRider": 444.7
+  },
+  "payableAmount": 3098,
+  "status": "PROCESSING",
+  "packageDetails": {
+   "weight": 0,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true,
+   "isHighValue": false,
+   "isPerishable": false
+  },
+  "delivery": {
+   "status": "UNASSIGNED",
+   "pickupOtp": "256362",
+   "deliveryOtp": "407176",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:24:22.963Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-18T05:06:40.213Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:24:22.963Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-11-28T14:22:35.491Z",
+    "ipAddress": "10.232.11.27",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   }
+  ],
+  "createdAt": "2026-10-18T05:06:40.219Z",
+  "updatedAt": "2026-11-28T14:22:35.497Z",
+  "__v": 1,
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6ad454f641b22441c677337d",
+  "subOrderId": "QB-2712481126-S1",
+  "parentOrderId": "6ad454ef41b22441c677337a",
+  "sellerId": "6a9c2739a9693d1c9e7603da",
+  "storeId": "6a9c30b4443d4e1d0c9729fb",
+  "items": [
+   {
+    "productId": "6aae5b932d4e39dc145a844c",
+    "title": "Stardust Celestial 925 Sterling Silver Crescent Moon & Star Charm Bracelet",
+    "sku": "GZ-BR-STAR-01",
+    "size": "6.5 + 1.5 Inch Extender",
+    "color": "Rhodium Silver",
+    "image": "https://ik.imagekit.io/k2n57ywshu/products/genz/genz_celestial_star_bracelet_1789811600209_OkjVCVKvr.jpg",
+    "quantity": 2,
+    "price": 3199,
+    "sellerSubtotal": 6398
+   }
+  ],
+  "subtotal": 6398,
+  "tax": 0,
+  "shippingFee": 0,
+  "dynamicDeliverySurcharge": 0,
+  "platformCommission": 959.7,
+  "sellerNet": 5438.3,
+  "appNetAfterRider": 939.7,
+  "pricingSnapshot": {
+   "sellerId": "6a9c2739a9693d1c9e7603da",
+   "storeId": "6a9c30b4443d4e1d0c9729fb",
+   "sellerItemSubtotal": 6398,
+   "sellerCouponShare": 0,
+   "customerDeliveryFeeShare": 0,
+   "customerDynamicSurchargeShare": 0,
+   "platformCommission": 959.7,
+   "commissionPercent": 15,
+   "sellerNet": 5438.3,
+   "distanceKm": 0,
+   "riderBasePayout": 20,
+   "riderPayoutEstimate": 20,
+   "riderBonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "bonusFlags": {
+    "rain": false,
+    "peak": false,
+    "festival": false,
+    "night": false
+   },
+   "appGrossRevenue": 959.7,
+   "appNetAfterRider": 939.7
+  },
+  "payableAmount": 6398,
+  "status": "REFUNDED",
+  "packageDetails": {
+   "weight": 500,
+   "packageCount": 1,
+   "isFragile": false,
+   "isCod": false,
+   "otpRequired": true,
+   "pickupNotes": "",
+   "pickupTiming": "2026-11-28T14:22:45.615Z",
+   "lockedAt": "2026-11-28T14:22:45.615Z"
+  },
+  "delivery": {
+   "status": "CANCELLED",
+   "pickupOtp": "387335",
+   "deliveryOtp": "177102",
+   "payoutAmount": 20,
+   "distanceKm": 0,
+   "bonuses": {
+    "rain": 0,
+    "peak": 0,
+    "festival": 0,
+    "night": 0
+   },
+   "currentLocation": {
+    "heading": 0
+   },
+   "events": []
+  },
+  "sellerConfirmation": {
+   "confirmedAt": "2026-10-18T05:24:17.616Z",
+   "confirmedBy": "6a9c2739a9693d1c9e7603da",
+   "method": "phone_call"
+  },
+  "timeline": [
+   {
+    "status": "PENDING_SELLER_CONFIRMATION",
+    "actor": "SYSTEM",
+    "timestamp": "2026-10-18T05:11:18.082Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Payment verified — seller must call the customer to confirm"
+    }
+   },
+   {
+    "status": "CONFIRMED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:24:17.616Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Seller confirmed the order after a phone call.",
+     "method": "phone_call"
+    }
+   },
+   {
+    "status": "PROCESSING",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:36:06.866Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller accepted and started processing the order"
+    }
+   },
+   {
+    "status": "PACKED",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-10-18T05:37:17.737Z",
+    "ipAddress": "172.19.0.1",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Seller packed the items"
+    }
+   },
+   {
+    "status": "READY_FOR_PICKUP",
+    "actor": "SELLER",
+    "actorId": "6a9c2739a9693d1c9e7603da",
+    "timestamp": "2026-11-28T14:22:45.616Z",
+    "ipAddress": "10.232.11.27",
+    "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "metadata": {
+     "message": "Package details locked. Ready for rider assignment."
+    }
+   },
+   {
+    "status": "REFUNDED",
+    "actor": "SYSTEM",
+    "timestamp": "2026-11-28T14:52:56.516Z",
+    "ipAddress": "0.0.0.0",
+    "deviceInfo": "Unknown Device",
+    "metadata": {
+     "message": "Full refund of ₹6398.00 automatically processed via Razorpay (Refund ID: rfnd_U5dR27bZ2ofAtc). Reason: AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+     "reason": "AUTOMATIC_CANCELLATION: No delivery partner available within 15 KM radius after 30 minutes. Full refund initiated.",
+     "refundMethod": "RAZORPAY",
+     "refundId": "rfnd_U5dR27bZ2ofAtc",
+     "amount": 6398
+    }
+   }
+  ],
+  "createdAt": "2026-10-18T05:11:18.092Z",
+  "updatedAt": "2026-11-28T14:52:56.549Z",
+  "__v": 4,
+  "vertical": "CLOTHING"
+ }
+]

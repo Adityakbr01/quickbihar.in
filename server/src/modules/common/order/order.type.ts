@@ -82,6 +82,8 @@ export interface IOrderPricingSnapshot {
     quotedAt?: Date;
     marketplaceCommissionPercent?: number;
     shippingFee?: number;
+    packagingFee?: number;
+    estimatedPrepMinutes?: number;
     dynamicDeliverySurcharge?: number;
     platformCommissionTotal?: number;
     riderPayoutEstimateTotal?: number;

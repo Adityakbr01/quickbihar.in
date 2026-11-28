@@ -19,6 +19,7 @@ import SeoRouter from "@/src/seo/SeoRouter";
 import { normalizeExpoPathForWeb } from "@/src/utils/navigation";
 import DesktopNavbar from "@/src/features/clothing/home/components/DesktopNavbar";
 import JeweleryDesktopNavbar from "@/src/features/Jewelery/components/JeweleryDesktopNavbar";
+import FoodDesktopNavbar from "@/src/features/food/components/FoodDesktopNavbar";
 import BottomTabBar from "@/src/components/common/BottomTabBar";
 import ScrollRestoration from "@/src/components/common/ScrollRestoration";
 
@@ -134,6 +135,45 @@ const JeweleryTryOnScreen = lazy(() =>
 const JeweleryWishlistScreen = lazy(
   () => import("@/src/features/Jewelery/wishlist"),
 );
+
+// Food Screens (lazy — separate Swiggy/Zomato-styled module bundle)
+const FoodHomeScreen = lazy(
+  () => import("@/src/features/food/screens/FoodHomeScreen"),
+);
+const FoodKitchensScreen = lazy(
+  () => import("@/src/features/food/screens/FoodKitchensScreen"),
+);
+const FoodKitchenDetailScreen = lazy(
+  () => import("@/src/features/food/screens/FoodKitchenDetailScreen"),
+);
+const FoodSearchScreen = lazy(
+  () => import("@/src/features/food/screens/FoodSearchScreen"),
+);
+const FoodDishDetailScreen = lazy(
+  () => import("@/src/features/food/screens/FoodDishDetailScreen"),
+);
+const FoodCartScreen = lazy(
+  () => import("@/src/features/food/screens/FoodCartScreen"),
+);
+const FoodCheckoutScreen = lazy(
+  () => import("@/src/features/food/screens/FoodCheckoutScreen"),
+);
+const FoodOrdersScreen = lazy(
+  () => import("@/src/features/food/screens/FoodOrdersScreen"),
+);
+const FoodOrderDetailScreen = lazy(
+  () => import("@/src/features/food/screens/FoodOrderDetailScreen"),
+);
+const FoodOrderSuccessScreen = lazy(
+  () => import("@/src/features/food/screens/FoodOrderSuccessScreen"),
+);
+const FoodWishlistScreen = lazy(
+  () => import("@/src/features/food/screens/FoodWishlistScreen"),
+);
+const FoodAccountScreen = lazy(
+  () => import("@/src/features/food/screens/FoodAccountScreen"),
+);
+
 const LocationDetailScreen = lazy(
   () => import("@/src/features/common/locations/screens/LocationDetailScreen"),
 );
@@ -213,7 +253,10 @@ function ModuleSync() {
       location.pathname.startsWith("/jewelery/") ||
       location.pathname === "/jewelry" ||
       location.pathname.startsWith("/jewelry/");
-    setModule(isJewelery ? "jewelery" : "clothing");
+    const isFood =
+      location.pathname === "/food" ||
+      location.pathname.startsWith("/food/");
+    setModule(isFood ? "food" : isJewelery ? "jewelery" : "clothing");
   }, [location.pathname, setModule]);
 
   return null;
@@ -227,11 +270,15 @@ function MainLayout() {
     location.pathname.startsWith("/jewelery/") ||
     location.pathname === "/jewelry" ||
     location.pathname.startsWith("/jewelry/");
+  const isFoodRoute =
+    location.pathname === "/food" ||
+    location.pathname.startsWith("/food/");
   // Auth flows are full-screen tasks — no navbars behind them.
   const isAuthRoute =
     location.pathname === "/auth" ||
     location.pathname.startsWith("/auth/") ||
-    location.pathname.startsWith("/jewelery/auth/");
+    location.pathname.startsWith("/jewelery/auth/") ||
+    location.pathname.startsWith("/food/auth/");
 
   return (
     <div
@@ -245,6 +292,8 @@ function MainLayout() {
       <>
         {isAuthRoute ? null : isJeweleryRoute ? (
           <JeweleryDesktopNavbar />
+        ) : isFoodRoute ? (
+          <FoodDesktopNavbar />
         ) : (
           <DesktopNavbar />
         )}
@@ -457,6 +506,37 @@ function MainLayout() {
               path="/jewelery/product/:id"
               element={<JeweleryProductDetailScreen />}
             />
+
+            {/* Food Module */}
+            <Route path="/food" element={<FoodHomeScreen />} />
+            <Route path="/food/kitchens" element={<FoodKitchensScreen />} />
+            <Route path="/food/kitchen/:id" element={<FoodKitchenDetailScreen />} />
+            <Route path="/food/search" element={<FoodSearchScreen />} />
+            <Route path="/food/veg" element={<FoodSearchScreen pureVegPreset />} />
+            <Route path="/food/dish/:id" element={<FoodDishDetailScreen />} />
+            <Route path="/food/product/:id" element={<FoodDishDetailScreen />} />
+            <Route path="/food/cart" element={<FoodCartScreen />} />
+            <Route path="/food/bag" element={<FoodCartScreen />} />
+            <Route path="/food/checkout" element={<FoodCheckoutScreen />} />
+            <Route path="/food/orders" element={<FoodOrdersScreen />} />
+            <Route path="/food/orders/:id" element={<FoodOrderDetailScreen />} />
+            <Route path="/food/order/:id" element={<FoodOrderDetailScreen />} />
+            <Route path="/food/order-detail" element={<FoodOrderDetailScreen />} />
+            <Route path="/food/order-detail/:id" element={<FoodOrderDetailScreen />} />
+            <Route path="/food/order-success" element={<FoodOrderSuccessScreen />} />
+            <Route path="/food/order-success/:orderId" element={<FoodOrderSuccessScreen />} />
+            <Route path="/food/wishlist" element={<FoodWishlistScreen />} />
+            <Route path="/food/account" element={<FoodAccountScreen />} />
+            <Route path="/food/account/orders" element={<FoodOrdersScreen />} />
+            <Route path="/food/account/orders/:id" element={<FoodOrderDetailScreen />} />
+            <Route path="/food/account/wishlist" element={<FoodWishlistScreen />} />
+            <Route path="/food/account/addresses" element={<SavedAddressesScreen />} />
+            <Route path="/food/account/address-form" element={<AddressFormScreen />} />
+            <Route path="/food/addresses" element={<SavedAddressesScreen />} />
+            <Route path="/food/address-form" element={<AddressFormScreen />} />
+            <Route path="/food/notifications" element={<NotificationScreen />} />
+            <Route path="/food/auth/sign-in" element={<AuthScreen />} />
+            <Route path="/food/auth/sign-up" element={<AuthScreen />} />
 
             {/* Catch-all: normalize legacy Expo paths, else module home */}
             <Route path="*" element={<LegacyRedirect />} />

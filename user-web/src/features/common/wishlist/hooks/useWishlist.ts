@@ -53,7 +53,10 @@ export const useWishlist = () => {
           const modules = { ...s.modules };
           serverProductMap.forEach((prod, pId) => {
             if (prod?.vertical === "JEWELERY") modules[pId] = "jewelery";
-            else if (modules[pId] !== "jewelery") modules[pId] = "clothing";
+            else if (prod?.vertical === "FOOD") modules[pId] = "food";
+            else if (modules[pId] !== "jewelery" && modules[pId] !== "food") {
+              modules[pId] = "clothing";
+            }
           });
           return {
             items: Array.from(new Set([...s.items, ...serverIds])),
@@ -91,10 +94,10 @@ export const useWishlist = () => {
 
       const validProducts = resolvedProducts.filter(Boolean);
 
-      // Clothing wishlist shows clothing products only — jewelery pieces
-      // belong to the jewelery wishlist even though the id list is shared.
+      // Clothing wishlist shows clothing products only — jewelry and food items
+      // belong to their dedicated wishlists even though the id list is shared.
       const clothingProducts = validProducts.filter(
-        (p: any) => p?.vertical !== "JEWELERY",
+        (p: any) => p?.vertical !== "JEWELERY" && p?.vertical !== "FOOD",
       );
 
       // Cache newly resolved products without re-mutating if identical

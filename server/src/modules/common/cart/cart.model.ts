@@ -1,7 +1,7 @@
 import mongoose, { Schema, Document, Types } from "mongoose";
 
-/** Storefront cart modules. One user cart holds lines for every module; each line is tagged so clothing and jewelery bags stay separate. */
-export const CART_MODULES = ["clothing", "jewelery"] as const;
+/** Storefront cart modules. One user cart holds lines for every module; each line is tagged so clothing, jewelery, and food bags stay separate. */
+export const CART_MODULES = ["clothing", "jewelery", "food"] as const;
 export type CartModule = (typeof CART_MODULES)[number];
 
 export interface ICartItem {

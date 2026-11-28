@@ -1,0 +1,449 @@
+[
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a9",
+  "name": "Women's Footwear Size Chart",
+  "description": "Standard Indian/UK shoe sizes for Women (UK 3 to UK 8) with foot length in cm.",
+  "category": "Women",
+  "unit": "cm",
+  "fields": [
+   "Size",
+   "US Size",
+   "EU Size",
+   "Foot Length (cm)"
+  ],
+  "data": [
+   {
+    "size": "UK 3",
+    "US Size": "5",
+    "EU Size": "36",
+    "Foot Length (cm)": 22.8
+   },
+   {
+    "size": "UK 4",
+    "US Size": "6",
+    "EU Size": "37",
+    "Foot Length (cm)": 23.7
+   },
+   {
+    "size": "UK 5",
+    "US Size": "7",
+    "EU Size": "38",
+    "Foot Length (cm)": 24.5
+   },
+   {
+    "size": "UK 6",
+    "US Size": "8",
+    "EU Size": "39",
+    "Foot Length (cm)": 25.4
+   },
+   {
+    "size": "UK 7",
+    "US Size": "9",
+    "EU Size": "40",
+    "Foot Length (cm)": 26.2
+   },
+   {
+    "size": "UK 8",
+    "US Size": "10",
+    "EU Size": "41",
+    "Foot Length (cm)": 27
+   }
+  ],
+  "howToMeasure": [
+   "Foot Length: Measure heel to big toe distance."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.466Z",
+  "updatedAt": "2026-08-31T10:58:14.466Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a3",
+  "name": "Men's T-Shirt Size Chart",
+  "description": "Standard Men's T-Shirt size chart (S to XXL) covering Chest, Length, and Shoulder measurements.",
+  "category": "Men",
+  "unit": "inches",
+  "fields": [
+   "Size",
+   "Chest",
+   "Length",
+   "Shoulder"
+  ],
+  "data": [
+   {
+    "size": "S",
+    "Chest": 38,
+    "Length": 27,
+    "Shoulder": 17
+   },
+   {
+    "size": "M",
+    "Chest": 40,
+    "Length": 28,
+    "Shoulder": 18
+   },
+   {
+    "size": "L",
+    "Chest": 42,
+    "Length": 29,
+    "Shoulder": 19
+   },
+   {
+    "size": "XL",
+    "Chest": 44,
+    "Length": 30,
+    "Shoulder": 20
+   },
+   {
+    "size": "XXL",
+    "Chest": 46,
+    "Length": 31,
+    "Shoulder": 21
+   }
+  ],
+  "howToMeasure": [
+   "Chest: Measure around the fullest part of your chest.",
+   "Shoulder: Measure from one shoulder tip to the other across the back.",
+   "Length: Measure from highest point of shoulder down to bottom hem."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.465Z",
+  "updatedAt": "2026-08-31T10:58:14.465Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a5",
+  "name": "Men's Jeans & Trousers Size Chart",
+  "description": "Men's bottomwear size chart (30 to 40) for jeans, chinos, and trousers.",
+  "category": "Men",
+  "unit": "inches",
+  "fields": [
+   "Size",
+   "Waist",
+   "Hip",
+   "Inseam",
+   "Outseam"
+  ],
+  "data": [
+   {
+    "size": "30",
+    "Waist": 30,
+    "Hip": 38,
+    "Inseam": 30,
+    "Outseam": 40
+   },
+   {
+    "size": "32",
+    "Waist": 32,
+    "Hip": 40,
+    "Inseam": 30.5,
+    "Outseam": 41
+   },
+   {
+    "size": "34",
+    "Waist": 34,
+    "Hip": 42,
+    "Inseam": 31,
+    "Outseam": 42
+   },
+   {
+    "size": "36",
+    "Waist": 36,
+    "Hip": 44,
+    "Inseam": 31.5,
+    "Outseam": 43
+   },
+   {
+    "size": "38",
+    "Waist": 38,
+    "Hip": 46,
+    "Inseam": 32,
+    "Outseam": 44
+   },
+   {
+    "size": "40",
+    "Waist": 40,
+    "Hip": 48,
+    "Inseam": 32,
+    "Outseam": 44.5
+   }
+  ],
+  "howToMeasure": [
+   "Waist: Measure around natural waistline.",
+   "Inseam: Measure from crotch to ankle bone."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.466Z",
+  "updatedAt": "2026-08-31T10:58:14.466Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a6",
+  "name": "Women's Kurti & Top Size Chart",
+  "description": "Standard Women's Kurti and Topwear sizes (XS to XXL) covering bust, waist, and shoulder.",
+  "category": "Women",
+  "unit": "inches",
+  "fields": [
+   "Size",
+   "Bust",
+   "Waist",
+   "Shoulder",
+   "Length"
+  ],
+  "data": [
+   {
+    "size": "XS",
+    "Bust": 32,
+    "Waist": 26,
+    "Shoulder": 13.5,
+    "Length": 24
+   },
+   {
+    "size": "S",
+    "Bust": 34,
+    "Waist": 28,
+    "Shoulder": 14,
+    "Length": 24.5
+   },
+   {
+    "size": "M",
+    "Bust": 36,
+    "Waist": 30,
+    "Shoulder": 14.5,
+    "Length": 25
+   },
+   {
+    "size": "L",
+    "Bust": 38,
+    "Waist": 32,
+    "Shoulder": 15,
+    "Length": 25.5
+   },
+   {
+    "size": "XL",
+    "Bust": 40,
+    "Waist": 34,
+    "Shoulder": 15.5,
+    "Length": 26
+   },
+   {
+    "size": "XXL",
+    "Bust": 42,
+    "Waist": 36,
+    "Shoulder": 16,
+    "Length": 26.5
+   }
+  ],
+  "howToMeasure": [
+   "Bust: Measure around fullest part of bust.",
+   "Waist: Measure around narrowest part of waist."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.466Z",
+  "updatedAt": "2026-08-31T10:58:14.466Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a7",
+  "name": "Women's Jeans & Bottomwear Size Chart",
+  "description": "Women's bottomwear sizes (26 to 36) mapping waist, hips, and outseam length.",
+  "category": "Women",
+  "unit": "inches",
+  "fields": [
+   "Size",
+   "Waist",
+   "Hip",
+   "Outseam"
+  ],
+  "data": [
+   {
+    "size": "26",
+    "Waist": 26,
+    "Hip": 34,
+    "Outseam": 38
+   },
+   {
+    "size": "28",
+    "Waist": 28,
+    "Hip": 36,
+    "Outseam": 38.5
+   },
+   {
+    "size": "30",
+    "Waist": 30,
+    "Hip": 38,
+    "Outseam": 39
+   },
+   {
+    "size": "32",
+    "Waist": 32,
+    "Hip": 40,
+    "Outseam": 39.5
+   },
+   {
+    "size": "34",
+    "Waist": 34,
+    "Hip": 42,
+    "Outseam": 40
+   },
+   {
+    "size": "36",
+    "Waist": 36,
+    "Hip": 44,
+    "Outseam": 40.5
+   }
+  ],
+  "howToMeasure": [
+   "Waist: Measure around waist.",
+   "Hip: Measure around fullest part of hips."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.466Z",
+  "updatedAt": "2026-08-31T10:58:14.466Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a4",
+  "name": "Men's Formal & Casual Shirt Size Chart",
+  "description": "Standard Men's Shirt sizes (38 to 46) mapping collar neck size, chest, shoulder, sleeve, and length.",
+  "category": "Men",
+  "unit": "inches",
+  "fields": [
+   "Size",
+   "Collar",
+   "Chest",
+   "Shoulder",
+   "Sleeve",
+   "Length"
+  ],
+  "data": [
+   {
+    "size": "38 (S)",
+    "Collar": 15,
+    "Chest": 40,
+    "Shoulder": 18,
+    "Sleeve": 24.5,
+    "Length": 29
+   },
+   {
+    "size": "40 (M)",
+    "Collar": 15.7,
+    "Chest": 42,
+    "Shoulder": 18.5,
+    "Sleeve": 25,
+    "Length": 30
+   },
+   {
+    "size": "42 (L)",
+    "Collar": 16.5,
+    "Chest": 44,
+    "Shoulder": 19.5,
+    "Sleeve": 25.5,
+    "Length": 31
+   },
+   {
+    "size": "44 (XL)",
+    "Collar": 17.3,
+    "Chest": 46,
+    "Shoulder": 20.5,
+    "Sleeve": 26,
+    "Length": 32
+   },
+   {
+    "size": "46 (XXL)",
+    "Collar": 18.1,
+    "Chest": 48,
+    "Shoulder": 21.5,
+    "Sleeve": 26.5,
+    "Length": 33
+   }
+  ],
+  "howToMeasure": [
+   "Collar/Neck: Measure around base of neck.",
+   "Chest: Measure around fullest part of chest."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.466Z",
+  "updatedAt": "2026-08-31T10:58:14.466Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40a8",
+  "name": "Men's Footwear (Shoes) Size Chart",
+  "description": "Standard Indian/UK shoe sizes for Men (UK 6 to UK 11) with foot length in cm.",
+  "category": "Men",
+  "unit": "cm",
+  "fields": [
+   "Size",
+   "US Size",
+   "EU Size",
+   "Foot Length (cm)"
+  ],
+  "data": [
+   {
+    "size": "UK 6",
+    "US Size": "7",
+    "EU Size": "40",
+    "Foot Length (cm)": 25.4
+   },
+   {
+    "size": "UK 7",
+    "US Size": "8",
+    "EU Size": "41",
+    "Foot Length (cm)": 26.3
+   },
+   {
+    "size": "UK 8",
+    "US Size": "9",
+    "EU Size": "42",
+    "Foot Length (cm)": 27.2
+   },
+   {
+    "size": "UK 9",
+    "US Size": "10",
+    "EU Size": "43",
+    "Foot Length (cm)": 28
+   },
+   {
+    "size": "UK 10",
+    "US Size": "11",
+    "EU Size": "44.5",
+    "Foot Length (cm)": 28.9
+   },
+   {
+    "size": "UK 11",
+    "US Size": "12",
+    "EU Size": "46",
+    "Foot Length (cm)": 29.8
+   }
+  ],
+  "howToMeasure": [
+   "Foot Length: Measure heel to longest toe distance."
+  ],
+  "scope": "GLOBAL",
+  "productIds": [],
+  "isActive": true,
+  "approvalStatus": "APPROVED",
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.466Z",
+  "updatedAt": "2026-08-31T10:58:14.466Z"
+ }
+]

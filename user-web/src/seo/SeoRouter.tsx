@@ -20,6 +20,10 @@ import { isNoIndexPath } from './routes';
 import { getCanonicalUrl } from './site';
 import {
   categoryMeta,
+  foodKitchensMeta,
+  foodMeta,
+  foodSearchMeta,
+  foodVegMeta,
   homeMeta,
   jeweleryCollectionsMeta,
   jeweleryMeta,
@@ -37,6 +41,7 @@ import {
   breadcrumbSchema,
   collectionSchema,
   faqPageSchema,
+  foodEstablishmentSchema,
   jewelryStoreSchema,
   mallSchema,
   organizationSchema,
@@ -56,6 +61,7 @@ import { useProductById } from '@/src/features/clothing/product/hooks/useProduct
 import { useMallDetail, usePublicMalls } from '@/src/features/clothing/home/hooks/useMalls';
 import { useCategoryBySlug } from '@/src/features/common/category/hooks/useCategories';
 import { useJeweleryCategories, useJeweleryProduct } from '@/src/features/Jewelery/hooks/useJeweleryCatalog';
+import { useFoodDish } from '@/src/features/food/hooks/useFoodCatalog';
 
 const JEWEL_FAQS = FAQS.map((f) => ({ question: f.q, answer: f.a }));
 
@@ -97,6 +103,18 @@ function ProductSeo({ id }: { id: string }) {
     const meta = {
       ...productMeta(product),
       canonical: getCanonicalUrl(jewelCanonical),
+      robots: 'noindex, nofollow' as const,
+    };
+    return <SeoHead meta={meta} jsonLd={[]} />;
+  }
+  const isFood =
+    String((product as { vertical?: string }).vertical || '').toUpperCase() === 'FOOD';
+  if (isFood) {
+    const slug = String((product as { slug?: string }).slug || id);
+    const foodCanonical = `/food/dish/${slug}`;
+    const meta = {
+      ...productMeta(product),
+      canonical: getCanonicalUrl(foodCanonical),
       robots: 'noindex, nofollow' as const,
     };
     return <SeoHead meta={meta} jsonLd={[]} />;
@@ -153,6 +171,47 @@ function JeweleryProductSeo({ id }: { id: string }) {
       { name: 'Home', path: '/' },
       { name: 'Jewellery', path: '/jewelery' },
       { name },
+    ]),
+  ];
+  return <SeoHead meta={meta} jsonLd={jsonLd} />;
+}
+
+function FoodDishSeo({ id }: { id: string }) {
+  const { data: dish } = useFoodDish(id);
+  if (!dish) return null;
+
+  const slug = dish.slug || dish.id;
+  const meta = staticMeta({
+    title: `${dish.title} | QuickBihar Food`,
+    description:
+      dish.description ||
+      `Order ${dish.title} online from ${dish.kitchen?.name || 'local Bihar kitchens'} on QuickBihar Food.`,
+    keywords: [dish.title, dish.category, dish.kitchen?.name || '', 'order food Bihar', 'QuickBihar Food']
+      .filter(Boolean)
+      .join(', '),
+    path: `/food/dish/${slug}`,
+    image: dish.image,
+    indexable: dish.price > 0,
+  });
+  const jsonLd = [
+    productSchema(
+      {
+        title: dish.title,
+        brand: dish.kitchen?.name || 'QuickBihar Food',
+        description: dish.description,
+        images: dish.images.map((url) => ({ url })),
+        price: dish.price,
+        currency: 'INR',
+        totalStock: dish.totalStock,
+        isActive: true,
+        ratings: { average: dish.rating, count: dish.reviewCount },
+      },
+      meta.canonical,
+    ),
+    breadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Food', path: '/food' },
+      { name: dish.title },
     ]),
   ];
   return <SeoHead meta={meta} jsonLd={jsonLd} />;
@@ -309,6 +368,9 @@ export default function SeoRouter() {
   const jewProductMatch = pathname.match(/^\/jewelery\/product\/([^/]+)$/);
   if (jewProductMatch) return <JeweleryProductSeo id={decodeURIComponent(jewProductMatch[1])} />;
 
+  const foodDishMatch = pathname.match(/^\/food\/(?:dish|product)\/([^/]+)$/);
+  if (foodDishMatch) return <FoodDishSeo id={decodeURIComponent(foodDishMatch[1])} />;
+
   const locationHubMatch = pathname.match(/^\/locations\/bihar\/buxar\/?$/);
   if (locationHubMatch) return <LocationSeo slug="buxar" />;
 
@@ -384,6 +446,65 @@ export default function SeoRouter() {
 
     case '/jewelery/search':
       return <SeoHead meta={jewelerySearchMeta(hasQueryParams)} />;
+
+    case '/food': {
+      const food = foodMeta();
+      return (
+        <SeoHead
+          meta={food}
+          jsonLd={[
+            organizationSchema(),
+            foodEstablishmentSchema(food.canonical),
+            webPageSchema('/food', food.title, food.description),
+            breadcrumbSchema([
+              { name: 'Home', path: '/' },
+              { name: 'Food', path: '/food' },
+            ]),
+          ]}
+        />
+      );
+    }
+
+    case '/food/kitchens': {
+      const kitchens = foodKitchensMeta();
+      return (
+        <SeoHead
+          meta={kitchens}
+          jsonLd={[
+            organizationSchema(),
+            foodEstablishmentSchema(kitchens.canonical),
+            webPageSchema('/food/kitchens', kitchens.title, kitchens.description),
+            breadcrumbSchema([
+              { name: 'Home', path: '/' },
+              { name: 'Food', path: '/food' },
+              { name: 'Kitchens' },
+            ]),
+          ]}
+        />
+      );
+    }
+
+    case '/food/veg': {
+      const veg = foodVegMeta();
+      return (
+        <SeoHead
+          meta={veg}
+          jsonLd={[
+            organizationSchema(),
+            foodEstablishmentSchema(veg.canonical),
+            webPageSchema('/food/veg', veg.title, veg.description),
+            breadcrumbSchema([
+              { name: 'Home', path: '/' },
+              { name: 'Food', path: '/food' },
+              { name: 'Pure Veg' },
+            ]),
+          ]}
+        />
+      );
+    }
+
+    case '/food/search':
+      return <SeoHead meta={foodSearchMeta(hasQueryParams)} />;
 
     default:
       return (

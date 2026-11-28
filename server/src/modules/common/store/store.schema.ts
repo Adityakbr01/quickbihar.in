@@ -65,6 +65,18 @@ export const createStoreSchema = z.object({
     contact: contactSchema.optional(),
     categoryConfig: categoryConfigSchema.optional(),
     deliveryConfig: deliveryConfigSchema.optional(),
+    foodConfig: z.object({
+        fssaiNumber: optionalText,
+        avgPrepTimeMinutes: z.coerce.number().min(0).optional(),
+        isPureVeg: z.boolean().optional(),
+        cuisineTypes: z.array(z.string().trim().min(1)).optional(),
+        packagingFee: z.coerce.number().min(0).optional(),
+    }).optional(),
+    jeweleryConfig: z.object({
+        bisLicenseNumber: optionalText,
+        hallmarkCertified: z.boolean().optional(),
+        insuredDelivery: z.boolean().optional(),
+    }).optional(),
     seo: seoSchema.optional(),
 
     policyRefs: policyRefsSchema.optional(),
@@ -120,4 +132,18 @@ export const toggleStoreStatusSchema = z.object({
 
 export const verifyStoreSchema = z.object({
     isVerified: z.boolean(),
+});
+
+export const publicStoresSchema = z.object({
+    type: z.nativeEnum(StoreType).optional(),
+    search: z.string().trim().optional(),
+    city: z.string().trim().optional(),
+    cuisine: z.string().trim().optional(),
+    isPureVeg: z.string().optional(),
+    isOpen: z.string().optional(),
+    lat: z.coerce.number().min(-90).max(90).optional(),
+    lng: z.coerce.number().min(-180).max(180).optional(),
+    sortBy: z.enum(["newest", "prepTime", "name", "nearest"]).optional(),
+    page: z.coerce.number().int().min(1).optional().default(1),
+    limit: z.coerce.number().int().min(1).max(50).optional().default(20),
 });

@@ -23,6 +23,7 @@ import { User } from "@/modules/common/user/user.model";
 import { MAX_RIDER_REJECTIONS_PER_SUB_ORDER, RiderOffer } from "@/modules/common/fulfillment/riderOffer.model";
 import { SubOrderService } from "@/modules/common/order/subOrder.service";
 import * as matchingService from "./matching.service";
+import { buildSubOrderVerticalCondition } from "@/utils/verticalFilter";
 import { riderCapacitySnapshot } from "./riderCapacity";
 import {
     assertRiderCanAcceptOffers,
@@ -254,6 +255,12 @@ const serializeDeliveryProfile = (profile: any) => {
         vehicleType: profile.vehicleType,
         vehicleNumber: profile.vehicleNumber,
         licenseNumber: profile.licenseNumber,
+        supportedVerticals: Array.isArray(profile.supportedVerticals) && profile.supportedVerticals.length
+            ? profile.supportedVerticals
+            : ["CLOTHING", "JEWELERY", "FOOD"],
+        equipment: {
+            hasInsulatedBag: Boolean(profile.equipment?.hasInsulatedBag),
+        },
         address: profile.address,
         bankDetails: profile.bankDetails,
         payoutMethods: (profile.payoutMethods || []).map(serializePayoutMethod),
@@ -284,15 +291,25 @@ const serializeOffer = (offer: any) => ({
 const mapSubOrderToRiderFormat = (subOrder: any) => {
     if (!subOrder) return null;
     const parentOrder = subOrder.parentOrderId || {};
+    const storeObj = subOrder.storeId && typeof subOrder.storeId === "object" ? subOrder.storeId : null;
+    const vertical = subOrder.vertical || storeObj?.type || parentOrder.vertical || "CLOTHING";
     return {
         _id: subOrder._id?.toString(),
         orderId: subOrder.subOrderId,
+        vertical,
+        storeName: storeObj?.name,
+        storeType: storeObj?.type || vertical,
         userId: parentOrder.userId,
         shippingAddress: parentOrder.shippingAddress || {},
         items: subOrder.items || [],
         status: subOrder.status,
         payableAmount: subOrder.payableAmount,
         shippingFee: subOrder.shippingFee,
+        packageDetails: {
+            ...(subOrder.packageDetails || {}),
+            isPerishable: Boolean(subOrder.packageDetails?.isPerishable || vertical === "FOOD"),
+            isHighValue: Boolean(subOrder.packageDetails?.isHighValue || vertical === "JEWELERY"),
+        },
         delivery: {
             status: subOrder.delivery?.status || subOrder.status,
             partnerUserId: subOrder.delivery?.riderId,
@@ -555,6 +572,11 @@ export async function listHistory(userId: string, query: any = {}) {
         filter.status = query.status;
     }
 
+    const subVerticalCond = await buildSubOrderVerticalCondition(query.vertical);
+    if (subVerticalCond) {
+        filter.$and = [...(filter.$and || []), subVerticalCond];
+    }
+
     Object.assign(filter, deliveryHistoryDateFilter(query));
 
     const [dataDb, total] = await Promise.all([
@@ -765,7 +787,7 @@ export async function updateProfile(userId: string, data: any) {
 
     const beforeSnapshot = riderApprovalSnapshot({ ...(profile.toObject?.() || profile), userId: user });
     const setData: any = {};
-    for (const key of ["vehicleType", "vehicleNumber", "licenseNumber", "address", "bankDetails"]) {
+    for (const key of ["vehicleType", "vehicleNumber", "licenseNumber", "address", "bankDetails", "supportedVerticals", "equipment"]) {
         if (data[key] !== undefined) setData[key] = data[key];
     }
 
@@ -853,6 +875,11 @@ export async function listMyOrders(userId: string, query: any = {}) {
         filter.status = query.status;
     } else {
         filter.status = { $in: activeStatuses };
+    }
+
+    const subVerticalCond = await buildSubOrderVerticalCondition(query.vertical);
+    if (subVerticalCond) {
+        filter.$and = [...(filter.$and || []), subVerticalCond];
     }
 
     const [dataDb, total] = await Promise.all([

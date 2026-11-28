@@ -80,8 +80,17 @@ export async function findAll(query: any = {}) {
 /** Public-facing categories: active only, ordered by homePosition then priority then title. */
 export async function findActive(query: any = {}) {
     const filter: any = { isActive: true };
-    if (query.vertical) {
-        filter.vertical = query.vertical;
+    if (query.vertical && query.vertical !== "ALL") {
+        if (query.vertical === "CLOTHING") {
+            filter.$or = [
+                { vertical: "CLOTHING" },
+                { vertical: "GLOBAL" },
+                { vertical: { $exists: false } },
+                { vertical: null },
+            ];
+        } else {
+            filter.$or = [{ vertical: query.vertical }, { vertical: "GLOBAL" }];
+        }
     }
     if (query.isVisibleOnHome === "true" || query.isVisibleOnHome === true) {
         filter.isVisibleOnHome = true;

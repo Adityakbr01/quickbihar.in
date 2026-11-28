@@ -59,6 +59,9 @@ import {
   formatAmount,
 } from "@/features/delivery/components/DeliveryHelpers";
 
+import type { RiderVertical } from "@/features/delivery/api/delivery.api";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+
 type DeliveryTab = "overview" | "active" | "history" | "earnings" | "profile";
 
 const tabs: Array<{ id: DeliveryTab; label: string; icon: ReactNode }> = [
@@ -96,7 +99,9 @@ export default function DeliveryDashboardPage() {
   const hasHydrated = useAuthHydrated();
   const [activeTab, setActiveTab] = useState<DeliveryTab>("overview");
   const [statusFilter, setStatusFilter] = useState<string>("ALL");
+  const [verticalFilter, setVerticalFilter] = useState<RiderVertical | "ALL">("ALL");
   const [historyStatus, setHistoryStatus] = useState<any | "ALL">("ALL");
+  const [historyVertical, setHistoryVertical] = useState<RiderVertical | "ALL">("ALL");
   const [historyDateFrom, setHistoryDateFrom] = useState("");
   const [historyDateTo, setHistoryDateTo] = useState("");
   const [earningsDateFrom, setEarningsDateFrom] = useState(todayInputValue());
@@ -154,18 +159,24 @@ export default function DeliveryDashboardPage() {
 
   const dashboardQuery = useDeliveryDashboard();
   const orderParams = useMemo(
-    () => ({ status: statusFilter === "ALL" ? undefined : (statusFilter as any), page: 1, limit: 50 }),
-    [statusFilter],
+    () => ({
+      status: statusFilter === "ALL" ? undefined : (statusFilter as any),
+      vertical: verticalFilter === "ALL" ? undefined : verticalFilter,
+      page: 1,
+      limit: 50,
+    }),
+    [statusFilter, verticalFilter],
   );
   const historyParams = useMemo(
     () => ({
       status: historyStatus === "ALL" ? undefined : historyStatus,
+      vertical: historyVertical === "ALL" ? undefined : historyVertical,
       dateFrom: historyDateFrom || undefined,
       dateTo: historyDateTo || undefined,
       page: 1,
       limit: 50,
     }),
-    [historyDateFrom, historyDateTo, historyStatus],
+    [historyDateFrom, historyDateTo, historyStatus, historyVertical],
   );
   const earningsParams = useMemo(
     () => ({ dateFrom: earningsDateFrom || undefined, dateTo: earningsDateTo || undefined }),
@@ -516,6 +527,8 @@ export default function DeliveryDashboardPage() {
                   onSelect={setSelectedOrderId}
                   statusFilter={statusFilter}
                   onStatusFilterChange={setStatusFilter}
+                  verticalFilter={verticalFilter}
+                  onVerticalFilterChange={setVerticalFilter}
                   selectedOrderId={selectedOrderId}
                 />
               )}
@@ -526,6 +539,8 @@ export default function DeliveryDashboardPage() {
                   loading={historyQuery.isLoading}
                   historyStatus={historyStatus}
                   setHistoryStatus={setHistoryStatus}
+                  verticalFilter={historyVertical}
+                  setVerticalFilter={setHistoryVertical}
                   dateFrom={historyDateFrom}
                   dateTo={historyDateTo}
                   setDateFrom={setHistoryDateFrom}
@@ -575,9 +590,16 @@ export default function DeliveryDashboardPage() {
                   Broadcast Job Request
                 </span>
               </div>
-              <span className="text-xs font-mono text-cyan-400 bg-cyan-950 px-2 py-0.5 rounded border border-cyan-500/30">
-                SO: {activeJobOffer.subOrderId}
-              </span>
+              <div className="flex items-center gap-1.5">
+                {activeJobOffer.vertical && (
+                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-primary/15 text-primary border border-primary/30">
+                    {verticalLabel(activeJobOffer.vertical)}
+                  </span>
+                )}
+                <span className="text-xs font-mono text-cyan-400 bg-cyan-950 px-2 py-0.5 rounded border border-cyan-500/30">
+                  SO: {activeJobOffer.subOrderId}
+                </span>
+              </div>
             </div>
 
             <div className="p-6 space-y-6 text-foreground">
@@ -620,6 +642,16 @@ export default function DeliveryDashboardPage() {
                 {activeJobOffer.packageDetails?.isFragile && (
                   <span className="px-2.5 py-1 text-xs font-bold bg-red-500/10 text-red-400 border border-red-500/20 rounded-lg flex items-center gap-1">
                     ⚠️ Fragile
+                  </span>
+                )}
+                {activeJobOffer.packageDetails?.isPerishable && (
+                  <span className="px-2.5 py-1 text-xs font-bold bg-emerald-500/10 text-emerald-500 border border-emerald-500/20 rounded-lg">
+                    Perishable
+                  </span>
+                )}
+                {activeJobOffer.packageDetails?.isHighValue && (
+                  <span className="px-2.5 py-1 text-xs font-bold bg-purple-500/10 text-purple-400 border border-purple-500/20 rounded-lg">
+                    High Value
                   </span>
                 )}
                 <span className="px-2.5 py-1 text-xs font-bold bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20 rounded-lg">

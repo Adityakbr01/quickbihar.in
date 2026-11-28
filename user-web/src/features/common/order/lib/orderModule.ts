@@ -9,6 +9,11 @@ export function isJeweleryValue(value: unknown): boolean {
   return v === "jewelery" || v === "jewellery";
 }
 
+export function isFoodValue(value: unknown): boolean {
+  const v = norm(value);
+  return v === "food";
+}
+
 export function hasJeweleryDetails(obj: any): boolean {
   const jd = obj?.jeweleryDetails;
   if (!jd || typeof jd !== "object") return false;
@@ -23,16 +28,28 @@ export function hasJeweleryDetails(obj: any): boolean {
   );
 }
 
+export function hasFoodDetails(obj: any): boolean {
+  const fd = obj?.foodDetails;
+  if (!fd || typeof fd !== "object") return false;
+  return Boolean(fd.dietaryType || fd.prepTimeMinutes || fd.spiceLevel);
+}
+
 export function isJeweleryProduct(prod: any): boolean {
   if (!prod || typeof prod !== "object") return false;
   if (isJeweleryValue(prod.vertical) || isJeweleryValue(prod.module)) return true;
   return hasJeweleryDetails(prod);
 }
 
+export function isFoodProduct(prod: any): boolean {
+  if (!prod || typeof prod !== "object") return false;
+  if (isFoodValue(prod.vertical) || isFoodValue(prod.module)) return true;
+  return hasFoodDetails(prod);
+}
+
 /**
  * Resolves an order line's owning catalog module. Checks the line itself,
- * then the populated product (vertical/module/jeweleryDetails). Anything
- * that isn't provably jewelery counts as clothing, so legacy orders keep
+ * then the populated product (vertical/module/jeweleryDetails/foodDetails). Anything
+ * that isn't provably jewelery or food counts as clothing, so legacy orders keep
  * working without a data migration.
  */
 export function resolveOrderItemModule(item: any): CartModule {
@@ -46,7 +63,9 @@ export function resolveOrderItemModule(item: any): CartModule {
     item?.vertical,
     prod?.vertical,
   ];
+  if (candidates.some(isFoodValue)) return "food";
   if (candidates.some(isJeweleryValue)) return "jewelery";
+  if (hasFoodDetails(item) || hasFoodDetails(prod)) return "food";
   if (hasJeweleryDetails(item) || hasJeweleryDetails(prod)) return "jewelery";
   return "clothing";
 }

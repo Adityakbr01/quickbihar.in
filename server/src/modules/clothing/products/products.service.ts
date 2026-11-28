@@ -257,9 +257,12 @@ export async function createProduct(data: any, files: any[], requesterId: string
 
         const { store } = await assertSellerProductGate(ownerId, validatedData.category, validatedData.subCategory);
         assertImageCount(files.length);
+        const targetVertical = inferVertical(validatedData.category, validatedData.subCategory, validatedData.vertical);
         const policyRefs = cleanPolicyRefs(validatedData.policyRefs);
         await Promise.all([
-            assertSizeChartAllowed(validatedData.sizeChartId, ownerId),
+            targetVertical === "CLOTHING"
+                ? assertSizeChartAllowed(validatedData.sizeChartId, ownerId)
+                : Promise.resolve(),
             assertRefundPolicyActive(validatedData.refundPolicy),
             assertPolicyRefsActive(policyRefs),
         ]);
@@ -284,7 +287,7 @@ export async function createProduct(data: any, files: any[], requesterId: string
             fileId: res.fileId
         }));
 
-        const vertical = inferVertical(productPayload.category, productPayload.subCategory, productPayload.vertical);
+        const vertical = targetVertical;
 
         const product = await ProductDAO.create({
             ...productPayload,
@@ -467,9 +470,16 @@ export async function updateProduct(id: string, data: any, sellerId: string, rol
                 validatedData.subCategory || product.subCategory || undefined,
             );
         }
+        const targetVertical = inferVertical(
+            (validatedData.category || product.category) as string,
+            ((validatedData.subCategory || product.subCategory) ?? undefined) as string | undefined,
+            ((validatedData.vertical || product.vertical) ?? undefined) as string | undefined,
+        );
         const policyRefs = cleanPolicyRefs(validatedData.policyRefs);
         await Promise.all([
-            assertSizeChartAllowed(validatedData.sizeChartId, ownerIdOf(product)),
+            targetVertical === "CLOTHING"
+                ? assertSizeChartAllowed(validatedData.sizeChartId, ownerIdOf(product))
+                : Promise.resolve(),
             assertRefundPolicyActive(validatedData.refundPolicy),
             assertPolicyRefsActive(policyRefs),
         ]);

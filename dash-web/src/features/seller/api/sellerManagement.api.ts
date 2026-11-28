@@ -103,6 +103,7 @@ export interface SellerDashboard {
 
 export interface SellerStorePayload {
   name?: string;
+  type?: string;
   description?: string;
   logoUrl?: string;
   bannerUrl?: string;
@@ -126,6 +127,18 @@ export interface SellerStorePayload {
     deliveryAreas?: string[];
     shippingFee?: number;
     freeShippingThreshold?: number;
+  };
+  foodConfig?: {
+    fssaiNumber?: string;
+    avgPrepTimeMinutes?: number;
+    isPureVeg?: boolean;
+    cuisineTypes?: string[];
+    packagingFee?: number;
+  };
+  jeweleryConfig?: {
+    bisLicenseNumber?: string;
+    hallmarkCertified?: boolean;
+    insuredDelivery?: boolean;
   };
   seo?: {
     storeTitle?: string;
@@ -189,6 +202,17 @@ export interface SellerProduct {
   variants: ProductVariantPayload[];
   totalStock?: number;
   vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
+  foodDetails?: {
+    dietaryType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
+    spiceLevel?: "NONE" | "MILD" | "MEDIUM" | "SPICY";
+    prepTimeMinutes?: number;
+    servingSize?: string;
+    calories?: number;
+    allergens?: string[];
+    isPerishable?: boolean;
+    shelfLifeHours?: number;
+    fssaiLicenseNo?: string;
+  };
   jeweleryDetails?: {
     metalType?: string;
     purity?: string;
@@ -265,6 +289,17 @@ export interface SellerProductPayload {
   gstPercentage?: number;
   variants: ProductVariantPayload[];
   vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
+  foodDetails?: {
+    dietaryType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
+    spiceLevel?: "NONE" | "MILD" | "MEDIUM" | "SPICY";
+    prepTimeMinutes?: number;
+    servingSize?: string;
+    calories?: number;
+    allergens?: string[];
+    isPerishable?: boolean;
+    shelfLifeHours?: number;
+    fssaiLicenseNo?: string;
+  };
   jeweleryDetails?: {
     metalType?: string;
     purity?: string;
@@ -325,6 +360,13 @@ export interface SellerMarketplaceConfig {
   marketplace?: {
     commissionPercent?: number;
   };
+  verticalSettings?: Partial<
+    Record<"CLOTHING" | "JEWELERY" | "FOOD", {
+      enabled?: boolean;
+      mallsEnabled?: boolean;
+      sizeChartsEnabled?: boolean;
+    }>
+  >;
   delivery?: {
     riderPayoutRules?: {
       upto3Km?: number;
@@ -724,6 +766,7 @@ const productFormData = (payload: Partial<SellerProductPayload>, images?: File[]
   appendOptional(formData, "variants", payload.variants);
   appendOptional(formData, "vertical", payload.vertical);
   appendOptional(formData, "jeweleryDetails", payload.jeweleryDetails);
+  appendOptional(formData, "foodDetails", payload.foodDetails);
   appendOptional(formData, "details", payload.details);
   appendOptional(formData, "tags", payload.tags);
   appendOptional(formData, "seo", payload.seo);

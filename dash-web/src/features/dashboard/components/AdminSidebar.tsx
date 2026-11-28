@@ -3,6 +3,9 @@ import SidebarFooter from "@/components/dashboard/SidebarFooter";
 import { cn } from "@/lib/utils";
 import { navigationGroups } from "./types";
 import type { AdminSection } from "./types";
+import { useAdminVerticalStore } from "../store/verticalStore";
+import { useAppConfig } from "../hooks/useAdminManagement";
+import { resolveVerticalCapabilities } from "@/features/catalog/lib/verticalCapabilities";
 
 export function AdminSidebar({
   activeSection,
@@ -28,6 +31,24 @@ export function AdminSidebar({
    */
   forceVertical?: boolean;
 }) {
+  const { vertical } = useAdminVerticalStore();
+  const appConfigQuery = useAppConfig();
+  const caps = resolveVerticalCapabilities(
+    vertical,
+    appConfigQuery.data?.verticalSettings,
+  );
+
+  const visibleGroups = navigationGroups
+    .map((group) => ({
+      ...group,
+      items: group.items.filter((item) => {
+        if (item.id === "seller-mall" && !caps.supportsMalls) return false;
+        if (item.id === "size-charts" && !caps.supportsSizeCharts) return false;
+        return true;
+      }),
+    }))
+    .filter((group) => group.items.length > 0);
+
   const countBySection: Partial<Record<AdminSection, number>> = {
     people: counts.people,
     "seller-directory": counts.sellers,
@@ -61,7 +82,7 @@ export function AdminSidebar({
             : "scrollbar-none flex overflow-x-auto px-3 py-3 lg:min-h-0 lg:flex-1 lg:flex-col lg:overflow-x-hidden lg:overflow-y-auto lg:space-y-4",
         )}
       >
-        {navigationGroups.map((group) => (
+        {visibleGroups.map((group) => (
           <div
             key={group.title}
             className={cn(forceVertical ? "flex flex-col gap-1" : "flex shrink-0 lg:flex-col lg:space-y-1")}

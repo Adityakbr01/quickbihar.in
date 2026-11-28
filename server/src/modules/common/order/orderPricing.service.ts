@@ -60,6 +60,8 @@ export type SellerPricingSnapshot = {
     customerDynamicSurchargeShare: number;
     platformCommission: number;
     commissionPercent: number;
+    packagingFee: number;
+    estimatedPrepMinutes?: number;
     sellerNet: number;
     distanceKm: number;
     riderBasePayout: number;
@@ -85,6 +87,8 @@ export type OrderPricingSnapshot = {
     quotedAt: Date;
     marketplaceCommissionPercent: number;
     shippingFee: number;
+    packagingFee: number;
+    estimatedPrepMinutes?: number;
     dynamicDeliverySurcharge: number;
     platformCommissionTotal: number;
     riderPayoutEstimateTotal: number;
@@ -103,6 +107,8 @@ export type OrderPricingQuote = {
     productDiscount: number;
     discountAmount: number;
     shippingFee: number;
+    packagingFee: number;
+    estimatedPrepMinutes?: number;
     dynamicDeliverySurcharge: number;
     payableAmount: number;
     platformCommissionTotal: number;
@@ -299,6 +305,7 @@ export class OrderPricingService {
         let totalTax = 0;
         let mrpTotal = 0;
         const processedItems: any[] = [];
+        const maxPrepBySeller = new Map<string, number>();
 
         for (const item of items) {
             const product = await ProductDAO.findById(item.productId);
@@ -333,6 +340,10 @@ export class OrderPricingService {
 
             const rawSellerId = idString(product.sellerId);
             const rawStoreId = idString(product.storeId);
+            const itemPrep = Number((product as any).foodDetails?.prepTimeMinutes || 0);
+            if (rawSellerId && itemPrep > 0) {
+                maxPrepBySeller.set(rawSellerId, Math.max(maxPrepBySeller.get(rawSellerId) || 0, itemPrep));
+            }
 
             processedItems.push({
                 productId: product._id,
@@ -435,9 +446,14 @@ export class OrderPricingService {
             const sellerCouponShare = Number(sellerCoupon?.discountAmount || 0);
             const commissionBase = Math.max(0, sellerItemSubtotal - sellerCouponShare);
             const platformCommission = roundMoney((commissionBase * commissionPercent) / 100);
-            const sellerNet = roundMoney(commissionBase - platformCommission);
             const storeId = idString(sellerItems[0]?.storeId);
             const store = storeId ? storesById.get(storeId) : null;
+            const isFoodSeller = sellerItems.some((item) => item.vertical === "FOOD") || store?.type === "FOOD";
+            const packagingFee = isFoodSeller ? roundMoney(Number((store as any)?.foodConfig?.packagingFee || 0)) : 0;
+            const estimatedPrepMinutes = isFoodSeller
+                ? Math.max(maxPrepBySeller.get(sellerId) || 0, Number((store as any)?.foodConfig?.avgPrepTimeMinutes || 0), 20)
+                : 0;
+            const sellerNet = roundMoney(commissionBase - platformCommission + packagingFee);
             const storeCoords = resolvePickupCoords(store, sellerItems);
             const distanceKm = storeCoords ? roundMoney(distanceKmBetween(storeCoords, customerCoords) || 0) : 0;
             const bonusFlags = await detectBonusFlags(bonusRules, storeCoords, customerCoords);
@@ -466,6 +482,8 @@ export class OrderPricingService {
                 customerDynamicSurchargeShare,
                 platformCommission,
                 commissionPercent,
+                packagingFee,
+                estimatedPrepMinutes: estimatedPrepMinutes || undefined,
                 sellerNet,
                 distanceKm,
                 riderBasePayout: roundMoney(payoutInfo.basePayout),
@@ -482,18 +500,23 @@ export class OrderPricingService {
             });
         }
 
+        const packagingFee = roundMoney(sellerBreakdowns.reduce((sum, item) => sum + (item.packagingFee || 0), 0));
+        const maxPrepMinutes = sellerBreakdowns.reduce((mx, item) => Math.max(mx, Number(item.estimatedPrepMinutes || 0)), 0);
+        const estimatedPrepMinutes = maxPrepMinutes > 0 ? maxPrepMinutes : undefined;
         const dynamicDeliverySurcharge = roundMoney(sellerBreakdowns.reduce((sum, item) => sum + item.customerDynamicSurchargeShare, 0));
         const platformCommissionTotal = roundMoney(sellerBreakdowns.reduce((sum, item) => sum + item.platformCommission, 0));
         const riderPayoutEstimateTotal = roundMoney(sellerBreakdowns.reduce((sum, item) => sum + item.riderPayoutEstimate, 0));
         const appGrossRevenue = roundMoney(platformCommissionTotal + shippingFee + dynamicDeliverySurcharge);
         const appNetAfterRiderEstimate = roundMoney(appGrossRevenue - riderPayoutEstimateTotal);
-        const payableAmount = roundMoney(payableBeforeShipping + shippingFee + dynamicDeliverySurcharge);
+        const payableAmount = roundMoney(payableBeforeShipping + packagingFee + shippingFee + dynamicDeliverySurcharge);
 
         const pricingSnapshot: OrderPricingSnapshot = {
             model: "HYBRID_MARKETPLACE_V1",
             quotedAt: new Date(),
             marketplaceCommissionPercent: commissionPercent,
             shippingFee: roundMoney(shippingFee),
+            packagingFee,
+            estimatedPrepMinutes,
             dynamicDeliverySurcharge,
             platformCommissionTotal,
             riderPayoutEstimateTotal,
@@ -512,6 +535,8 @@ export class OrderPricingService {
             productDiscount: roundMoney(productDiscount),
             discountAmount: roundMoney(couponDiscountAmount),
             shippingFee: roundMoney(shippingFee),
+            packagingFee,
+            estimatedPrepMinutes,
             dynamicDeliverySurcharge,
             payableAmount,
             platformCommissionTotal,

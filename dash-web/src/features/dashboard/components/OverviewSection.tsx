@@ -35,6 +35,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { formatAmount } from "@/features/dashboard/utils";
 import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { resolveVerticalCapabilities } from "@/features/catalog/lib/verticalCapabilities";
+import { useAppConfig } from "../hooks/useAdminManagement";
 import { useAdminVerticalStore } from "../store/verticalStore";
 import { Metric, NetworkTile } from "./cards";
 import { StatusBadge } from "./badges";
@@ -120,6 +122,11 @@ export function OverviewSection({
 
   const go = (section: AdminSection) => (onNavigate ? () => onNavigate(section) : undefined);
   const { vertical } = useAdminVerticalStore();
+  const appConfigQuery = useAppConfig();
+  const caps = resolveVerticalCapabilities(
+    vertical,
+    appConfigQuery.data?.verticalSettings,
+  );
 
   return (
     <div className="grid gap-4">
@@ -136,12 +143,14 @@ export function OverviewSection({
           icon={<ShieldCheck className="h-4 w-4" />}
           onNavigate={go("seller-submissions")}
         />
-        <Metric
-          title="Mall Requests"
-          value={stats?.pendingMallRequests || 0}
-          icon={<Building2 className="h-4 w-4" />}
-          onNavigate={go("seller-mall")}
-        />
+        {caps.supportsMalls && (
+          <Metric
+            title="Mall Requests"
+            value={stats?.pendingMallRequests || 0}
+            icon={<Building2 className="h-4 w-4" />}
+            onNavigate={go("seller-mall")}
+          />
+        )}
         <Metric
           title="Pending Payouts"
           value={stats?.pendingPayouts || 0}
@@ -358,30 +367,32 @@ export function OverviewSection({
         </div>
       </section>
 
-      <section className="grid gap-4 xl:grid-cols-[1fr_420px]">
-        <Card className="border-border bg-card">
-          <CardHeader className="border-b border-border">
-            <CardTitle className="text-base text-foreground">Mall Network</CardTitle>
-          </CardHeader>
-          <CardContent className="grid gap-3 md:grid-cols-4">
-            <NetworkTile
-              title="Active Malls"
-              value={
-                stats?.activeMalls ||
-                malls.filter((mall) => mall.isActive).length
-              }
-            />
-            <NetworkTile
-              title="Total Malls"
-              value={stats?.malls || malls.length}
-            />
-            <NetworkTile
-              title="Seller Links"
-              value={stats?.mallLinkedSellers || 0}
-            />
-            <NetworkTile title="Shown In App" value={topMalls.length} />
-          </CardContent>
-        </Card>
+      <section className={caps.supportsMalls ? "grid gap-4 xl:grid-cols-[1fr_420px]" : "grid gap-4"}>
+        {caps.supportsMalls && (
+          <Card className="border-border bg-card">
+            <CardHeader className="border-b border-border">
+              <CardTitle className="text-base text-foreground">Mall Network</CardTitle>
+            </CardHeader>
+            <CardContent className="grid gap-3 md:grid-cols-4">
+              <NetworkTile
+                title="Active Malls"
+                value={
+                  stats?.activeMalls ||
+                  malls.filter((mall) => mall.isActive).length
+                }
+              />
+              <NetworkTile
+                title="Total Malls"
+                value={stats?.malls || malls.length}
+              />
+              <NetworkTile
+                title="Seller Links"
+                value={stats?.mallLinkedSellers || 0}
+              />
+              <NetworkTile title="Shown In App" value={topMalls.length} />
+            </CardContent>
+          </Card>
+        )}
 
         <Card className="border-border bg-card">
           <CardHeader className="border-b border-border">

@@ -2,14 +2,16 @@ import React, { useState, useMemo } from "react";
 import { Check, ChevronRight, Tags } from "lucide-react";
 import * as Haptics from "@/lib/haptics";
 import { useQuery } from "@tanstack/react-query";
-import { useTheme } from "@/src/theme/Provider/ThemeProvider";
-import { useCartStore } from "../store/cartStore";
+import { useModuleTheme } from "@/src/theme/useModuleTheme";
+import { useCartStore, type CartModule } from "../store/cartStore";
 import { getApplicableCouponsRequest } from "@/src/features/common/coupon/api/coupon.api";
 import { ICoupon } from "@/src/features/common/coupon/types/coupon.types";
 import { CouponBottomSheet, calculateCouponApplicability } from "./CouponBottomSheet";
 
-const CouponInput = ({ module = "clothing" }: { module?: "clothing" | "jewelery" } = {}) => {
-  const theme = useTheme() as any;
+const CouponInput = ({ module = "clothing" }: { module?: CartModule } = {}) => {
+  const theme = useModuleTheme(
+    module === "food" ? "food" : module === "jewelery" ? "jewelery" : "default",
+  );
   const [code, setCode] = useState("");
   const [isBottomSheetVisible, setIsBottomSheetVisible] = useState(false);
   const {

@@ -1,20 +1,37 @@
 import { useTheme } from "./Provider/ThemeProvider";
 import { useColors } from "@/src/features/Jewelery/hooks/useColors";
+import { useFoodColors } from "@/src/features/food/hooks/useFoodColors";
 
-export type ModuleVariant = "default" | "jewelery";
+export type ModuleVariant = "default" | "jewelery" | "food";
 
 /**
  * Returns the theme tokens for a module surface. The default variant is
- * the global app theme untouched; "jewelery" remaps the same token names
- * onto the jewellery palette (ivory/ink/gold/pearl, light + dark aware)
- * so a shared component matches the catalogue vibe with zero logic forks.
- *
- * Always returns an `any`-typed object — consumers already treat the
- * theme as such.
+ * the global app theme untouched; "jewelery" remaps onto the jewellery
+ * palette and "food" remaps onto the Swiggy/Zomato warm food palette so
+ * shared components match the active vertical cleanly.
  */
 export function useModuleTheme(variant: ModuleVariant = "default"): any {
   const theme = useTheme() as any;
   const jewelry = useColors();
+  const food = useFoodColors();
+
+  if (variant === "food") {
+    return {
+      ...theme,
+      background: food.background,
+      text: food.ink,
+      primary: food.primary,
+      secondaryText: food.mutedText,
+      tertiaryText: food.mutedText,
+      secondaryBackground: food.surface,
+      tertiaryBackground: food.cardMuted,
+      border: food.border,
+      error: food.danger,
+      success: food.vegGreen,
+      orange: food.orange,
+      radius: 16,
+    };
+  }
 
   if (variant !== "jewelery") return theme;
 

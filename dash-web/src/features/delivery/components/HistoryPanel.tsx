@@ -9,7 +9,13 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { DeliveryOrder, DeliveryStatus } from "@/features/delivery/api/delivery.api";
+import {
+  DeliveryOrder,
+  DeliveryStatus,
+  RiderVertical,
+} from "@/features/delivery/api/delivery.api";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { Badge } from "@/components/ui/badge";
 import {
   activeStatuses,
   terminalStatuses,
@@ -28,6 +34,8 @@ export function HistoryPanel({
   loading,
   historyStatus,
   setHistoryStatus,
+  verticalFilter = "ALL",
+  setVerticalFilter,
   dateFrom,
   dateTo,
   setDateFrom,
@@ -38,6 +46,8 @@ export function HistoryPanel({
   loading: boolean;
   historyStatus: DeliveryStatus | "ALL";
   setHistoryStatus: (status: DeliveryStatus | "ALL") => void;
+  verticalFilter?: RiderVertical | "ALL";
+  setVerticalFilter?: (vertical: RiderVertical | "ALL") => void;
   dateFrom: string;
   dateTo: string;
   setDateFrom: (value: string) => void;
@@ -52,6 +62,21 @@ export function HistoryPanel({
           Order History
         </CardTitle>
         <div className="flex flex-wrap gap-2">
+          {setVerticalFilter && (
+            <select
+              value={verticalFilter}
+              onChange={(event) =>
+                setVerticalFilter(event.target.value as RiderVertical | "ALL")
+              }
+              className={selectClass}
+              aria-label="Filter order history by vertical"
+            >
+              <option value="ALL">All verticals</option>
+              <option value="CLOTHING">Clothing</option>
+              <option value="JEWELERY">Jewelry</option>
+              <option value="FOOD">Food</option>
+            </select>
+          )}
           <select
             value={historyStatus}
             onChange={(event) => setHistoryStatus(event.target.value as DeliveryStatus | "ALL")}
@@ -98,6 +123,11 @@ export function HistoryPanel({
                     >
                       {order.orderId}
                     </button>
+                    {order.vertical && (
+                      <Badge variant="outline" className="ml-2 text-[10px]">
+                        {verticalLabel(order.vertical)}
+                      </Badge>
+                    )}
                   </TableCell>
                   <TableCell className="text-muted-foreground">{order.shippingAddress.fullName}</TableCell>
                   <TableCell>

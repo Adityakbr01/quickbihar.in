@@ -39,6 +39,8 @@ export interface DeliveryLocation {
   updatedAt?: string;
 }
 
+export type RiderVertical = "CLOTHING" | "JEWELERY" | "FOOD";
+
 export interface DeliveryPartner {
   _id?: string;
   userId?: string;
@@ -51,6 +53,10 @@ export interface DeliveryPartner {
   vehicleType?: string;
   vehicleNumber?: string;
   licenseNumber?: string;
+  supportedVerticals?: RiderVertical[];
+  equipment?: {
+    hasInsulatedBag?: boolean;
+  };
   wallet?: DeliveryWallet;
   currentLocation?: DeliveryLocation | null;
   distanceKm?: number;
@@ -107,6 +113,16 @@ export interface DeliveryPayout {
 export interface DeliveryOrder {
   _id: string;
   orderId: string;
+  vertical?: RiderVertical;
+  storeName?: string;
+  storeType?: string;
+  packageDetails?: {
+    isCod?: boolean;
+    isFragile?: boolean;
+    isPerishable?: boolean;
+    isHighValue?: boolean;
+    weight?: number;
+  };
   userId?: {
     _id: string;
     fullName?: string;
@@ -244,13 +260,14 @@ export const deliveryApi = {
     return response.data.data;
   },
 
-  getOrders: async (params: { status?: DeliveryStatus; page?: number; limit?: number }): Promise<PaginatedDeliveryOrders> => {
+  getOrders: async (params: { status?: DeliveryStatus; vertical?: RiderVertical; page?: number; limit?: number }): Promise<PaginatedDeliveryOrders> => {
     const response = await axiosInstance.get("/delivery/orders", { params });
     return response.data.data;
   },
 
   getHistory: async (params: {
     status?: DeliveryStatus;
+    vertical?: RiderVertical;
     dateFrom?: string;
     dateTo?: string;
     page?: number;
@@ -298,6 +315,10 @@ export const deliveryApi = {
     vehicleType?: string;
     vehicleNumber?: string;
     licenseNumber?: string;
+    supportedVerticals?: RiderVertical[];
+    equipment?: {
+      hasInsulatedBag?: boolean;
+    };
     address?: Record<string, string>;
     bankDetails?: Record<string, string>;
   }) => {

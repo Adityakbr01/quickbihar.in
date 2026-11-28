@@ -53,6 +53,20 @@ const StoreSchema = new Schema<IStore>({
         freeShippingThreshold: Number,
     },
 
+    foodConfig: {
+        fssaiNumber: String,
+        avgPrepTimeMinutes: Number,
+        isPureVeg: { type: Boolean, default: false },
+        cuisineTypes: [String],
+        packagingFee: Number,
+    },
+
+    jeweleryConfig: {
+        bisLicenseNumber: String,
+        hallmarkCertified: { type: Boolean, default: false },
+        insuredDelivery: { type: Boolean, default: false },
+    },
+
     seo: {
         storeTitle: String,
         metaTitle: String,

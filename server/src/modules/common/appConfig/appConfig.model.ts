@@ -51,6 +51,23 @@ const appConfigSchema = new Schema<IAppConfig>(
         marketplace: {
             commissionPercent: { type: Number, default: ENV.MARKETPLACE_COMMISSION_PERCENT },
         },
+        verticalSettings: {
+            CLOTHING: {
+                enabled: { type: Boolean, default: true },
+                mallsEnabled: { type: Boolean, default: true },
+                sizeChartsEnabled: { type: Boolean, default: true },
+            },
+            JEWELERY: {
+                enabled: { type: Boolean, default: true },
+                mallsEnabled: { type: Boolean, default: true },
+                sizeChartsEnabled: { type: Boolean, default: false },
+            },
+            FOOD: {
+                enabled: { type: Boolean, default: true },
+                mallsEnabled: { type: Boolean, default: false },
+                sizeChartsEnabled: { type: Boolean, default: false },
+            },
+        },
         delivery: {
             defaultRadiusKm: { type: Number, default: 5 },
             minOrderAmount: { type: Number, default: 0 },

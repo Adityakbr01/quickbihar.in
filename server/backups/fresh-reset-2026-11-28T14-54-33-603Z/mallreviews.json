@@ -1,0 +1,38 @@
+[
+ {
+  "_id": "6aa2c5652d4e39dc14563e38",
+  "userId": "6aa2c5631c9e04f22ed3c76b",
+  "mallId": "6aa2c2ad2d4e39dc14563daf",
+  "comment": "Dumraon mein itna shandar mall khulne se bohot suvidha ho gayi hai. NH-84 par location kaafi convenient hai, parking space achhi hai aur ethnic wear ka collection lajawab hai!",
+  "createdAt": "2026-09-10T14:57:40.268Z",
+  "rating": 5,
+  "updatedAt": "2026-09-10T14:57:40.268Z"
+ },
+ {
+  "_id": "6aa2c5652d4e39dc14563e39",
+  "mallId": "6aa2c2ad2d4e39dc14563daf",
+  "userId": "6aa2c5631c9e04f22ed3c76c",
+  "comment": "Visited with family yesterday. Best place in Buxar district for authentic Banarasi sarees and branded shirts. Staff is polite, trial rooms are clean and billing was smooth.",
+  "createdAt": "2026-09-10T14:57:40.338Z",
+  "rating": 5,
+  "updatedAt": "2026-09-10T14:57:40.338Z"
+ },
+ {
+  "_id": "6aa2c5652d4e39dc14563e3a",
+  "mallId": "6aa2c2ad2d4e39dc14563daf",
+  "userId": "6aa2c5631c9e04f22ed3c76d",
+  "comment": "Great experience shopping here! Clean air-conditioned showrooms, wide range of options for kids and men. Instant delivery in Dumraon works seamlessly.",
+  "createdAt": "2026-09-10T14:57:40.412Z",
+  "rating": 4,
+  "updatedAt": "2026-09-10T14:57:40.412Z"
+ },
+ {
+  "_id": "6aaab7272d4e39dc1458a447",
+  "mallId": "6aa2c2ad2d4e39dc14563daf",
+  "userId": "6a9c2739a9693d1c9e7603da",
+  "comment": "Good",
+  "createdAt": "2026-09-16T15:35:03.125Z",
+  "rating": 1,
+  "updatedAt": "2026-09-16T15:35:33.131Z"
+ }
+]

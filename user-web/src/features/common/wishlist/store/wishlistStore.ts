@@ -33,9 +33,12 @@ export function resolveWishlistModule(
   cachedProducts: Record<string, any>,
 ): WishlistModule {
   const stamped = modules[productId];
-  if (stamped === "jewelery" || stamped === "clothing") return stamped;
+  if (stamped === "jewelery" || stamped === "clothing" || stamped === "food") {
+    return stamped;
+  }
   const cached = cachedProducts[productId];
   if (cached?.vertical === "JEWELERY") return "jewelery";
+  if (cached?.vertical === "FOOD") return "food";
   return "clothing";
 }
 
@@ -52,6 +55,7 @@ export function selectWishlistIds(
 /** Derives the module for product data, preferring the authoritative vertical. */
 function moduleForProductData(productData: any, fallback: WishlistModule): WishlistModule {
   if (productData?.vertical === "JEWELERY") return "jewelery";
+  if (productData?.vertical === "FOOD") return "food";
   return fallback;
 }
 
@@ -136,7 +140,10 @@ export const useWishlistStore = create<WishlistState>()(
                 // Server products carry vertical — stamp the module so each
                 // module's list classifies correctly.
                 if (prod?.vertical === "JEWELERY") newModules[pId] = "jewelery";
-                else if (newModules[pId] !== "jewelery") newModules[pId] = "clothing";
+                else if (prod?.vertical === "FOOD") newModules[pId] = "food";
+                else if (newModules[pId] !== "jewelery" && newModules[pId] !== "food") {
+                  newModules[pId] = "clothing";
+                }
               }
             });
             set({ items: serverItems, cachedProducts: newCached, modules: newModules });

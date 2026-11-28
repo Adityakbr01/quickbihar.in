@@ -1,0 +1,17 @@
+[
+ {
+  "_id": "6af58c24980ddf1019648d9e",
+  "userId": "6af58c24980ddf1019648d98",
+  "items": [
+   {
+    "productId": "6aa2c2bb2d4e39dc14563db9",
+    "sku": "KURTA-IVR-40",
+    "quantity": 1,
+    "module": "clothing"
+   }
+  ],
+  "createdAt": "2026-11-12T09:51:32.861Z",
+  "updatedAt": "2026-11-12T09:51:32.937Z",
+  "__v": 0
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "_id": "6a955e4648bd7c3cfd5c40aa",
+  "name": "7-Day Easy Return",
+  "policyType": "RETURN",
+  "category": "General",
+  "description": "Return within 7 days for products in original condition with tags.",
+  "returnWindowDays": 7,
+  "refundProcessingDays": 5,
+  "conditions": [
+   "Product must be unused and unwashed",
+   "Original packaging & tags required",
+   "Invoice must be available"
+  ],
+  "refundType": "Original Payment Method",
+  "returnShipping": "Customer",
+  "isReturnable": true,
+  "isExchangeAvailable": true,
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.553Z",
+  "updatedAt": "2026-08-31T10:58:14.553Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40ab",
+  "name": "10-Day Replacement Only",
+  "policyType": "RETURN",
+  "category": "General",
+  "description": "Replacement available for defective or damaged items, no refund.",
+  "returnWindowDays": 10,
+  "refundProcessingDays": 0,
+  "conditions": [
+   "Only defective or damaged products eligible",
+   "Unboxing video required for damage claims"
+  ],
+  "refundType": "No Refund",
+  "returnShipping": "Seller",
+  "isReturnable": false,
+  "isExchangeAvailable": true,
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.553Z",
+  "updatedAt": "2026-08-31T10:58:14.553Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40ae",
+  "name": "Standard Shipping Policy",
+  "policyType": "SHIPPING",
+  "category": "General",
+  "description": "Standard delivery across Bihar.",
+  "returnWindowDays": 0,
+  "refundProcessingDays": 0,
+  "conditions": [
+   "Free shipping on orders above ₹999",
+   "Delivery within 2 to 4 business days",
+   "Live SMS/WhatsApp tracking provided"
+  ],
+  "isReturnable": true,
+  "isExchangeAvailable": true,
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.553Z",
+  "updatedAt": "2026-08-31T10:58:14.553Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40ad",
+  "name": "Instant Store Credit Refund",
+  "policyType": "REFUND",
+  "category": "General",
+  "description": "Refund as store wallet balance credited within 24 hours.",
+  "returnWindowDays": 0,
+  "refundProcessingDays": 1,
+  "conditions": [
+   "Can be used immediately for any future purchase."
+  ],
+  "isReturnable": true,
+  "isExchangeAvailable": true,
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.553Z",
+  "updatedAt": "2026-08-31T10:58:14.553Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40af",
+  "name": "Terms of Service",
+  "policyType": "TERMS",
+  "category": "General",
+  "description": "Terms and conditions for purchase on Quick Bihar.",
+  "returnWindowDays": 0,
+  "refundProcessingDays": 0,
+  "conditions": [
+   "Prices are inclusive of applicable taxes",
+   "Orders can be cancelled before dispatch"
+  ],
+  "isReturnable": true,
+  "isExchangeAvailable": true,
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.553Z",
+  "updatedAt": "2026-08-31T10:58:14.553Z"
+ },
+ {
+  "_id": "6a955e4648bd7c3cfd5c40ac",
+  "name": "Full Refund (Original Payment)",
+  "policyType": "REFUND",
+  "category": "General",
+  "description": "Full refund to original payment method within 5-7 days after pickup verification.",
+  "returnWindowDays": 0,
+  "refundProcessingDays": 5,
+  "conditions": [
+   "Eligible after successful return validation."
+  ],
+  "isReturnable": true,
+  "isExchangeAvailable": true,
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-08-31T10:58:14.553Z",
+  "updatedAt": "2026-08-31T10:58:14.553Z"
+ }
+]

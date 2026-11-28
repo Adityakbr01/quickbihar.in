@@ -78,6 +78,16 @@ const DeliveryProfileSchema = new Schema({
 
     licenseNumber: String,
 
+    supportedVerticals: {
+        type: [String],
+        enum: ["CLOTHING", "JEWELERY", "FOOD"],
+        default: ["CLOTHING", "JEWELERY", "FOOD"],
+    },
+
+    equipment: {
+        hasInsulatedBag: { type: Boolean, default: false },
+    },
+
     /**
      * KYC / onboarding documents. Each document carries its own review status so
      * an admin can approve or reject them independently and the rider can be asked

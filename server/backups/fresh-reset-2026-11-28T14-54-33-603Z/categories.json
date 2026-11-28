@@ -1,0 +1,821 @@
+[
+ {
+  "_id": "6aa0c493c72623fd414acb0f",
+  "title": "Men's Wear",
+  "slug": "mens-wear",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_mens_wear_9Pcq6vBgy.jpg",
+  "imagePublicId": "6aa0c3f2ead997d09a4e1d1d",
+  "description": "Latest styles in men's fashion: shirts, t-shirts, jeans, trousers, ethnic kurtas and formal wear from local Bihar stores.",
+  "priority": 1,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Men's Wear | Buy Men's Clothing Online in Bihar | QuickBihar",
+   "metaDescription": "Shop men's shirts, kurtas, jeans, and formal wear from top local stores in Bihar on QuickBihar. Fast delivery.",
+   "keywords": [
+    "mens wear",
+    "mens clothing bihar",
+    "buy shirts online bihar",
+    "mens fashion"
+   ]
+  },
+  "createdAt": "2026-09-09T02:29:39.303Z",
+  "updatedAt": "2026-09-09T02:29:39.303Z",
+  "__v": 0,
+  "homePosition": 1,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0c493c72623fd414acb10",
+  "title": "Women's Wear",
+  "slug": "womens-wear",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_womens_wear_2YPyqyU0d.jpg",
+  "imagePublicId": "6aa0c3f3ead997d09a4e2021",
+  "description": "Elegant women's clothing, ethnic wear, sarees, kurtis, western dresses and daily fashion from top Bihar boutiques.",
+  "priority": 2,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Women's Wear | Buy Sarees, Kurtis & Dresses in Bihar | QuickBihar",
+   "metaDescription": "Discover trendy women's ethnic wear, designer sarees, kurtis, and modern western wear on QuickBihar. Direct from local boutiques.",
+   "keywords": [
+    "womens wear",
+    "sarees bihar",
+    "kurtis online bihar",
+    "womens clothing bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T02:29:39.703Z",
+  "updatedAt": "2026-09-09T02:29:39.703Z",
+  "__v": 0,
+  "homePosition": 2,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0c493c72623fd414acb11",
+  "title": "Kids Wear",
+  "slug": "kids-wear",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_kids_lGTMRoeGg.jpg",
+  "imagePublicId": "6aa0c3f4ead997d09a4e2466",
+  "description": "Comfortable, colorful, and durable clothing for boys and girls of all ages: tops, sets, ethnic wear and casuals.",
+  "priority": 3,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Kids Wear | Children's Clothing Store in Bihar | QuickBihar",
+   "metaDescription": "Shop cute, comfortable, and trendy kids clothing in Bihar. Outfits for boys, girls, and infants on QuickBihar.",
+   "keywords": [
+    "kids wear bihar",
+    "childrens clothing bihar",
+    "boys dresses",
+    "girls outfits"
+   ]
+  },
+  "createdAt": "2026-09-09T02:29:39.908Z",
+  "updatedAt": "2026-09-09T02:29:39.908Z",
+  "__v": 0,
+  "homePosition": 3,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0c8bfc72623fd414acb12",
+  "title": "Sarees",
+  "slug": "sarees",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_sarees_1788922045431_vJtX43DyH.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Exquisite handloom, Banarasi, silk, cotton, and designer sarees from master weavers and top boutiques across Bihar.",
+  "priority": 0,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Sarees Online Bihar | Buy Banarasi, Silk & Designer Sarees | QuickBihar",
+   "metaDescription": "Discover authentic silk sarees, Banarasi sarees, and trendy festive sarees online in Bihar with instant doorstep delivery.",
+   "keywords": [
+    "sarees bihar",
+    "banarasi saree",
+    "silk saree online bihar",
+    "wedding sarees"
+   ]
+  },
+  "createdAt": "2026-09-09T02:47:27.826Z",
+  "updatedAt": "2026-09-17T15:08:03.985Z",
+  "__v": 0,
+  "homePosition": 4,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0c8c1c72623fd414acb13",
+  "title": "Jeans",
+  "slug": "jeans",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_jeans_1788922048395_77zqwZLqPL.jpg",
+  "imagePublicId": "6aa0c8c1ead997d09a6ce85e",
+  "description": "Premium denim jeans, slim-fit, straight-cut, wide-leg, and casual denim trousers for men and women.",
+  "priority": 5,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Jeans Online Bihar | Slim Fit & Denim Jeans | QuickBihar",
+   "metaDescription": "Shop top brand jeans, slim fit denim, high-waist jeans, and casual pants in Bihar at unbeatable prices.",
+   "keywords": [
+    "jeans bihar",
+    "denim jeans online",
+    "buy jeans bihar",
+    "branded jeans"
+   ]
+  },
+  "createdAt": "2026-09-09T02:47:29.591Z",
+  "updatedAt": "2026-09-09T02:47:29.591Z",
+  "__v": 0,
+  "homePosition": 5,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0c8c3c72623fd414acb14",
+  "title": "Kurtis & Suits",
+  "slug": "kurtis-suits",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_kurtis_1788922050008_WQbZimlZV.jpg",
+  "imagePublicId": "6aa0c8c2ead997d09a6ceb42",
+  "description": "Designer kurtis, Anarkali suits, palazzos, and daily ethnic wear for women from Bihar's best fashion hubs.",
+  "priority": 6,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Kurtis & Salwar Suits Online in Bihar | QuickBihar",
+   "metaDescription": "Buy elegant kurtis, partywear Anarkalis, and salwar suits direct from local Bihar boutiques on QuickBihar.",
+   "keywords": [
+    "kurtis bihar",
+    "salwar suits online",
+    "anarkali suits",
+    "women ethnic wear"
+   ]
+  },
+  "createdAt": "2026-09-09T02:47:31.218Z",
+  "updatedAt": "2026-09-09T02:47:31.218Z",
+  "__v": 0,
+  "homePosition": 6,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0c8c4c72623fd414acb15",
+  "title": "Shirts & T-Shirts",
+  "slug": "shirts-t-shirts",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_shirts_1788922051615_1RaJ7S1RR.jpg",
+  "imagePublicId": "6aa0c8c4ead997d09a6cef1b",
+  "description": "Trendy cotton t-shirts, casual shirts, formal button-downs, and polo shirts for daily fashion.",
+  "priority": 7,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Shirts & T-Shirts Online in Bihar | QuickBihar",
+   "metaDescription": "Shop trending casual shirts, oversized t-shirts, and formal shirts from local clothing shops in Bihar.",
+   "keywords": [
+    "shirts online bihar",
+    "t-shirts bihar",
+    "mens shirts",
+    "casual wear"
+   ]
+  },
+  "createdAt": "2026-09-09T02:47:32.819Z",
+  "updatedAt": "2026-09-09T02:47:32.819Z",
+  "__v": 0,
+  "homePosition": 7,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0c8c6c72623fd414acb16",
+  "title": "Ethnic Wear",
+  "slug": "ethnic-wear",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_ethnic_1788922053317_PQHX1OLt6i.jpg",
+  "imagePublicId": "6aa0c8c6ead997d09a6cf304",
+  "description": "Royal sherwanis, festive kurta pajamas, bandhgalas, and traditional celebration clothing for special occasions.",
+  "priority": 8,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": true,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Ethnic Wear Online in Bihar | Kurta Pajama & Sherwanis | QuickBihar",
+   "metaDescription": "Explore traditional ethnic wear, royal sherwanis, and festive kurta sets in Bihar. Fast local delivery.",
+   "keywords": [
+    "ethnic wear bihar",
+    "kurta pajama",
+    "sherwani online bihar",
+    "festive clothing"
+   ]
+  },
+  "createdAt": "2026-09-09T02:47:34.585Z",
+  "updatedAt": "2026-09-09T02:47:34.585Z",
+  "__v": 0,
+  "homePosition": 8,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0ccbae23e01d66910436a",
+  "title": "Men's Shirts",
+  "slug": "mens-shirts",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_shirts_1788922051615_1RaJ7S1RR.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Casual, formal, and linen shirts for men from local Bihar shops.",
+  "parentId": "6aa0c493c72623fd414acb0f",
+  "priority": 1,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Men's Shirts Online in Bihar | Men's Wear | QuickBihar",
+   "metaDescription": "Casual, formal, and linen shirts for men from local Bihar shops.",
+   "keywords": [
+    "men's shirts",
+    "men's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:26.433Z",
+  "updatedAt": "2026-09-09T03:04:26.433Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbae23e01d66910436b",
+  "title": "Men's T-Shirts",
+  "slug": "mens-t-shirts",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_shirts_1788922051615_1RaJ7S1RR.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Trendy round-neck, polo, and graphic t-shirts for men.",
+  "parentId": "6aa0c493c72623fd414acb0f",
+  "priority": 2,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Men's T-Shirts Online in Bihar | Men's Wear | QuickBihar",
+   "metaDescription": "Trendy round-neck, polo, and graphic t-shirts for men.",
+   "keywords": [
+    "men's t-shirts",
+    "men's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:26.655Z",
+  "updatedAt": "2026-09-09T03:04:26.655Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbae23e01d66910436c",
+  "title": "Men's Jeans & Trousers",
+  "slug": "mens-jeans-trousers",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_jeans_1788922048395_77zqwZLqPL.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Slim-fit denim, chinos, and formal trousers for men.",
+  "parentId": "6aa0c493c72623fd414acb0f",
+  "priority": 3,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Men's Jeans & Trousers Online in Bihar | Men's Wear | QuickBihar",
+   "metaDescription": "Slim-fit denim, chinos, and formal trousers for men.",
+   "keywords": [
+    "men's jeans & trousers",
+    "men's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:26.865Z",
+  "updatedAt": "2026-09-09T03:04:26.865Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbbe23e01d66910436d",
+  "title": "Men's Kurtas & Ethnic",
+  "slug": "mens-kurtas-ethnic",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_ethnic_1788922053317_PQHX1OLt6i.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Festive silk kurtas, pajama sets, and royal sherwanis for men.",
+  "parentId": "6aa0c493c72623fd414acb0f",
+  "priority": 0,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Men's Kurtas & Ethnic Online in Bihar | Men's Wear | QuickBihar",
+   "metaDescription": "Festive silk kurtas, pajama sets, and royal sherwanis for men.",
+   "keywords": [
+    "men's kurtas & ethnic",
+    "men's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:27.107Z",
+  "updatedAt": "2026-09-17T15:08:01.912Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": true
+ },
+ {
+  "_id": "6aa0ccbbe23e01d66910436e",
+  "title": "Sarees & Drapes",
+  "slug": "sarees-drapes",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_sarees_1788922045431_vJtX43DyH.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Banarasi, silk, chiffon, and daily-wear sarees from Bihar boutiques.",
+  "parentId": "6aa0c493c72623fd414acb10",
+  "priority": 1,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Sarees & Drapes Online in Bihar | Women's Wear | QuickBihar",
+   "metaDescription": "Banarasi, silk, chiffon, and daily-wear sarees from Bihar boutiques.",
+   "keywords": [
+    "sarees & drapes",
+    "women's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:27.369Z",
+  "updatedAt": "2026-09-09T03:04:27.369Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbbe23e01d66910436f",
+  "title": "Kurtis & Kurta Sets",
+  "slug": "kurtis-kurta-sets",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_kurtis_1788922050008_WQbZimlZV.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Straight kurtis, Anarkali partywear suits, and palazzo sets.",
+  "parentId": "6aa0c493c72623fd414acb10",
+  "priority": 2,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Kurtis & Kurta Sets Online in Bihar | Women's Wear | QuickBihar",
+   "metaDescription": "Straight kurtis, Anarkali partywear suits, and palazzo sets.",
+   "keywords": [
+    "kurtis & kurta sets",
+    "women's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:27.570Z",
+  "updatedAt": "2026-09-09T03:04:27.570Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbbe23e01d669104370",
+  "title": "Women's Jeans & Bottoms",
+  "slug": "womens-jeans-bottoms",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_jeans_1788922048395_77zqwZLqPL.jpg",
+  "imagePublicId": "url_provided",
+  "description": "High-waist jeans, leggings, palazzos, and casual pants.",
+  "parentId": "6aa0c493c72623fd414acb10",
+  "priority": 3,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Women's Jeans & Bottoms Online in Bihar | Women's Wear | QuickBihar",
+   "metaDescription": "High-waist jeans, leggings, palazzos, and casual pants.",
+   "keywords": [
+    "women's jeans & bottoms",
+    "women's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:27.768Z",
+  "updatedAt": "2026-09-09T03:04:27.768Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbbe23e01d669104371",
+  "title": "Western Dresses & Tops",
+  "slug": "western-dresses-tops",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_womens_wear_2YPyqyU0d.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Casual tops, midi dresses, and western evening wear.",
+  "parentId": "6aa0c493c72623fd414acb10",
+  "priority": 4,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Western Dresses & Tops Online in Bihar | Women's Wear | QuickBihar",
+   "metaDescription": "Casual tops, midi dresses, and western evening wear.",
+   "keywords": [
+    "western dresses & tops",
+    "women's wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:27.990Z",
+  "updatedAt": "2026-09-09T03:04:27.990Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbce23e01d669104372",
+  "title": "Boys Clothing",
+  "slug": "boys-clothing",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_kids_lGTMRoeGg.jpg",
+  "imagePublicId": "url_provided",
+  "description": "T-shirts, shorts, denim jeans, and ethnic sets for boys.",
+  "parentId": "6aa0c493c72623fd414acb11",
+  "priority": 1,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Boys Clothing Online in Bihar | Kids Wear | QuickBihar",
+   "metaDescription": "T-shirts, shorts, denim jeans, and ethnic sets for boys.",
+   "keywords": [
+    "boys clothing",
+    "kids wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:28.259Z",
+  "updatedAt": "2026-09-09T03:04:28.259Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbce23e01d669104373",
+  "title": "Girls Clothing",
+  "slug": "girls-clothing",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_kids_lGTMRoeGg.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Frocks, dresses, tops, skirts, and ethnic lehengas for girls.",
+  "parentId": "6aa0c493c72623fd414acb11",
+  "priority": 2,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Girls Clothing Online in Bihar | Kids Wear | QuickBihar",
+   "metaDescription": "Frocks, dresses, tops, skirts, and ethnic lehengas for girls.",
+   "keywords": [
+    "girls clothing",
+    "kids wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:28.546Z",
+  "updatedAt": "2026-09-09T03:04:28.546Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbce23e01d669104374",
+  "title": "Baby & Infant Wear",
+  "slug": "baby-infant-wear",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_kids_lGTMRoeGg.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Soft organic cotton onesies, rompers, and infant sets.",
+  "parentId": "6aa0c493c72623fd414acb11",
+  "priority": 3,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Baby & Infant Wear Online in Bihar | Kids Wear | QuickBihar",
+   "metaDescription": "Soft organic cotton onesies, rompers, and infant sets.",
+   "keywords": [
+    "baby & infant wear",
+    "kids wear",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:28.827Z",
+  "updatedAt": "2026-09-09T03:04:28.827Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbde23e01d669104375",
+  "title": "Banarasi Silk Sarees",
+  "slug": "banarasi-silk-sarees",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_sarees_1788922045431_vJtX43DyH.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Authentic heavy zari Banarasi sarees for weddings and festivals.",
+  "parentId": "6aa0c8bfc72623fd414acb12",
+  "priority": 1,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Banarasi Silk Sarees Online in Bihar | Sarees | QuickBihar",
+   "metaDescription": "Authentic heavy zari Banarasi sarees for weddings and festivals.",
+   "keywords": [
+    "banarasi silk sarees",
+    "sarees",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:29.130Z",
+  "updatedAt": "2026-09-09T03:04:29.130Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbde23e01d669104376",
+  "title": "Cotton & Handloom Sarees",
+  "slug": "cotton-handloom-sarees",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_sarees_1788922045431_vJtX43DyH.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Breathable daily cotton and handloom sarees from Bihar weavers.",
+  "parentId": "6aa0c8bfc72623fd414acb12",
+  "priority": 2,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Cotton & Handloom Sarees Online in Bihar | Sarees | QuickBihar",
+   "metaDescription": "Breathable daily cotton and handloom sarees from Bihar weavers.",
+   "keywords": [
+    "cotton & handloom sarees",
+    "sarees",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:29.397Z",
+  "updatedAt": "2026-09-09T03:04:29.397Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbde23e01d669104377",
+  "title": "Men's Slim Fit Jeans",
+  "slug": "mens-slim-fit-jeans",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_jeans_1788922048395_77zqwZLqPL.jpg",
+  "imagePublicId": "url_provided",
+  "description": "Modern stretchable slim fit denim jeans for men.",
+  "parentId": "6aa0c8c1c72623fd414acb13",
+  "priority": 1,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Men's Slim Fit Jeans Online in Bihar | Jeans | QuickBihar",
+   "metaDescription": "Modern stretchable slim fit denim jeans for men.",
+   "keywords": [
+    "men's slim fit jeans",
+    "jeans",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:29.694Z",
+  "updatedAt": "2026-09-09T03:04:29.694Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aa0ccbde23e01d669104378",
+  "title": "Women's High Rise Jeans",
+  "slug": "womens-high-rise-jeans",
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/category_jeans_1788922048395_77zqwZLqPL.jpg",
+  "imagePublicId": "url_provided",
+  "description": "High-waist, mom fit, and wide-leg denim jeans for women.",
+  "parentId": "6aa0c8c1c72623fd414acb13",
+  "priority": 2,
+  "sortOrder": 0,
+  "isActive": true,
+  "isFeatured": false,
+  "vertical": "CLOTHING",
+  "seo": {
+   "metaTitle": "Women's High Rise Jeans Online in Bihar | Jeans | QuickBihar",
+   "metaDescription": "High-waist, mom fit, and wide-leg denim jeans for women.",
+   "keywords": [
+    "women's high rise jeans",
+    "jeans",
+    "buy online bihar"
+   ]
+  },
+  "createdAt": "2026-09-09T03:04:29.983Z",
+  "updatedAt": "2026-09-09T03:04:29.983Z",
+  "__v": 0,
+  "homePosition": 0,
+  "isVisibleOnHome": false
+ },
+ {
+  "_id": "6aae34002d4e39dc145a583f",
+  "slug": "jewellery",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:29.933Z",
+  "description": "Hallmarked gold, diamond and polki jewellery from trusted Bihar jewellers — rings, earrings, pendants, necklaces, bangles, chains and complete bridal sets with BIS hallmark and stone certification. Secure insured delivery, easy exchanges and transparent live-rate pricing across Bihar. Shop jewellery online with confidence.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/categories/jewelry/jewelry_collection_showcase_1789811067982_KRVoN6-Ls6.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Jewellery",
+  "updatedAt": "2026-11-28T14:54:04.370Z",
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae34002d4e39dc145a5840",
+  "slug": "necklace",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.447Z",
+  "description": "Pendant necklaces, chains and chokers — layered gold necklaces, solitaire drops, mangalsutra designs and statement chokers for weddings and daily wear. Certified metals, adjustable lengths and skin-safe finishes from trusted Bihar jewellers. Shop necklaces online with 60 to 120 minute Buxar delivery.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_pear_ruby_pendant_1789811050387_6l5vvgrn4r.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Necklace",
+  "updatedAt": "2026-11-28T14:54:04.370Z",
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae34002d4e39dc145a5841",
+  "slug": "ring",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.519Z",
+  "description": "Rings for daily wear, gifting and bridal — solitaire engagements, halo cocktail rings, gold bands and charm stacks in certified gold, silver and platinum. Every ring is size-graded with free resizing guidance and ships in a premium gift box. Buy rings online in Bihar with secure delivery.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_solitaire_diamond_ring_1789811055760_0Iahnr6TDz.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Ring",
+  "updatedAt": "2026-11-28T14:54:04.370Z",
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae34002d4e39dc145a5842",
+  "slug": "earrings",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.589Z",
+  "description": "Earrings for every occasion — temple jhumkas, diamond studs, gold hoops, chandbalis and festive drops from Bihar jewellers. Lightweight, hypoallergenic and secured with push-back or screw closures that survive long wedding days. BIS-hallmarked gold and certified stones, delivered to Buxar doorsteps fast.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_peacock_temple_jhumkas_1789811057899_dLFgtSO4C.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Earrings",
+  "updatedAt": "2026-11-28T14:54:04.370Z",
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae34002d4e39dc145a5843",
+  "slug": "bangle",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.659Z",
+  "description": "Bangles, bracelets and cuffs for daily shine — gold bangles with filigree work, diamond tennis bracelets, charm cuffs and pearl strands in certified finishes. Stack them, gift them or wear one signature piece; all bangles are size-graded with free size exchange across Bihar. Shop bangles online with doorstep delivery.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_royal_gold_bangles_1789811053311_o1ORm92lY.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Bangle",
+  "updatedAt": "2026-11-28T14:54:04.370Z",
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae34002d4e39dc145a5844",
+  "slug": "pendant",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.740Z",
+  "description": "Standalone pendants for every neckline — evil-eye charms, solitaire drops, temple coins, letter lockets and gemstone halos in gold, silver and platinum finishes. Each pendant is skin-safe, tarnish-resistant and certified, strung on sturdy chains or sold solo for your own collection. Order pendants online in Bihar with fast Buxar delivery.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_laxmi_temple_coin_pendant_1789811062952_VSOBuVmmqn.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Pendant",
+  "updatedAt": "2026-11-28T14:54:04.370Z",
+  "vertical": "JEWELERY"
+ },
+ {
+  "_id": "6aae34012d4e39dc145a5845",
+  "slug": "bridal-set",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.816Z",
+  "description": "Complete bridal jewellery sets for the big day — choker and raani-haar combinations, matching jhumkas, maang tikka and bangles in kundan, polki, gold and diamond looks. Curated heirloom-style sets from trusted Bihar jewellers with certification and secure insured delivery. Shop bridal sets online in Bihar with easy exchanges.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_royal_kundan_bridal_set_1789811060450_aFO15AgH_J.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Bridal Set",
+  "updatedAt": "2026-10-14T04:03:52.730Z",
+  "vertical": "CLOTHING"
+ },
+ {
+  "_id": "6aae34012d4e39dc145a5846",
+  "slug": "chain",
+  "__v": 0,
+  "createdAt": "2026-09-19T07:04:30.898Z",
+  "description": "Gold chains for men and women — from sturdy daily-wear curb and paperclip chains to elegant pendant chains and mangalsutra-style designs in BIS-hallmarked gold. Every chain is weight-checked, link-tested and shipped with certification across Bihar. Layer them, gift them or wear one every day; find your perfect length and thickness with doorstep delivery in Buxar within 60 to 120 minutes.",
+  "homePosition": 0,
+  "image": "https://ik.imagekit.io/k2n57ywshu/products/jewelry/jewelry_solid_gold_curb_chain_1789811065544_yPAVEqRfy.jpg",
+  "imagePublicId": "url_provided",
+  "isActive": true,
+  "isFeatured": false,
+  "isVisibleOnHome": true,
+  "parentId": "6aae34002d4e39dc145a583f",
+  "priority": 0,
+  "seo": {
+   "keywords": []
+  },
+  "sortOrder": 0,
+  "title": "Chain",
+  "updatedAt": "2026-10-14T04:03:52.102Z",
+  "vertical": "CLOTHING"
+ }
+]

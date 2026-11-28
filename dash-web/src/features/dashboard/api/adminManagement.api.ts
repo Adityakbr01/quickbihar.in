@@ -378,6 +378,11 @@ export interface AppConfig {
   marketplace?: {
     commissionPercent?: number;
   };
+  verticalSettings?: {
+    CLOTHING?: { enabled?: boolean; mallsEnabled?: boolean; sizeChartsEnabled?: boolean };
+    JEWELERY?: { enabled?: boolean; mallsEnabled?: boolean; sizeChartsEnabled?: boolean };
+    FOOD?: { enabled?: boolean; mallsEnabled?: boolean; sizeChartsEnabled?: boolean };
+  };
   delivery?: {
     defaultRadiusKm?: number;
     minOrderAmount?: number;

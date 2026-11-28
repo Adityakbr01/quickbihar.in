@@ -1,9 +1,12 @@
 import axiosInstance from "@/src/api/axiosInstance";
 import { Banner } from "../types/banner.types";
 
-export const getBannersRequest = async (placement?: string) => {
+export const getBannersRequest = async (
+  placement?: string,
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD",
+) => {
   const response = await axiosInstance.get("/banners", {
-    params: { placement },
+    params: { placement, ...(vertical ? { vertical } : {}) },
   });
   return response.data;
 };

@@ -62,6 +62,21 @@ export const createProductObjectSchema = z.object({
             certUrl: z.string().url("Invalid certificate URL").optional().or(z.literal("")),
         })
     ).optional(),
+
+    foodDetails: z.preprocess(
+        (val) => typeof val === "string" ? JSON.parse(val) : val,
+        z.object({
+            dietaryType: z.enum(["VEG", "NON_VEG", "EGG", "VEGAN"]).optional(),
+            spiceLevel: z.enum(["NONE", "MILD", "MEDIUM", "SPICY"]).optional(),
+            prepTimeMinutes: z.coerce.number().min(0).optional(),
+            servingSize: z.string().trim().optional(),
+            calories: z.coerce.number().min(0).optional(),
+            allergens: z.array(z.string()).optional(),
+            isPerishable: z.preprocess((val) => val === "true" || val === true, z.boolean()).optional(),
+            shelfLifeHours: z.coerce.number().min(0).optional(),
+            fssaiLicenseNo: z.string().trim().optional(),
+        })
+    ).optional(),
  
      tags: z.preprocess(
          (val) => typeof val === "string" ? JSON.parse(val) : val,
@@ -135,6 +150,12 @@ export const createProductSchema = createProductObjectSchema.superRefine((val, c
         if (!jd.metalType) ctx.addIssue({ code: "custom", path: ["jeweleryDetails", "metalType"], message: "metalType is required for JEWELERY products" });
         if (!jd.purity) ctx.addIssue({ code: "custom", path: ["jeweleryDetails", "purity"], message: "purity is required for JEWELERY products" });
         if (jd.weightGrams == null) ctx.addIssue({ code: "custom", path: ["jeweleryDetails", "weightGrams"], message: "weightGrams is required for JEWELERY products" });
+    }
+    if (val.vertical === "FOOD") {
+        const fd: any = val.foodDetails;
+        if (!fd || typeof fd !== "object" || !fd.dietaryType) {
+            ctx.addIssue({ code: "custom", path: ["foodDetails", "dietaryType"], message: "dietaryType is required for FOOD products" });
+        }
     }
 });
 

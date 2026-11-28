@@ -22,6 +22,7 @@ const riderOrderStatusSchema = z.union([
 
 export const listDeliveryOrdersSchema = z.object({
     status: riderOrderStatusSchema.optional(),
+    vertical: z.enum(["CLOTHING", "JEWELERY", "FOOD", "ALL"]).optional(),
     page: z.coerce.number().int().min(1).optional(),
     limit: z.coerce.number().int().min(1).max(100).optional(),
 });
@@ -98,6 +99,10 @@ export const deliveryProfileUpdateSchema = z.object({
     vehicleType: z.string().trim().min(1).max(40).optional(),
     vehicleNumber: z.string().trim().min(1).max(40).optional(),
     licenseNumber: z.string().trim().min(1).max(80).optional(),
+    supportedVerticals: z.array(z.enum(["CLOTHING", "JEWELERY", "FOOD"])).min(1).optional(),
+    equipment: z.object({
+        hasInsulatedBag: z.boolean().optional(),
+    }).optional(),
     address: z.object({
         address: z.string().trim().max(200).optional(),
         city: z.string().trim().max(80).optional(),

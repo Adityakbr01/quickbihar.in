@@ -7,6 +7,7 @@ import {
     checkServiceabilityController,
     createStoreController,
     getNearbyStoresController,
+    getPublicStoresController,
     getSellerStoresController,
     getStoreController,
     toggleStoreStatusController,
@@ -16,6 +17,7 @@ import {
 import {
     checkServiceabilitySchema,
     createStoreSchema,
+    publicStoresSchema,
     searchNearbyStoresSchema,
     toggleStoreStatusSchema,
     updateStoreSchema,
@@ -25,6 +27,12 @@ import {
 const router = express.Router();
 
 // 🟢 PUBLIC ROUTES
+router.get(
+    "/public",
+    validate(publicStoresSchema, "query"),
+    getPublicStoresController
+);
+
 router.get(
     "/nearby",
     validate(searchNearbyStoresSchema, "query"),
