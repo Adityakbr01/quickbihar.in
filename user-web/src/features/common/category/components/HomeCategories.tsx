@@ -27,21 +27,51 @@ const HomeCategories = ({ rootSlug = "clothing" }: { rootSlug?: string }) => {
     });
   };
 
+  const handleCategoryClick = (item: Category) => {
+    Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
+    const isFood = item.vertical === "FOOD";
+
+    if (item.redirectType === "external" && item.externalUrl) {
+      window.open(item.externalUrl, "_blank");
+      return;
+    }
+    if (item.redirectType === "category" && item.redirectId) {
+      goTo(navigate, {
+        pathname: isFood ? "/food/search" : ("/(tabs)/clothing/search" as any),
+        params: { categoryId: item.redirectId, categoryName: item.title },
+      });
+      return;
+    }
+    if (item.redirectType === "product" && item.redirectId) {
+      goTo(navigate, {
+        pathname: isFood ? ("/food/dish/[id]" as any) : ("/product/[id]" as any),
+        params: { id: item.redirectId },
+      });
+      return;
+    }
+    if (item.redirectType === "collection") {
+      goTo(navigate, {
+        pathname: isFood ? "/food/search" : ("/(tabs)/clothing/search" as any),
+        params: { query: item.title || "", categoryName: item.title },
+      });
+      return;
+    }
+    // Default: search by category title.
+    goTo(navigate, {
+      pathname: isFood ? "/food/search" : ("/(tabs)/clothing/search" as any),
+      params: {
+        query: item.title,
+        categoryName: item.title,
+        subCategory: item.title,
+        categoryId: item._id,
+      },
+    });
+  };
+
   const renderItem = ({ item }: { item: Category }) => (
     <button
       type="button"
-      onClick={() => {
-        Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
-        goTo(navigate, {
-          pathname: "/(tabs)/clothing/search" as any,
-          params: {
-            query: item.title,
-            categoryName: item.title,
-            subCategory: item.title,
-            categoryId: item._id,
-          },
-        });
-      }}
+      onClick={() => handleCategoryClick(item)}
       aria-label={`Shop ${item.title}`}
       title={`Shop ${item.title} on QuickBihar`}
       className="flex w-[70px] shrink-0 flex-col items-center bg-transparent"
@@ -180,18 +210,7 @@ const HomeCategories = ({ rootSlug = "clothing" }: { rootSlug?: string }) => {
             <button
               key={item._id}
               type="button"
-              onClick={() => {
-                Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
-                goTo(navigate, {
-                  pathname: "/(tabs)/clothing/search" as any,
-                  params: {
-                    query: item.title,
-                    categoryName: item.title,
-                    subCategory: item.title,
-                    categoryId: item._id,
-                  },
-                });
-              }}
+              onClick={() => handleCategoryClick(item)}
               aria-label={`Shop ${item.title}`}
               className="flex w-[112px] shrink-0 flex-col items-center bg-transparent"
             >

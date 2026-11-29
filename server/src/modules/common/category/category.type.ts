@@ -16,6 +16,9 @@ export interface ICategory extends Document {
     isVisibleOnHome?: boolean;
     homePosition?: number;
     vertical?: "CLOTHING" | "JEWELERY" | "FOOD" | "GLOBAL";
+    redirectType?: "none" | "category" | "product" | "collection" | "external";
+    redirectId?: string;
+    externalUrl?: string;
     seo?: {
         metaTitle?: string;
         metaDescription?: string;

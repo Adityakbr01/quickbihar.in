@@ -7,8 +7,8 @@ export const createCategorySchema = z.object({
     banner: z.string().url("Invalid banner URL").optional().or(z.literal("")),
     bannerPublicId: z.string().optional(),
     description: z.string().optional(),
-    priority: z.coerce.number().int().default(0),
-    sortOrder: z.coerce.number().int().optional(),
+    priority: z.coerce.number().int().min(0).default(0),
+    sortOrder: z.coerce.number().int().min(0).optional(),
     isActive: z.preprocess((val) => val === "true" || val === true, z.boolean()).default(true),
     isFeatured: z.preprocess((val) => val === "true" || val === true, z.boolean()).default(false),
     isVisibleOnHome: z.preprocess((val) => val === "true" || val === true, z.boolean()).optional(),
@@ -16,6 +16,12 @@ export const createCategorySchema = z.object({
     parentId: z.string().optional().nullable(),
     parentModel: z.enum(["Category", "SubCategory"]).optional(),
     vertical: z.enum(["CLOTHING", "JEWELERY", "FOOD", "GLOBAL"]).optional().default("CLOTHING"),
+    redirectType: z
+        .enum(["none", "category", "product", "collection", "external"])
+        .optional()
+        .default("none"),
+    redirectId: z.string().optional(),
+    externalUrl: z.string().url("Invalid external URL").optional(),
     seo: z.preprocess(
         (val) => typeof val === "string" ? JSON.parse(val) : val,
         z.object({

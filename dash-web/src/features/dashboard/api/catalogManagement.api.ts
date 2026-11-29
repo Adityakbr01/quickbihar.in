@@ -430,6 +430,9 @@ export interface AdminCategory {
   isVisibleOnHome?: boolean;
   homePosition?: number;
   vertical?: ScopedVertical;
+  redirectType?: "none" | "category" | "product" | "collection" | "external";
+  redirectId?: string;
+  externalUrl?: string;
   seo?: {
     metaTitle?: string;
     metaDescription?: string;
@@ -449,6 +452,9 @@ export interface CategoryPayload {
   isVisibleOnHome?: boolean;
   homePosition?: number;
   vertical?: ScopedVertical;
+  redirectType?: "none" | "category" | "product" | "collection" | "external";
+  redirectId?: string;
+  externalUrl?: string;
   image?: string;
   banner?: string;
   seo?: {
@@ -527,6 +533,9 @@ const categoryFormData = (payload: CategoryPayload, image?: File) => {
   appendOptional(formData, "isVisibleOnHome", payload.isVisibleOnHome);
   appendOptional(formData, "homePosition", payload.homePosition);
   appendOptional(formData, "vertical", payload.vertical);
+  appendOptional(formData, "redirectType", payload.redirectType);
+  appendOptional(formData, "redirectId", payload.redirectId);
+  appendOptional(formData, "externalUrl", payload.externalUrl);
   appendOptional(formData, "image", payload.image);
   appendOptional(formData, "banner", payload.banner);
   appendOptional(formData, "seo", payload.seo);

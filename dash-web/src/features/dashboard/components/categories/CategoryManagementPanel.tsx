@@ -194,6 +194,7 @@ export function CategoryManagementPanel() {
                   <TableHead className="text-muted-foreground">Catalog</TableHead>
                   <TableHead className="text-muted-foreground">Parent</TableHead>
                   <TableHead className="text-muted-foreground">Sort</TableHead>
+                  <TableHead className="text-muted-foreground">Redirect</TableHead>
                   <TableHead className="text-muted-foreground">Home</TableHead>
                   <TableHead className="text-muted-foreground">Pos</TableHead>
                   <TableHead className="text-muted-foreground">Status</TableHead>
@@ -233,7 +234,52 @@ export function CategoryManagementPanel() {
                       )}
                     </TableCell>
                     <TableCell className="text-muted-foreground">
-                      {category.priority || 0} / {category.sortOrder || 0}
+                      <div className="flex items-center gap-1">
+                        <input
+                          type="number"
+                          min="0"
+                          max="999"
+                          className="h-6 w-12 rounded border border-border bg-muted px-1 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
+                          defaultValue={category.priority ?? 0}
+                          onBlur={(e) => {
+                            const val = Number(e.target.value);
+                            if (Number.isNaN(val) || val === (category.priority ?? 0)) return;
+                            updateCategory.mutate({
+                              categoryId: category._id,
+                              payload: { priority: val },
+                            });
+                          }}
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter") (e.target as HTMLInputElement).blur();
+                          }}
+                        />
+                        <span className="text-[10px] text-muted-foreground">/</span>
+                        <input
+                          type="number"
+                          min="0"
+                          max="999"
+                          className="h-6 w-12 rounded border border-border bg-muted px-1 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
+                          defaultValue={category.sortOrder ?? 0}
+                          onBlur={(e) => {
+                            const val = Number(e.target.value);
+                            if (Number.isNaN(val) || val === (category.sortOrder ?? 0)) return;
+                            updateCategory.mutate({
+                              categoryId: category._id,
+                              payload: { sortOrder: val },
+                            });
+                          }}
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter") (e.target as HTMLInputElement).blur();
+                          }}
+                        />
+                      </div>
+                    </TableCell>
+                    <TableCell className="text-muted-foreground text-xs">
+                      {category.redirectType === "external"
+                        ? category.externalUrl || "-"
+                        : category.redirectType !== "none"
+                          ? `${category.redirectType}:${category.redirectId || "-"}`
+                          : "-"}
                     </TableCell>
                     <TableCell>
                       <Switch
@@ -349,6 +395,11 @@ function CategoryForm({
   const [isFeatured, setIsFeatured] = useState(category?.isFeatured ?? false);
   const [isVisibleOnHome, setIsVisibleOnHome] = useState(category?.isVisibleOnHome ?? true);
   const [homePosition, setHomePosition] = useState(String(category?.homePosition ?? ""));
+  const [redirectType, setRedirectType] = useState<"none" | "category" | "product" | "collection" | "external">(
+    category?.redirectType ?? "none",
+  );
+  const [redirectId, setRedirectId] = useState(category?.redirectId || "");
+  const [externalUrl, setExternalUrl] = useState(category?.externalUrl || "");
   const [seoTitle, setSeoTitle] = useState(category?.seo?.metaTitle || "");
   const [seoDescription, setSeoDescription] = useState(
     category?.seo?.metaDescription || "",
@@ -375,6 +426,9 @@ function CategoryForm({
         isVisibleOnHome,
         homePosition: numericOrUndefined(homePosition),
         vertical,
+        redirectType,
+        redirectId: optionalValue(redirectId),
+        externalUrl: optionalValue(externalUrl),
         seo: {
           metaTitle: optionalValue(seoTitle),
           metaDescription: optionalValue(seoDescription),
@@ -431,6 +485,31 @@ function CategoryForm({
         onChange={(event) => setSortOrder(event.target.value)}
         placeholder="Sort Order"
         type="number"
+        className={inputClass}
+      />
+      <select
+        value={redirectType}
+        onChange={(event) => setRedirectType(event.target.value as "none" | "category" | "product" | "collection" | "external")}
+        className={selectClass}
+        aria-label="Category redirect type"
+      >
+        <option value="none">No redirect</option>
+        <option value="category">Category</option>
+        <option value="product">Product</option>
+        <option value="collection">Collection</option>
+        <option value="external">External URL</option>
+      </select>
+      <Input
+        value={redirectId}
+        onChange={(event) => setRedirectId(event.target.value)}
+        placeholder="Redirect ID (category/product/collection)"
+        className={inputClass}
+      />
+      <Input
+        value={externalUrl}
+        onChange={(event) => setExternalUrl(event.target.value)}
+        placeholder="External URL (https://...)"
+        type="url"
         className={inputClass}
       />
       <Input

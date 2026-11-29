@@ -70,6 +70,17 @@ const categorySchema = new Schema<ICategory>(
             default: "CLOTHING",
             index: true,
         },
+        redirectType: {
+            type: String,
+            enum: ["none", "category", "product", "collection", "external"],
+            default: "none",
+        },
+        redirectId: {
+            type: String,
+        },
+        externalUrl: {
+            type: String,
+        },
         seo: {
             metaTitle: String,
             metaDescription: String,
