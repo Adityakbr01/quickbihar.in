@@ -1,9 +1,7 @@
-import React, { useState, useMemo, FormEvent } from "react";
-import { Plus, Edit, Trash2, Save, Loader2 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { useConfirm } from "@/components/ui/confirm-dialog";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
   Dialog,
   DialogContent,
@@ -11,6 +9,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
+import { Switch } from "@/components/ui/switch";
 import {
   Table,
   TableBody,
@@ -19,40 +18,41 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Switch } from "@/components/ui/switch";
+import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import { Edit, Loader2, Plus, Save, Trash2 } from "lucide-react";
+import { FormEvent, useState } from "react";
 import {
   AdminCategory,
   CategoryPayload,
   QueryParams,
   ScopedVertical,
 } from "../../api/catalogManagement.api";
-import { verticalLabel } from "@/features/catalog/lib/catalogVerticals";
+import {
+  useAdminCategories,
+  useAdminProducts,
+  useCreateCategory,
+  useDeleteCategory,
+  useUpdateCategory,
+} from "../../hooks/useCatalogManagement";
 import {
   defaultCatalogVertical,
   useAdminVerticalStore,
 } from "../../store/verticalStore";
 import {
-  useAdminCategories,
-  useAdminProducts,
-  useCreateCategory,
-  useUpdateCategory,
-  useDeleteCategory,
-} from "../../hooks/useCatalogManagement";
-import {
   inputClass,
-  selectClass,
-  textareaClass,
+  numericOrUndefined,
+  optionalValue,
   parentIdValue,
   parentTitle,
-  optionalValue,
+  selectClass,
   splitCsv,
-  numericOrUndefined,
+  textareaClass,
 } from "../../utils";
 import {
+  EmptyState,
+  LoadingState,
   ManagementToolbar,
   PaginationFooter,
-  LoadingState,
-  EmptyState,
   StatusBadge,
 } from "../shared/TableHelpers";
 
@@ -449,7 +449,6 @@ export function CategoryManagementPanel() {
         totalPages={categoriesQuery.data?.totalPages || 1}
         onPage={(page) => setParam("page", page)}
       />
-      {/* <CategoryTree categories={allCategories} /> */}
     </div>
   );
 }
@@ -720,84 +719,5 @@ function CategoryForm({
         </Button>
       </div>
     </form>
-  );
-}
-
-function CategoryTree({ categories }: { categories: AdminCategory[] }) {
-  const roots = useMemo(
-    () => categories.filter((category) => !parentIdValue(category.parentId)),
-    [categories],
-  );
-  const childrenByParent = useMemo(() => {
-    const map = new Map<string, AdminCategory[]>();
-    categories.forEach((category) => {
-      const parent = parentIdValue(category.parentId);
-      if (!parent) return;
-      map.set(parent, [...(map.get(parent) || []), category]);
-    });
-    return map;
-  }, [categories]);
-
-  return (
-    <Card className="border-border bg-card">
-      <CardHeader className="border-b border-border">
-        <CardTitle className="text-base text-foreground">
-          Category &amp; Subcategory Hierarchy
-        </CardTitle>
-      </CardHeader>
-      <CardContent className="grid gap-3 md:grid-cols-2 xl:grid-cols-3 pt-4">
-        {!roots.length && (
-          <div className="text-sm text-muted-foreground">
-            No categories available.
-          </div>
-        )}
-        {roots.map((category) => {
-          const children = childrenByParent.get(category._id) || [];
-          return (
-            <div
-              key={category._id}
-              className="rounded-lg border border-border bg-muted p-3.5 space-y-2.5"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
-                  <span className="font-semibold text-foreground">
-                    {category.title}
-                  </span>
-                  {category.isVisibleOnHome && (
-                    <span className="rounded bg-emerald-500/20 px-1.5 py-0.5 text-[10px] font-medium text-emerald-400">
-                      Home #{category.homePosition || 0}
-                    </span>
-                  )}
-                </div>
-                <StatusBadge
-                  active={Boolean(category.isActive)}
-                  label={category.isActive ? "Active" : "Inactive"}
-                />
-              </div>
-              <div className="text-xs text-muted-foreground">
-                {children.length}{" "}
-                {children.length === 1 ? "subcategory" : "subcategories"}
-              </div>
-              {children.length > 0 ? (
-                <div className="flex flex-wrap gap-1.5 pt-1">
-                  {children.map((child) => (
-                    <span
-                      key={child._id}
-                      className="inline-flex items-center rounded-md bg-muted border border-border px-2 py-1 text-xs text-muted-foreground"
-                    >
-                      {child.title}
-                    </span>
-                  ))}
-                </div>
-              ) : (
-                <div className="text-xs text-muted-foreground italic">
-                  No subcategories yet
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </CardContent>
-    </Card>
   );
 }
