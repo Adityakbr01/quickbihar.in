@@ -11,48 +11,11 @@ import type { HeroSlide } from "../types/home.types";
 
 const AUTO_SCROLL_INTERVAL = 4500;
 
-const BRAND_SLIDES: HeroSlide[] = [
-  {
-    id: "s1",
-    label: "NEW ARRIVALS — SUMMER EDIT",
-    headline: "For the woman\nwho wears gold\nlike a second skin.",
-    body: "Handcrafted fine jewellery rooted in Indian tradition.",
-    ctaLabel: "Explore the Collection →",
-    ctaRoute: "/jewelery/collections",
-    secondaryCta: "Shop Bridal →",
-  },
-  {
-    id: "s2",
-    label: "BRIDAL 2026",
-    headline: "Because you've\nimagined this moment\nsince you were seven.",
-    body: "Sacred. Heirloom. Forever. Our bridal collection awaits.",
-    ctaLabel: "Explore Bridal →",
-    ctaRoute: "/jewelery/collections",
-    secondaryCta: "Book a Consultation →",
-  },
-  {
-    id: "s3",
-    label: "FESTIVE EDIT",
-    headline: "For the nights that\nsmell like agarbatti\nand feel like magic.",
-    body: "Kundan, polki and gold — curated for every celebration.",
-    ctaLabel: "Shop Festive →",
-    ctaRoute: "/jewelery/collections",
-    secondaryCta: "Book a Consultation →",
-  },
-  {
-    id: "s4",
-    label: "STATEMENT PIECES",
-    headline: "Not subtle.\nNot sorry.\nJust gold.",
-    body: "Bold artisan pieces for the woman who commands attention.",
-    ctaLabel: "Shop Statement →",
-    ctaRoute: "/jewelery/collections",
-  },
-];
-
 function resolveSrc(source: any): string | undefined {
   if (!source) return undefined;
   if (typeof source === "string") return source;
-  if (typeof source === "object" && typeof source.uri === "string") return source.uri;
+  if (typeof source === "object" && typeof source.uri === "string")
+    return source.uri;
   return source as any;
 }
 
@@ -69,17 +32,17 @@ export function HeroCarousel({ items }: { items?: Product[] }) {
   const carouselHeight = Math.min(Math.max(windowWidth * 1.15, 380), 500);
 
   const withPhotos = (items ?? []).filter((p) => p.image);
-  const slides: HeroSlide[] = withPhotos.length
-    ? withPhotos.slice(0, 4).map((p) => ({
-        id: `p-${p.id}`,
-        image: p.image,
-        label: p.collection?.toUpperCase() || "FEATURED",
-        headline: p.name,
-        body: `${p.subtitle} · ${APP_CURRENCY}${p.price.toLocaleString("en-IN")}`,
-        ctaLabel: "Shop This Piece →",
-        ctaRoute: `/jewelery/product/${p.id}`,
-      }))
-    : BRAND_SLIDES;
+  const slides: HeroSlide[] =
+    withPhotos.length &&
+    withPhotos?.slice(0, 4)?.map((p) => ({
+      id: `p-${p.id}`,
+      image: p.image,
+      label: p.collection?.toUpperCase() || "FEATURED",
+      headline: p.name,
+      body: `${p.subtitle} · ${APP_CURRENCY}${p.price.toLocaleString("en-IN")}`,
+      ctaLabel: "Shop This Piece →",
+      ctaRoute: `/jewelery/product/${p.id}`,
+    }));
 
   return (
     <div
@@ -128,7 +91,9 @@ export function HeroCarousel({ items }: { items?: Product[] }) {
                   {item.label}
                 </span>
                 <span
-                  className={cn("line-clamp-3 text-[28px] leading-[34px] whitespace-pre-line")}
+                  className={cn(
+                    "line-clamp-3 text-[28px] leading-[34px] whitespace-pre-line",
+                  )}
                   style={{
                     color: "#F7F3EC",
                     fontFamily: "CormorantGaramond_300Light_Italic",
@@ -149,11 +114,17 @@ export function HeroCarousel({ items }: { items?: Product[] }) {
                   <Link
                     to={item.ctaRoute}
                     className="cursor-pointer self-start rounded-[1px] border px-5 py-3 transition-colors hover:bg-[rgba(184,146,74,0.18)] active:bg-[rgba(184,146,74,0.18)]"
-                    style={{ borderColor: colors.gold, backgroundColor: "transparent" }}
+                    style={{
+                      borderColor: colors.gold,
+                      backgroundColor: "transparent",
+                    }}
                   >
                     <span
                       className="text-xs tracking-[1px]"
-                      style={{ color: colors.gold, fontFamily: "DMSans_400Regular" }}
+                      style={{
+                        color: colors.gold,
+                        fontFamily: "DMSans_400Regular",
+                      }}
                     >
                       {item.ctaLabel}
                     </span>
@@ -192,9 +163,7 @@ export function HeroCarousel({ items }: { items?: Product[] }) {
             className="h-1.5 rounded-full"
             style={{
               backgroundColor:
-                i === activeIndex
-                  ? colors.gold
-                  : "rgba(247,243,236,0.45)",
+                i === activeIndex ? colors.gold : "rgba(247,243,236,0.45)",
               width: i === activeIndex ? 20 : 6,
             }}
           />
