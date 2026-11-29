@@ -67,7 +67,12 @@ export function CategoryManagementPanel() {
   });
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<AdminCategory | null>(null);
-  const [rowEdits, setRowEdits] = useState<Record<string, { priority?: string; sortOrder?: string; homePosition?: string }>>({});
+  const [rowEdits, setRowEdits] = useState<
+    Record<
+      string,
+      { priority?: string; sortOrder?: string; homePosition?: string }
+    >
+  >({});
   const categoriesQuery = useAdminCategories({ ...params, vertical });
   const allCategoriesQuery = useAdminCategories({
     page: 1,
@@ -178,8 +183,6 @@ export function CategoryManagementPanel() {
         </DialogContent>
       </Dialog>
 
-      <CategoryTree categories={allCategories} />
-
       <Card className="border-border bg-card">
         <CardContent className="px-0">
           {categoriesQuery.isLoading && (
@@ -192,14 +195,24 @@ export function CategoryManagementPanel() {
             <Table>
               <TableHeader>
                 <TableRow className="border-border hover:bg-transparent">
-                  <TableHead className="px-4 text-muted-foreground">Category</TableHead>
-                  <TableHead className="text-muted-foreground">Catalog</TableHead>
-                  <TableHead className="text-muted-foreground">Parent</TableHead>
+                  <TableHead className="px-4 text-muted-foreground">
+                    Category
+                  </TableHead>
+                  <TableHead className="text-muted-foreground">
+                    Catalog
+                  </TableHead>
+                  <TableHead className="text-muted-foreground">
+                    Parent
+                  </TableHead>
                   <TableHead className="text-muted-foreground">Sort</TableHead>
-                  <TableHead className="text-muted-foreground">Redirect</TableHead>
+                  <TableHead className="text-muted-foreground">
+                    Redirect
+                  </TableHead>
                   <TableHead className="text-muted-foreground">Home</TableHead>
                   <TableHead className="text-muted-foreground">Pos</TableHead>
-                  <TableHead className="text-muted-foreground">Status</TableHead>
+                  <TableHead className="text-muted-foreground">
+                    Status
+                  </TableHead>
                   <TableHead className="text-right text-muted-foreground">
                     Actions
                   </TableHead>
@@ -220,7 +233,10 @@ export function CategoryManagementPanel() {
                       </div>
                     </TableCell>
                     <TableCell>
-                      <Badge variant="outline" className="border-border text-xs text-muted-foreground">
+                      <Badge
+                        variant="outline"
+                        className="border-border text-xs text-muted-foreground"
+                      >
                         {verticalLabel(category.vertical)}
                       </Badge>
                     </TableCell>
@@ -242,17 +258,26 @@ export function CategoryManagementPanel() {
                           min="0"
                           max="999"
                           className="h-6 w-12 rounded border border-border bg-muted px-1 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
-                          value={rowEdits[category._id]?.priority ?? String(category.priority ?? 0)}
+                          value={
+                            rowEdits[category._id]?.priority ??
+                            String(category.priority ?? 0)
+                          }
                           onChange={(e) => {
                             setRowEdits((prev) => ({
                               ...prev,
-                              [category._id]: { ...prev[category._id], priority: e.target.value },
+                              [category._id]: {
+                                ...prev[category._id],
+                                priority: e.target.value,
+                              },
                             }));
                           }}
                           onBlur={(e) => {
                             const val = Number(e.target.value);
-                            const current = rowEdits[category._id]?.priority ?? String(category.priority ?? 0);
-                            if (Number.isNaN(val) || String(val) === current) return;
+                            const current =
+                              rowEdits[category._id]?.priority ??
+                              String(category.priority ?? 0);
+                            if (Number.isNaN(val) || String(val) === current)
+                              return;
                             setRowEdits((prev) => {
                               const next = { ...prev };
                               delete next[category._id];
@@ -264,26 +289,38 @@ export function CategoryManagementPanel() {
                             });
                           }}
                           onKeyDown={(e) => {
-                            if (e.key === "Enter") (e.target as HTMLInputElement).blur();
+                            if (e.key === "Enter")
+                              (e.target as HTMLInputElement).blur();
                           }}
                         />
-                        <span className="text-[10px] text-muted-foreground">/</span>
+                        <span className="text-[10px] text-muted-foreground">
+                          /
+                        </span>
                         <input
                           type="number"
                           min="0"
                           max="999"
                           className="h-6 w-12 rounded border border-border bg-muted px-1 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
-                          value={rowEdits[category._id]?.sortOrder ?? String(category.sortOrder ?? 0)}
+                          value={
+                            rowEdits[category._id]?.sortOrder ??
+                            String(category.sortOrder ?? 0)
+                          }
                           onChange={(e) => {
                             setRowEdits((prev) => ({
                               ...prev,
-                              [category._id]: { ...prev[category._id], sortOrder: e.target.value },
+                              [category._id]: {
+                                ...prev[category._id],
+                                sortOrder: e.target.value,
+                              },
                             }));
                           }}
                           onBlur={(e) => {
                             const val = Number(e.target.value);
-                            const current = rowEdits[category._id]?.sortOrder ?? String(category.sortOrder ?? 0);
-                            if (Number.isNaN(val) || String(val) === current) return;
+                            const current =
+                              rowEdits[category._id]?.sortOrder ??
+                              String(category.sortOrder ?? 0);
+                            if (Number.isNaN(val) || String(val) === current)
+                              return;
                             setRowEdits((prev) => {
                               const next = { ...prev };
                               delete next[category._id];
@@ -295,7 +332,8 @@ export function CategoryManagementPanel() {
                             });
                           }}
                           onKeyDown={(e) => {
-                            if (e.key === "Enter") (e.target as HTMLInputElement).blur();
+                            if (e.key === "Enter")
+                              (e.target as HTMLInputElement).blur();
                           }}
                         />
                       </div>
@@ -324,17 +362,26 @@ export function CategoryManagementPanel() {
                         min="0"
                         max="99"
                         className="h-7 w-14 rounded border border-border bg-muted px-1.5 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
-                        value={rowEdits[category._id]?.homePosition ?? String(category.homePosition ?? 0)}
+                        value={
+                          rowEdits[category._id]?.homePosition ??
+                          String(category.homePosition ?? 0)
+                        }
                         onChange={(e) => {
                           setRowEdits((prev) => ({
                             ...prev,
-                            [category._id]: { ...prev[category._id], homePosition: e.target.value },
+                            [category._id]: {
+                              ...prev[category._id],
+                              homePosition: e.target.value,
+                            },
                           }));
                         }}
                         onBlur={(e) => {
                           const val = Number(e.target.value);
-                          const current = rowEdits[category._id]?.homePosition ?? String(category.homePosition ?? 0);
-                          if (Number.isNaN(val) || String(val) === current) return;
+                          const current =
+                            rowEdits[category._id]?.homePosition ??
+                            String(category.homePosition ?? 0);
+                          if (Number.isNaN(val) || String(val) === current)
+                            return;
                           setRowEdits((prev) => {
                             const next = { ...prev };
                             delete next[category._id];
@@ -378,7 +425,8 @@ export function CategoryManagementPanel() {
                           onClick={async () => {
                             const ok = await confirm({
                               title: `Delete category ${category.title}?`,
-                              description: "Products in this category may be affected. This action cannot be undone.",
+                              description:
+                                "Products in this category may be affected. This action cannot be undone.",
                               confirmLabel: "Delete",
                             });
                             if (ok) deleteCategory.mutate(category._id);
@@ -401,6 +449,7 @@ export function CategoryManagementPanel() {
         totalPages={categoriesQuery.data?.totalPages || 1}
         onPage={(page) => setParam("page", page)}
       />
+      {/* <CategoryTree categories={allCategories} /> */}
     </div>
   );
 }
@@ -429,11 +478,15 @@ function CategoryForm({
   const [sortOrder, setSortOrder] = useState(String(category?.sortOrder ?? ""));
   const [isActive, setIsActive] = useState(category?.isActive ?? true);
   const [isFeatured, setIsFeatured] = useState(category?.isFeatured ?? false);
-  const [isVisibleOnHome, setIsVisibleOnHome] = useState(category?.isVisibleOnHome ?? true);
-  const [homePosition, setHomePosition] = useState(String(category?.homePosition ?? ""));
-  const [redirectType, setRedirectType] = useState<"none" | "product" | "external">(
-    category?.redirectType ?? "none",
+  const [isVisibleOnHome, setIsVisibleOnHome] = useState(
+    category?.isVisibleOnHome ?? true,
   );
+  const [homePosition, setHomePosition] = useState(
+    String(category?.homePosition ?? ""),
+  );
+  const [redirectType, setRedirectType] = useState<
+    "none" | "product" | "external"
+  >(category?.redirectType ?? "none");
   const [redirectId, setRedirectId] = useState(category?.redirectId || "");
   const [externalUrl, setExternalUrl] = useState(category?.externalUrl || "");
   const [seoTitle, setSeoTitle] = useState(category?.seo?.metaTitle || "");
@@ -536,7 +589,9 @@ function CategoryForm({
       <select
         value={redirectType}
         onChange={(event) => {
-          setRedirectType(event.target.value as "none" | "product" | "external");
+          setRedirectType(
+            event.target.value as "none" | "product" | "external",
+          );
           setRedirectId("");
         }}
         className={selectClass}
@@ -586,7 +641,9 @@ function CategoryForm({
             alt="Category preview"
             className="h-20 w-20 object-cover rounded-lg border border-border"
           />
-          <span className="text-xs text-muted-foreground truncate max-w-xs">{imageUrl}</span>
+          <span className="text-xs text-muted-foreground truncate max-w-xs">
+            {imageUrl}
+          </span>
         </div>
       )}
       <Input
@@ -615,17 +672,11 @@ function CategoryForm({
       />
       <div className="flex items-center justify-between rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground h-9">
         <span>Active Status</span>
-        <Switch
-          checked={isActive}
-          onCheckedChange={setIsActive}
-        />
+        <Switch checked={isActive} onCheckedChange={setIsActive} />
       </div>
       <div className="flex items-center justify-between rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground h-9">
         <span>Is Featured</span>
-        <Switch
-          checked={isFeatured}
-          onCheckedChange={setIsFeatured}
-        />
+        <Switch checked={isFeatured} onCheckedChange={setIsFeatured} />
       </div>
       <div className="flex items-center justify-between rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground h-9">
         <span>Show on Home</span>
@@ -642,7 +693,10 @@ function CategoryForm({
         className={inputClass}
       />
       <div className="flex gap-2 md:col-span-4 mt-2">
-        <Button type="submit" disabled={isPending || (!category && !image && !imageUrl.trim())}>
+        <Button
+          type="submit"
+          disabled={isPending || (!category && !image && !imageUrl.trim())}
+        >
           {isPending ? (
             <>
               <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -693,7 +747,9 @@ function CategoryTree({ categories }: { categories: AdminCategory[] }) {
       </CardHeader>
       <CardContent className="grid gap-3 md:grid-cols-2 xl:grid-cols-3 pt-4">
         {!roots.length && (
-          <div className="text-sm text-muted-foreground">No categories available.</div>
+          <div className="text-sm text-muted-foreground">
+            No categories available.
+          </div>
         )}
         {roots.map((category) => {
           const children = childrenByParent.get(category._id) || [];
@@ -704,7 +760,9 @@ function CategoryTree({ categories }: { categories: AdminCategory[] }) {
             >
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <span className="font-semibold text-foreground">{category.title}</span>
+                  <span className="font-semibold text-foreground">
+                    {category.title}
+                  </span>
                   {category.isVisibleOnHome && (
                     <span className="rounded bg-emerald-500/20 px-1.5 py-0.5 text-[10px] font-medium text-emerald-400">
                       Home #{category.homePosition || 0}
@@ -717,7 +775,8 @@ function CategoryTree({ categories }: { categories: AdminCategory[] }) {
                 />
               </div>
               <div className="text-xs text-muted-foreground">
-                {children.length} {children.length === 1 ? "subcategory" : "subcategories"}
+                {children.length}{" "}
+                {children.length === 1 ? "subcategory" : "subcategories"}
               </div>
               {children.length > 0 ? (
                 <div className="flex flex-wrap gap-1.5 pt-1">
@@ -731,7 +790,9 @@ function CategoryTree({ categories }: { categories: AdminCategory[] }) {
                   ))}
                 </div>
               ) : (
-                <div className="text-xs text-muted-foreground italic">No subcategories yet</div>
+                <div className="text-xs text-muted-foreground italic">
+                  No subcategories yet
+                </div>
               )}
             </div>
           );
