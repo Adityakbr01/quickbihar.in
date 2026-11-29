@@ -143,20 +143,26 @@ export default function FoodHomeScreen() {
                           borderColor: selected
                             ? colors.primary
                             : colors.border,
-                          backgroundColor: colors.cardMuted,
                         }}
                       >
-                        {cat.image ? (
+                        {cat.image && (
                           <img
                             src={cat.image}
                             alt={cat.title}
                             className="h-full w-full object-cover"
                             loading="lazy"
                           />
-                        ) : (
-                          <UtensilsCrossed size={22} color={colors.orange} />
                         )}
                       </div>
+                      <span
+                        className="w-full -mt-4 line-clamp-2 text-center text-[11px] font-black leading-tight"
+                        style={{
+                          color: selected ? colors.primary : colors.ink,
+                        }}
+                        title={cat.title}
+                      >
+                        {cat.title}
+                      </span>
                     </button>
                   );
                 })}
