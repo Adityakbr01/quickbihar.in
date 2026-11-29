@@ -18,7 +18,13 @@ interface CarouselSlideProps {
   vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
 }
 
-const CarouselSlide = ({ item, index, desktop, width, vertical }: CarouselSlideProps) => {
+const CarouselSlide = ({
+  item,
+  index,
+  desktop,
+  width,
+  vertical,
+}: CarouselSlideProps) => {
   // Slide 0 is the LCP candidate: eager + high priority. The rest stay out
   // of the critical path (lazy + low priority + async decode).
   const isFirst = (index ?? 1) === 0;
@@ -108,7 +114,9 @@ const CarouselSlide = ({ item, index, desktop, width, vertical }: CarouselSlideP
         title={item.title || fallbackTitle}
         className={cn(
           "h-full w-full cursor-pointer overflow-hidden transition-opacity",
-          desktop ? "rounded-[22px] bg-[#101012]" : "rounded-2xl bg-transparent",
+          desktop
+            ? "rounded-[22px] bg-[#101012]"
+            : "rounded-2xl bg-transparent",
         )}
         style={{ opacity: pressed ? 0.85 : 1 }}
       >
@@ -117,7 +125,11 @@ const CarouselSlide = ({ item, index, desktop, width, vertical }: CarouselSlideP
           alt={item.title || fallbackAlt}
           title={item.title || fallbackTitle}
           className="h-full w-full"
-          style={{ objectFit: desktop ? "contain" : "cover", borderRadius: desktop ? 22 : 16 }}
+          style={{
+            objectFit: "contain",
+            objectPosition: "center",
+            borderRadius: desktop ? 22 : 16,
+          }}
           loading={isFirst ? "eager" : "lazy"}
           decoding="async"
           fetchPriority={isFirst ? "high" : "low"}

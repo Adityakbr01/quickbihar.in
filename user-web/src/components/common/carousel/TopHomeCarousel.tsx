@@ -4,8 +4,8 @@ import Carousel from "@/src/components/common/EmblaCarousel";
 
 import { useBanners } from "@/src/features/common/banner/hooks/useBanners";
 import { Banner } from "@/src/features/common/banner/types/banner.types";
-import DashIndicator from "./carousel/DashIndicator";
-import CarouselSlide from "./carousel/CarouselSlide";
+import DashIndicator from "@/src/components/common/carousel/DashIndicator";
+import CarouselSlide from "@/src/components/common/carousel/CarouselSlide";
 import { useTheme } from "@/src/theme/Provider/ThemeProvider";
 
 const MAX_WIDTH = 800;

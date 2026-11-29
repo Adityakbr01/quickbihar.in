@@ -3,7 +3,6 @@ export { default, default as HomeScreen, default as JeweleryHomeScreen } from ".
 // Components
 export { Header } from "./components/Header";
 export { AnnouncementBar } from "./components/AnnouncementBar";
-export { HeroCarousel } from "./components/HeroCarousel";
 export { SectionHeader } from "./components/SectionHeader";
 export { CollectionCard } from "./components/CollectionCard";
 export { Spinner } from "./components/Spinner";

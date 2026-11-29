@@ -3,7 +3,7 @@ import React, { useEffect } from "react";
 
 import { Header } from "../components/Header";
 import { AnnouncementBar } from "../components/AnnouncementBar";
-import { HeroCarousel } from "../components/HeroCarousel";
+import TopHomeCarousel from "@/src/components/common/carousel/TopHomeCarousel";
 import { BrandPillars } from "../sections/BrandPillars";
 import { FeaturedCollections } from "../sections/FeaturedCollections";
 import { NewArrivals } from "../sections/NewArrivals";
@@ -14,13 +14,11 @@ import { FestiveCampaign } from "../sections/FestiveCampaign";
 import { GiftingSection } from "../sections/GiftingSection";
 import { FaqSection } from "../sections/FaqSection";
 import { NewsletterSection } from "../sections/NewsletterSection";
-import { useJeweleryBestsellers } from "@/src/features/Jewelery/hooks/useJeweleryCatalog";
 import { useColors } from "@/src/features/Jewelery/hooks/useColors";
 
 export default function JeweleryHomeScreen() {
   const colors = useColors();
   const queryClient = useQueryClient();
-  const { data: heroItems } = useJeweleryBestsellers(4);
 
   useEffect(() => {
     queryClient.invalidateQueries({ queryKey: ["jewelery-categories"] });
@@ -39,7 +37,7 @@ export default function JeweleryHomeScreen() {
       <Header />
       <div className="flex-1 pb-8 md:pb-16">
         <AnnouncementBar />
-        <HeroCarousel items={heroItems} />
+        <TopHomeCarousel vertical="JEWELERY" />
         <BrandPillars />
         <FeaturedCollections />
         <NewArrivals />

@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import * as Haptics from "@/lib/haptics";
 import { BREAKPOINTS, DESKTOP, useWindowWidth } from "@/src/utils/responsive";
 import { cn } from "@/src/lib/utils";
-import TopHomeCarousel from "@/src/features/clothing/home/components/TopHomeCarousel";
+import TopHomeCarousel from "@/src/components/common/carousel/TopHomeCarousel";
 import DesktopFooter from "@/src/features/clothing/home/components/DesktopFooter";
 import { TextInput } from "@/src/theme/components/TextInput";
 import { useFoodColors } from "../hooks/useFoodColors";

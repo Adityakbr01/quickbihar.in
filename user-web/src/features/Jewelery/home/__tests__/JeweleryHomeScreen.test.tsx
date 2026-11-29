@@ -13,7 +13,7 @@ import { FestiveCampaign } from "../sections/FestiveCampaign";
 import { GiftingSection } from "../sections/GiftingSection";
 import axiosInstance from "@/src/api/axiosInstance";
 
-// Mock Embla carousel for JSDOM
+// Mock Embla carousel for JSDOM (used by TopHomeCarousel internally)
 vi.mock("@/src/components/common/EmblaCarousel", () => ({
   default: ({ data, renderItem }: any) => (
     <div data-testid="embla-carousel">
@@ -32,6 +32,11 @@ vi.mock("@/lib/haptics", () => ({
   impactAsync: vi.fn(),
   NotificationFeedbackType: { Success: "success", Error: "error", Warning: "warning" },
   ImpactFeedbackStyle: { Light: "light", Medium: "medium", Heavy: "heavy" },
+}));
+
+// Mock banners hook (TopHomeCarousel fetches banners)
+vi.mock("@/src/features/common/banner/hooks/useBanners", () => ({
+  useBanners: vi.fn().mockReturnValue({ data: [], isLoading: false }),
 }));
 
 // Mock catalog hooks

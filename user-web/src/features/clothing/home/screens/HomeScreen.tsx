@@ -3,7 +3,7 @@ import { cn } from "@/src/lib/utils";
 import { BREAKPOINTS, useWindowWidth } from "@/src/utils/responsive";
 import { Suspense, lazy, useCallback, useState } from "react";
 import HomeHeader from "../components/HomeHeader";
-import TopHomeCarousel from "../components/TopHomeCarousel";
+import TopHomeCarousel from "@/src/components/common/carousel/TopHomeCarousel";
 import { useMoreDealsLogic } from "../sections/useMoreDealsLogic";
 
 // Below-fold sections — lazy so the entry chunk stays lean (first paint is
