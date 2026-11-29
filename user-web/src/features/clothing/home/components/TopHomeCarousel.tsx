@@ -107,6 +107,7 @@ const TopHomeCarousel = ({
               index={index}
               desktop={isDesktop}
               width={carouselWidth}
+              vertical={vertical}
             />
           )}
         />

@@ -32,9 +32,7 @@ export function HeroCarousel({ items }: { items?: Product[] }) {
   const carouselHeight = Math.min(Math.max(windowWidth * 1.15, 380), 500);
 
   const withPhotos = (items ?? []).filter((p) => p.image);
-  const slides: HeroSlide[] =
-    withPhotos.length &&
-    withPhotos?.slice(0, 4)?.map((p) => ({
+  const slides: HeroSlide[] = withPhotos.slice(0, 4).map((p) => ({
       id: `p-${p.id}`,
       image: p.image,
       label: p.collection?.toUpperCase() || "FEATURED",

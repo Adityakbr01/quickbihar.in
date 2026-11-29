@@ -21,6 +21,7 @@ export default function FoodSearchScreen({
   const { search: urlSearch } = useLocation();
   const searchParams = new URLSearchParams(urlSearch);
 
+  const categoryId = searchParams.get("categoryId") || "";
   const [query, setQuery] = useState(searchParams.get("q") || "");
   const [selectedDietaryType, setSelectedDietaryType] = useState<DietaryType | "" | null>(null);
   const dietaryType: DietaryType | "" =
@@ -56,13 +57,14 @@ export default function FoodSearchScreen({
   const productParams: FoodProductQueryParams = useMemo(
     () => ({
       search: query.trim() || undefined,
+      categoryId: categoryId || undefined,
       dietaryType: dietaryType || undefined,
       spiceLevel: spiceLevel || undefined,
       maxPrepTimeMinutes: maxPrep30 ? 30 : undefined,
       sortBy,
       limit: 24,
     }),
-    [query, dietaryType, spiceLevel, maxPrep30, sortBy],
+    [query, categoryId, dietaryType, spiceLevel, maxPrep30, sortBy],
   );
 
   const productsQuery = useFoodProducts(productParams);

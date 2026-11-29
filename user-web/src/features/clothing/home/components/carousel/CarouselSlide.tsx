@@ -15,12 +15,14 @@ interface CarouselSlideProps {
   desktop?: boolean;
   /** Rendered carousel width in px (drives the ImageKit w- bucket). */
   width?: number;
+  vertical?: "CLOTHING" | "JEWELERY" | "FOOD";
 }
 
-const CarouselSlide = ({ item, index, desktop, width }: CarouselSlideProps) => {
+const CarouselSlide = ({ item, index, desktop, width, vertical }: CarouselSlideProps) => {
   // Slide 0 is the LCP candidate: eager + high priority. The rest stay out
   // of the critical path (lazy + low priority + async decode).
   const isFirst = (index ?? 1) === 0;
+  const isFood = vertical === "FOOD";
   // ImageKit resizing + auto-format (WebP/AVIF): phones fetch a 768px
   // variant instead of the full creative. No backend change needed.
   const src = ikUrl(item.image, {
@@ -39,24 +41,40 @@ const CarouselSlide = ({ item, index, desktop, width }: CarouselSlideProps) => {
     // Real-world redirection logic
     switch (item.redirectType) {
       case "category":
-        goTo(navigate, {
-          pathname: "/(tabs)/clothing/search" as any,
-          params: {
-            categoryId: item.redirectId || "",
-            categoryName: item.title || "",
-          },
-        });
+        if (isFood) {
+          goTo(navigate, {
+            pathname: "/food/search",
+            params: item.redirectId
+              ? { categoryId: item.redirectId }
+              : { q: item.title || "" },
+          });
+        } else {
+          goTo(navigate, {
+            pathname: "/(tabs)/clothing/search" as any,
+            params: {
+              categoryId: item.redirectId || "",
+              categoryName: item.title || "",
+            },
+          });
+        }
         break;
       case "collection":
-        goTo(navigate, {
-          pathname: "/(tabs)/clothing/search" as any,
-          params: { query: item.title || "" },
-        });
+        if (isFood) {
+          goTo(navigate, {
+            pathname: "/food/search",
+            params: { q: item.title || "" },
+          });
+        } else {
+          goTo(navigate, {
+            pathname: "/(tabs)/clothing/search" as any,
+            params: { query: item.title || "" },
+          });
+        }
         break;
       case "product":
         if (item.redirectId) {
           goTo(navigate, {
-            pathname: "/product/[id]" as any,
+            pathname: (isFood ? "/food/dish/[id]" : "/product/[id]") as any,
             params: { id: item.redirectId },
           });
         }
@@ -71,6 +89,13 @@ const CarouselSlide = ({ item, index, desktop, width }: CarouselSlideProps) => {
     }
   };
 
+  const fallbackAlt = isFood
+    ? "QuickBihar Food Offer Banner"
+    : "QuickBihar Fashion Sale Banner";
+  const fallbackTitle = isFood
+    ? "QuickBihar Fresh Food Deals"
+    : "QuickBihar Online Fashion Deals";
+
   return (
     <div className="flex flex-1 items-center justify-center">
       <button
@@ -79,18 +104,18 @@ const CarouselSlide = ({ item, index, desktop, width }: CarouselSlideProps) => {
         onMouseDown={() => setPressed(true)}
         onMouseUp={() => setPressed(false)}
         onMouseLeave={() => setPressed(false)}
-        aria-label={item.title || "QuickBihar Fashion Sale Banner"}
-        title={item.title || "QuickBihar Online Fashion Offer"}
+        aria-label={item.title || fallbackAlt}
+        title={item.title || fallbackTitle}
         className={cn(
-          "h-full w-full overflow-hidden transition-opacity",
+          "h-full w-full cursor-pointer overflow-hidden transition-opacity",
           desktop ? "rounded-[22px] bg-[#101012]" : "rounded-2xl bg-transparent",
         )}
         style={{ opacity: pressed ? 0.85 : 1 }}
       >
         <img
           src={src}
-          alt={item.title || "QuickBihar Fashion Sale Banner"}
-          title={item.title || "QuickBihar Online Fashion Deals"}
+          alt={item.title || fallbackAlt}
+          title={item.title || fallbackTitle}
           className="h-full w-full"
           style={{ objectFit: desktop ? "contain" : "cover", borderRadius: desktop ? 22 : 16 }}
           loading={isFirst ? "eager" : "lazy"}
