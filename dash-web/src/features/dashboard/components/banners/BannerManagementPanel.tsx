@@ -280,8 +280,25 @@ function BannerForm({
   const [image, setImage] = useState<File | undefined>();
   const [searchEntity, setSearchEntity] = useState("");
 
-  const categoriesQuery = useAdminCategories({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc", vertical: activeVertical });
-  const productsQuery = useAdminProducts({ page: 1, limit: 200, sortBy: "title", sortOrder: "asc", vertical: activeVertical });
+  // Form Catalog Vertical drives the product/category pickers below so that
+  // choosing FOOD only lists food products, CLOTHING only clothing, etc.
+  // GLOBAL maps to "ALL" so every product/category is available for a global banner.
+  const queryVertical = vertical === "GLOBAL" ? ("ALL" as const) : vertical;
+
+  const categoriesQuery = useAdminCategories({
+    page: 1,
+    limit: 200,
+    sortBy: "title",
+    sortOrder: "asc",
+    vertical: queryVertical,
+  });
+  const productsQuery = useAdminProducts({
+    page: 1,
+    limit: 200,
+    sortBy: "title",
+    sortOrder: "asc",
+    vertical: queryVertical,
+  });
 
   const categories = categoriesQuery.data?.data ?? [];
   const products = productsQuery.data?.data ?? [];

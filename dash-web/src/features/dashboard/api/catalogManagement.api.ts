@@ -430,7 +430,7 @@ export interface AdminCategory {
   isVisibleOnHome?: boolean;
   homePosition?: number;
   vertical?: ScopedVertical;
-  redirectType?: "none" | "category" | "product" | "collection" | "external";
+  redirectType?: "none" | "product" | "external";
   redirectId?: string;
   externalUrl?: string;
   seo?: {
@@ -452,7 +452,7 @@ export interface CategoryPayload {
   isVisibleOnHome?: boolean;
   homePosition?: number;
   vertical?: ScopedVertical;
-  redirectType?: "none" | "category" | "product" | "collection" | "external";
+  redirectType?: "none" | "product" | "external";
   redirectId?: string;
   externalUrl?: string;
   image?: string;

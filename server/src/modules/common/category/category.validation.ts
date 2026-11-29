@@ -17,7 +17,7 @@ export const createCategorySchema = z.object({
     parentModel: z.enum(["Category", "SubCategory"]).optional(),
     vertical: z.enum(["CLOTHING", "JEWELERY", "FOOD", "GLOBAL"]).optional().default("CLOTHING"),
     redirectType: z
-        .enum(["none", "category", "product", "collection", "external"])
+        .enum(["none", "product", "external"])
         .optional()
         .default("none"),
     redirectId: z.string().optional(),

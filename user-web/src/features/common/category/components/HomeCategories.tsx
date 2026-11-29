@@ -35,13 +35,6 @@ const HomeCategories = ({ rootSlug = "clothing" }: { rootSlug?: string }) => {
       window.open(item.externalUrl, "_blank");
       return;
     }
-    if (item.redirectType === "category" && item.redirectId) {
-      goTo(navigate, {
-        pathname: isFood ? "/food/search" : ("/(tabs)/clothing/search" as any),
-        params: { categoryId: item.redirectId, categoryName: item.title },
-      });
-      return;
-    }
     if (item.redirectType === "product" && item.redirectId) {
       goTo(navigate, {
         pathname: isFood ? ("/food/dish/[id]" as any) : ("/product/[id]" as any),
@@ -49,14 +42,7 @@ const HomeCategories = ({ rootSlug = "clothing" }: { rootSlug?: string }) => {
       });
       return;
     }
-    if (item.redirectType === "collection") {
-      goTo(navigate, {
-        pathname: isFood ? "/food/search" : ("/(tabs)/clothing/search" as any),
-        params: { query: item.title || "", categoryName: item.title },
-      });
-      return;
-    }
-    // Default: search by category title.
+    // Default: search by category title (all products of that category).
     goTo(navigate, {
       pathname: isFood ? "/food/search" : ("/(tabs)/clothing/search" as any),
       params: {

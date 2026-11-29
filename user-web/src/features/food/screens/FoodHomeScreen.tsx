@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import { ArrowRight, CircleX, Search, UtensilsCrossed } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import * as Haptics from "@/lib/haptics";
+import { goTo } from "@/src/utils/navigation";
 import { BREAKPOINTS, DESKTOP, useWindowWidth } from "@/src/utils/responsive";
 import { cn } from "@/src/lib/utils";
 import TopHomeCarousel from "@/src/components/common/carousel/TopHomeCarousel";
@@ -133,7 +134,27 @@ export default function FoodHomeScreen() {
                         Haptics.impactAsync(
                           Haptics.ImpactFeedbackStyle.Light,
                         ).catch(() => {});
-                        setSelectedCategory(selected ? "" : cat.title);
+                        // Honor admin-configured redirect when set
+                        if (cat.redirectType === "external" && cat.externalUrl) {
+                          window.open(cat.externalUrl, "_blank");
+                          return;
+                        }
+                        if (cat.redirectType === "product" && cat.redirectId) {
+                          goTo(navigate, {
+                            pathname: "/food/dish/[id]" as any,
+                            params: { id: cat.redirectId },
+                          });
+                          return;
+                        }
+                        // Default: navigate to category search page showing all products of this category
+                        goTo(navigate, {
+                          pathname: "/food/search",
+                          params: {
+                            category: cat.title,
+                            categoryName: cat.title,
+                            categoryId: cat._id,
+                          },
+                        });
                       }}
                       className="flex w-[74px] shrink-0 cursor-pointer flex-col items-center gap-1.5"
                     >

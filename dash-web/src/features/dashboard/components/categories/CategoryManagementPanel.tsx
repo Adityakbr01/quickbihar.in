@@ -33,6 +33,7 @@ import {
 } from "../../store/verticalStore";
 import {
   useAdminCategories,
+  useAdminProducts,
   useCreateCategory,
   useUpdateCategory,
   useDeleteCategory,
@@ -66,6 +67,7 @@ export function CategoryManagementPanel() {
   });
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editing, setEditing] = useState<AdminCategory | null>(null);
+  const [rowEdits, setRowEdits] = useState<Record<string, { priority?: string; sortOrder?: string; homePosition?: string }>>({});
   const categoriesQuery = useAdminCategories({ ...params, vertical });
   const allCategoriesQuery = useAdminCategories({
     page: 1,
@@ -240,10 +242,22 @@ export function CategoryManagementPanel() {
                           min="0"
                           max="999"
                           className="h-6 w-12 rounded border border-border bg-muted px-1 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
-                          defaultValue={category.priority ?? 0}
+                          value={rowEdits[category._id]?.priority ?? String(category.priority ?? 0)}
+                          onChange={(e) => {
+                            setRowEdits((prev) => ({
+                              ...prev,
+                              [category._id]: { ...prev[category._id], priority: e.target.value },
+                            }));
+                          }}
                           onBlur={(e) => {
                             const val = Number(e.target.value);
-                            if (Number.isNaN(val) || val === (category.priority ?? 0)) return;
+                            const current = rowEdits[category._id]?.priority ?? String(category.priority ?? 0);
+                            if (Number.isNaN(val) || String(val) === current) return;
+                            setRowEdits((prev) => {
+                              const next = { ...prev };
+                              delete next[category._id];
+                              return next;
+                            });
                             updateCategory.mutate({
                               categoryId: category._id,
                               payload: { priority: val },
@@ -259,10 +273,22 @@ export function CategoryManagementPanel() {
                           min="0"
                           max="999"
                           className="h-6 w-12 rounded border border-border bg-muted px-1 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
-                          defaultValue={category.sortOrder ?? 0}
+                          value={rowEdits[category._id]?.sortOrder ?? String(category.sortOrder ?? 0)}
+                          onChange={(e) => {
+                            setRowEdits((prev) => ({
+                              ...prev,
+                              [category._id]: { ...prev[category._id], sortOrder: e.target.value },
+                            }));
+                          }}
                           onBlur={(e) => {
                             const val = Number(e.target.value);
-                            if (Number.isNaN(val) || val === (category.sortOrder ?? 0)) return;
+                            const current = rowEdits[category._id]?.sortOrder ?? String(category.sortOrder ?? 0);
+                            if (Number.isNaN(val) || String(val) === current) return;
+                            setRowEdits((prev) => {
+                              const next = { ...prev };
+                              delete next[category._id];
+                              return next;
+                            });
                             updateCategory.mutate({
                               categoryId: category._id,
                               payload: { sortOrder: val },
@@ -298,15 +324,26 @@ export function CategoryManagementPanel() {
                         min="0"
                         max="99"
                         className="h-7 w-14 rounded border border-border bg-muted px-1.5 text-center text-xs text-foreground focus:border-emerald-500 focus:outline-none"
-                        defaultValue={category.homePosition ?? 0}
+                        value={rowEdits[category._id]?.homePosition ?? String(category.homePosition ?? 0)}
+                        onChange={(e) => {
+                          setRowEdits((prev) => ({
+                            ...prev,
+                            [category._id]: { ...prev[category._id], homePosition: e.target.value },
+                          }));
+                        }}
                         onBlur={(e) => {
                           const val = Number(e.target.value);
-                          if (val !== (category.homePosition ?? 0)) {
-                            updateCategory.mutate({
-                              categoryId: category._id,
-                              payload: { homePosition: val },
-                            });
-                          }
+                          const current = rowEdits[category._id]?.homePosition ?? String(category.homePosition ?? 0);
+                          if (Number.isNaN(val) || String(val) === current) return;
+                          setRowEdits((prev) => {
+                            const next = { ...prev };
+                            delete next[category._id];
+                            return next;
+                          });
+                          updateCategory.mutate({
+                            categoryId: category._id,
+                            payload: { homePosition: val },
+                          });
                         }}
                         onKeyDown={(e) => {
                           if (e.key === "Enter") {
@@ -390,12 +427,11 @@ function CategoryForm({
   const [parentId, setParentId] = useState(parentIdValue(category?.parentId));
   const [priority, setPriority] = useState(String(category?.priority ?? ""));
   const [sortOrder, setSortOrder] = useState(String(category?.sortOrder ?? ""));
-  const [banner, setBanner] = useState(category?.banner || "");
   const [isActive, setIsActive] = useState(category?.isActive ?? true);
   const [isFeatured, setIsFeatured] = useState(category?.isFeatured ?? false);
   const [isVisibleOnHome, setIsVisibleOnHome] = useState(category?.isVisibleOnHome ?? true);
   const [homePosition, setHomePosition] = useState(String(category?.homePosition ?? ""));
-  const [redirectType, setRedirectType] = useState<"none" | "category" | "product" | "collection" | "external">(
+  const [redirectType, setRedirectType] = useState<"none" | "product" | "external">(
     category?.redirectType ?? "none",
   );
   const [redirectId, setRedirectId] = useState(category?.redirectId || "");
@@ -410,6 +446,17 @@ function CategoryForm({
   const [imageUrl, setImageUrl] = useState(category?.image || "");
   const [image, setImage] = useState<File | undefined>();
 
+  // Product picker filtered by the form's Catalog Vertical (GLOBAL -> ALL).
+  const queryVertical = vertical === "GLOBAL" ? ("ALL" as const) : vertical;
+  const productsQuery = useAdminProducts({
+    page: 1,
+    limit: 200,
+    sortBy: "title",
+    sortOrder: "asc",
+    vertical: queryVertical,
+  });
+  const products = productsQuery.data?.data ?? [];
+
   const submit = (event: FormEvent) => {
     event.preventDefault();
     onSubmit(
@@ -420,7 +467,6 @@ function CategoryForm({
         priority: numericOrUndefined(priority),
         sortOrder: numericOrUndefined(sortOrder),
         image: optionalValue(imageUrl),
-        banner: optionalValue(banner),
         isActive,
         isFeatured,
         isVisibleOnHome,
@@ -489,47 +535,60 @@ function CategoryForm({
       />
       <select
         value={redirectType}
-        onChange={(event) => setRedirectType(event.target.value as "none" | "category" | "product" | "collection" | "external")}
+        onChange={(event) => {
+          setRedirectType(event.target.value as "none" | "product" | "external");
+          setRedirectId("");
+        }}
         className={selectClass}
         aria-label="Category redirect type"
       >
-        <option value="none">No redirect</option>
-        <option value="category">Category</option>
+        <option value="none">No redirect (search page)</option>
         <option value="product">Product</option>
-        <option value="collection">Collection</option>
         <option value="external">External URL</option>
       </select>
-      <Input
-        value={redirectId}
-        onChange={(event) => setRedirectId(event.target.value)}
-        placeholder="Redirect ID (category/product/collection)"
-        className={inputClass}
-      />
-      <Input
-        value={externalUrl}
-        onChange={(event) => setExternalUrl(event.target.value)}
-        placeholder="External URL (https://...)"
-        type="url"
-        className={inputClass}
-      />
-      <Input
-        value={imageUrl}
-        onChange={(event) => setImageUrl(event.target.value)}
-        placeholder="Category Image URL (or upload file)"
-        className={inputClass}
-      />
+      {redirectType === "product" ? (
+        <select
+          value={redirectId}
+          onChange={(event) => setRedirectId(event.target.value)}
+          className={selectClass}
+          aria-label="Redirect product"
+        >
+          <option value="">Select a product</option>
+          {products.map((item) => (
+            <option key={item._id} value={item._id}>
+              {item.title}
+            </option>
+          ))}
+        </select>
+      ) : redirectType === "external" ? (
+        <Input
+          value={externalUrl}
+          onChange={(event) => setExternalUrl(event.target.value)}
+          placeholder="External URL (https://...)"
+          type="url"
+          className={inputClass}
+        />
+      ) : null}
       <Input
         type="file"
         accept="image/*"
-        onChange={(event) => setImage(event.target.files?.[0])}
+        onChange={(event) => {
+          const file = event.target.files?.[0];
+          setImage(file);
+          if (file) setImageUrl(URL.createObjectURL(file));
+        }}
         className={inputClass}
       />
-      <Input
-        value={banner}
-        onChange={(event) => setBanner(event.target.value)}
-        placeholder="Category Banner URL"
-        className={inputClass}
-      />
+      {imageUrl && (
+        <div className="flex items-center gap-2">
+          <img
+            src={imageUrl}
+            alt="Category preview"
+            className="h-20 w-20 object-cover rounded-lg border border-border"
+          />
+          <span className="text-xs text-muted-foreground truncate max-w-xs">{imageUrl}</span>
+        </div>
+      )}
       <Input
         value={seoTitle}
         onChange={(event) => setSeoTitle(event.target.value)}

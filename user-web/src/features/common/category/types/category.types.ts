@@ -12,7 +12,7 @@ export interface Category {
     homePosition?: number;
     parentId?: string;
     vertical?: "CLOTHING" | "JEWELERY" | "GLOBAL" | string;
-    redirectType?: "none" | "category" | "product" | "collection" | "external";
+    redirectType?: "none" | "product" | "external";
     redirectId?: string;
     externalUrl?: string;
     createdAt: string;

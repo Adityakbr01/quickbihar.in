@@ -50,7 +50,10 @@ function normalizeLoopProgress(value: number, count: number): number {
 }
 
 function prefersReducedMotion(): boolean {
-  if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
+  if (
+    typeof window === "undefined" ||
+    typeof window.matchMedia !== "function"
+  ) {
     return false;
   }
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -404,7 +407,9 @@ function CarouselInner<T = any>(
       return items.map((item, idx) => ({
         item,
         realIdx: idx,
-        renderKey: String((item as any)?.id ?? (item as any)?._id ?? (item as any)?.key ?? idx),
+        renderKey: String(
+          (item as any)?.id ?? (item as any)?._id ?? (item as any)?.key ?? idx,
+        ),
       }));
     }
     return [
@@ -416,7 +421,9 @@ function CarouselInner<T = any>(
       ...items.map((item, idx) => ({
         item,
         realIdx: idx,
-        renderKey: String((item as any)?.id ?? (item as any)?._id ?? (item as any)?.key ?? idx),
+        renderKey: String(
+          (item as any)?.id ?? (item as any)?._id ?? (item as any)?.key ?? idx,
+        ),
       })),
       {
         item: items[0],
@@ -618,7 +625,9 @@ function CarouselInner<T = any>(
       aria-roledescription="carousel"
       aria-label={ariaLabel}
       tabIndex={canSlide ? 0 : undefined}
-      className={className ? `group outline-none ${className}` : "group outline-none"}
+      className={
+        className ? `group outline-none ${className}` : "group outline-none"
+      }
       style={viewportStyle}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}

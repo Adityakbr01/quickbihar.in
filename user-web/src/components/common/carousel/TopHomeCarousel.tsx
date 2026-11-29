@@ -84,7 +84,6 @@ const TopHomeCarousel = ({
         <Carousel<Banner>
           ref={carouselRef}
           width={carouselWidth}
-          height={carouselHeight}
           data={banners}
           autoPlay
           loop
@@ -92,12 +91,10 @@ const TopHomeCarousel = ({
           showArrows={isDesktop}
           ariaLabel={`${vertical.toLowerCase()} promotional banners`}
           style={
-            isDesktop
-              ? {
-                  borderRadius: 22,
-                  boxShadow: "0 12px 28px rgba(0,0,0,0.16)",
-                }
-              : { borderRadius: 16 }
+            isDesktop && {
+              borderRadius: 22,
+              boxShadow: "0 12px 28px rgba(0,0,0,0.16)",
+            }
           }
           onProgressChange={(_, absoluteProgress) => {
             setProgress(absoluteProgress);

@@ -82,6 +82,9 @@ export interface FoodCategory {
   slug: string;
   image?: string;
   vertical?: string;
+  redirectType?: "none" | "product" | "external";
+  redirectId?: string;
+  externalUrl?: string;
 }
 
 export function extractDishImages(raw: any): string[] {

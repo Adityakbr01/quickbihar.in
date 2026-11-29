@@ -72,7 +72,7 @@ const categorySchema = new Schema<ICategory>(
         },
         redirectType: {
             type: String,
-            enum: ["none", "category", "product", "collection", "external"],
+            enum: ["none", "product", "external"],
             default: "none",
         },
         redirectId: {
