@@ -83,8 +83,15 @@ function reuseOrFail(filePath, label, apiSucceeded = false) {
         return true;
       }
     } catch {
-      // fall through to fatal
+      // fall through
     }
+  }
+  if (apiSucceeded) {
+    writeFileSync(filePath, "{}\n", "utf-8");
+    console.warn(
+      `[manifest] WARN: 0 ${label} fetched from API and no usable ${path.basename(filePath)} — writing empty catalog and continuing.`
+    );
+    return true;
   }
   console.error(
     `[manifest] ERROR: 0 ${label} from API and no usable ${path.basename(filePath)} — refusing to wipe prerendered pages.`
