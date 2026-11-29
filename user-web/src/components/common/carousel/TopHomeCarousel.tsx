@@ -1,6 +1,8 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { useWindowWidth, BREAKPOINTS, DESKTOP } from "@/src/utils/responsive";
-import Carousel from "@/src/components/common/EmblaCarousel";
+import Carousel, {
+  type CarouselHandle,
+} from "@/components/common/carousel/Carousel";
 
 import { useBanners } from "@/src/features/common/banner/hooks/useBanners";
 import { Banner } from "@/src/features/common/banner/types/banner.types";
@@ -20,6 +22,7 @@ const TopHomeCarousel = ({
   const windowWidth = useWindowWidth();
   const theme = useTheme() as any;
   const [progress, setProgress] = useState(0);
+  const carouselRef = useRef<CarouselHandle>(null);
 
   const { data: banners, isLoading } = useBanners(placement, vertical);
 
@@ -29,9 +32,16 @@ const TopHomeCarousel = ({
   // Mobile math: 16px side inset so the banner never touches the screen
   // edge (rounded corners stay visible) and rotation/foldables update live.
   // Desktop keeps the wide cinematic banner inside the centered column.
-  const maxW = isDesktop ? DESKTOP.maxWidth - DESKTOP.gutter * 2 : isTablet ? 720 : MAX_WIDTH;
+  const maxW = isDesktop
+    ? DESKTOP.maxWidth - DESKTOP.gutter * 2
+    : isTablet
+      ? 720
+      : MAX_WIDTH;
   const sideInset = isDesktop || isTablet ? 0 : 16;
-  const carouselWidth = isDesktop || isTablet ? Math.min(windowWidth - (isDesktop ? DESKTOP.gutter * 2 : 32), maxW) : Math.min(windowWidth - sideInset * 2, MAX_WIDTH);
+  const carouselWidth =
+    isDesktop || isTablet
+      ? Math.min(windowWidth - (isDesktop ? DESKTOP.gutter * 2 : 32), maxW)
+      : Math.min(windowWidth - sideInset * 2, MAX_WIDTH);
   const isSmallScreen = windowWidth < 600;
   // On small screens, keep 180 height. On larger, use a ~2:1 aspect ratio
   const carouselHeight = isDesktop
@@ -70,36 +80,27 @@ const TopHomeCarousel = ({
       className="w-full items-center self-center"
       style={{ paddingLeft: sideInset, paddingRight: sideInset }}
     >
-      <div
-        className="overflow-hidden"
-        style={
-          isDesktop
-            ? {
-                width: carouselWidth,
-                borderRadius: 22,
-                boxShadow: "0 12px 28px rgba(0,0,0,0.16)",
-              }
-            : { width: carouselWidth }
-        }
-      >
+      <div style={{ width: carouselWidth }}>
         <Carousel<Banner>
+          ref={carouselRef}
           width={carouselWidth}
           height={carouselHeight}
           data={banners}
           autoPlay
           loop
           autoPlayInterval={3500}
-          mode="parallax"
-          modeConfig={{
-            parallaxScrollingScale: isSmallScreen ? 0.94 : 0.98,
-            parallaxScrollingOffset: isSmallScreen ? 25 : 10,
-          }}
+          showArrows={isDesktop}
+          ariaLabel={`${vertical.toLowerCase()} promotional banners`}
+          style={
+            isDesktop
+              ? {
+                  borderRadius: 22,
+                  boxShadow: "0 12px 28px rgba(0,0,0,0.16)",
+                }
+              : { borderRadius: 16 }
+          }
           onProgressChange={(_, absoluteProgress) => {
             setProgress(absoluteProgress);
-          }}
-          onConfigurePanGesture={(gesture) => {
-            "worklet";
-            gesture.activeOffsetX([-10, 10]);
           }}
           renderItem={({ item, index }) => (
             <CarouselSlide
@@ -112,17 +113,19 @@ const TopHomeCarousel = ({
           )}
         />
 
-        {/* ── Dash indicators ── */}
-        <div className="mt-2.5 flex flex-row items-center justify-center gap-1">
-          {banners.map((_: Banner, i: number) => (
-            <DashIndicator
-              key={i}
-              index={i}
-              progress={progress}
-              dataLength={banners.length}
-            />
-          ))}
-        </div>
+        {banners.length > 1 && (
+          <div className="mt-2 flex flex-row items-center justify-center gap-1.5">
+            {banners.map((_: Banner, i: number) => (
+              <DashIndicator
+                key={i}
+                index={i}
+                progress={progress}
+                dataLength={banners.length}
+                onSelect={(idx) => carouselRef.current?.goTo(idx)}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

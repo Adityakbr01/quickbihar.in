@@ -1,20 +1,19 @@
 import { useQueryClient } from "@tanstack/react-query";
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 
-import { Header } from "../components/Header";
-import { AnnouncementBar } from "../components/AnnouncementBar";
 import TopHomeCarousel from "@/src/components/common/carousel/TopHomeCarousel";
-import { BrandPillars } from "../sections/BrandPillars";
-import { FeaturedCollections } from "../sections/FeaturedCollections";
-import { NewArrivals } from "../sections/NewArrivals";
-import { OccasionsSection } from "../sections/OccasionsSection";
-import { HeritageSection } from "../sections/HeritageSection";
+import { useColors } from "@/src/features/Jewelery/hooks/useColors";
+import { AnnouncementBar } from "../components/AnnouncementBar";
+import { Header } from "../components/Header";
 import { BestsellerSection } from "../sections/BestsellerSection";
+import { FaqSection } from "../sections/FaqSection";
+import { FeaturedCollections } from "../sections/FeaturedCollections";
 import { FestiveCampaign } from "../sections/FestiveCampaign";
 import { GiftingSection } from "../sections/GiftingSection";
-import { FaqSection } from "../sections/FaqSection";
+import { HeritageSection } from "../sections/HeritageSection";
+import { NewArrivals } from "../sections/NewArrivals";
 import { NewsletterSection } from "../sections/NewsletterSection";
-import { useColors } from "@/src/features/Jewelery/hooks/useColors";
+import { OccasionsSection } from "../sections/OccasionsSection";
 
 export default function JeweleryHomeScreen() {
   const colors = useColors();
@@ -38,7 +37,7 @@ export default function JeweleryHomeScreen() {
       <div className="flex-1 pb-8 md:pb-16">
         <AnnouncementBar />
         <TopHomeCarousel vertical="JEWELERY" />
-        <BrandPillars />
+
         <FeaturedCollections />
         <NewArrivals />
         <OccasionsSection />

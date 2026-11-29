@@ -103,7 +103,7 @@ const CarouselSlide = ({
     : "QuickBihar Online Fashion Deals";
 
   return (
-    <div className="flex flex-1 items-center justify-center">
+    <div className="flex h-full w-full items-center justify-center">
       <button
         type="button"
         onClick={handlePress}

@@ -46,7 +46,7 @@ import { SocketEvents } from "@/src/constants/socketEvents";
 import { Link, useNavigate } from "react-router-dom";
 
 import { IProduct } from "./types/product.types";
-import Carousel from "@/src/components/common/EmblaCarousel";
+import Carousel from "@/components/common/carousel/Carousel";
 import ShareSheet from "@/src/components/common/ShareSheet";
 
 // --- Imports from modular structure ---

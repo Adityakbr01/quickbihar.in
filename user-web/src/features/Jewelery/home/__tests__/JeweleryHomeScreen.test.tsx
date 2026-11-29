@@ -13,10 +13,10 @@ import { FestiveCampaign } from "../sections/FestiveCampaign";
 import { GiftingSection } from "../sections/GiftingSection";
 import axiosInstance from "@/src/api/axiosInstance";
 
-// Mock Embla carousel for JSDOM (used by TopHomeCarousel internally)
-vi.mock("@/src/components/common/EmblaCarousel", () => ({
+// Mock Carousel for JSDOM (used by TopHomeCarousel internally)
+vi.mock("@/src/components/common/Carousel", () => ({
   default: ({ data, renderItem }: any) => (
-    <div data-testid="embla-carousel">
+    <div data-testid="carousel">
       {data?.map((item: any, i: number) => (
         <div key={item.id ?? i} data-testid={`carousel-slide-${i}`}>
           {renderItem({ item, index: i })}

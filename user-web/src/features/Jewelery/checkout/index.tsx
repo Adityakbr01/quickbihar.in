@@ -736,27 +736,7 @@ export default function JeweleryCheckoutScreen() {
           </div>
         </div>
 
-        {/* Trust Signals */}
-        <div
-          className="flex flex-row justify-around border-t p-4"
-          style={{ borderTopColor: colors.midGray, borderTopWidth: 1 }}
-        >
-          {[
-            { icon: Shield, text: "Hallmark Certified" },
-            { icon: RefreshCw, text: `Free Returns ${JEWELERY_MODULE_CONFIG.returnPolicyDays}d` },
-            { icon: Lock, text: "Secure Payment" },
-          ].map((t) => (
-            <div key={t.text} className="flex flex-col items-center gap-1">
-              <t.icon size={13} color={colors.gold} />
-              <span
-                className="text-center text-[9px] tracking-[0.3px]"
-                style={{ color: colors.warmGray, fontFamily: "DMSans_400Regular" }}
-              >
-                {t.text}
-              </span>
-            </div>
-          ))}
-        </div>
+   
       </div>
 
       {/* Footer CTA */}
