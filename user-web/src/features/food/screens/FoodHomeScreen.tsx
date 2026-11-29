@@ -122,7 +122,7 @@ export default function FoodHomeScreen() {
                   </button>
                 )}
               </div>
-              <div className="no-scrollbar flex gap-3.5 overflow-x-auto pb-2">
+              <div className="no-scrollbar grid grid-flow-col grid-rows-2 gap-x-3.5 gap-y-3 overflow-x-auto pb-2">
                 {categories.map((cat) => {
                   const selected = selectedCategory === cat.title;
                   return (
